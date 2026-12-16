@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101330">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<title>Min plan · OurFamilyHub</title>
+<style>
+:root{color-scheme:dark;--ink:#101330;--star:#ffda63;--mint:#79f2d0;--dim:#bec8e4;--paper:#faf9ff;--line:#383e63;--coral:#ff9887;font-family:ui-rounded,"SF Pro Rounded","Avenir Next","Trebuchet MS",system-ui,sans-serif;font-weight:550;color:var(--paper);background:var(--ink);text-size-adjust:100%;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;background:radial-gradient(ellipse at 10% 10%,#242052,transparent 55%),radial-gradient(ellipse at 98% 82%,#102b46,transparent 48%);padding:0 max(20px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(20px,env(safe-area-inset-left))}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 2px 2px,#d4d8ff1c 1px,transparent 1.3px) 0 0/24px 24px;mask-image:linear-gradient(130deg,#000,transparent 35%,transparent 70%,#000)}
+header,main,footer{position:relative;max-width:1000px;margin:auto}
+header,footer,.line,.brand,.nav,.step,.custom,.btn,.stepper,.cta,.mini{display:flex;align-items:center}
+header,footer,.line{justify-content:space-between;gap:12px}
+header{min-height:90px;border-bottom:1px solid #ffffff1c}
+.brand{font-size:19px;letter-spacing:-.9px;font-weight:850;gap:9px}
+.brand b{color:var(--star)}
+.nav{gap:8px;justify-content:end}
+button,input,a{font:inherit;color:inherit}
+button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{background:none;cursor:pointer;border:0;padding:0}
+button:disabled{opacity:.38;cursor:default}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid white;outline-offset:4px}
+button:active:not(:disabled){transform:translateY(2px)}
+svg{display:block;flex-shrink:0;overflow:visible}
+.btn,.cta,.mini{justify-content:center;gap:8px;min-height:46px;padding:9px 14px;font-size:15px;border-radius:14px;font-weight:750}
+.btn{color:var(--dim)}
+.btn:hover,.mini:hover{color:white;background:#ffffff15}
+main{display:grid;grid-template-columns: .92fr 1.08fr;gap:6%;align-items:center;padding:44px 0;min-height:calc(100svh - 160px)}
+.intro{padding-left:3%}
+.hero{width:214px;height:163px;margin:0 0 20px -16px}
+.hero .mascot{transform-origin:center;animation:hovering 6s ease-in-out infinite}
+@keyframes hovering{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(2deg)}}
+.step{gap:7px;color:var(--mint);font-size:12px;letter-spacing:1.4px;font-weight:850;text-transform:uppercase}
+.step i{height:5px;width:18px;border-radius:8px;background:#474c73}
+.step i.on{background:var(--mint)}
+.step span{margin-left:5px}
+h1{font-size:clamp(42px,5.9vw,68px);font-weight:900;line-height:1.02;letter-spacing:-.055em;margin:14px 0 16px;text-wrap:balance}
+h1:focus{outline:none}
+em{font-style:normal;color:var(--star)}
+p{margin:0;line-height:1.5}
+.lead{font-size:18px;color:var(--dim);max-width:370px}
+.board{min-width:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.tile{position:relative;padding:13px 10px 17px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;border-radius:26px;background:linear-gradient(145deg,var(--hue),#202444 78%);border:1px solid color-mix(in srgb,var(--glow) 30%,#262b52);box-shadow:0 4px 0 #090e28,inset 0 1px 0 #ffffff15;color:var(--paper);font-size:16px;line-height:1.2;letter-spacing:-.3px;font-weight:780;transition:transform .18s ease,border-color .18s ease}
+.tile:nth-child(1){--hue:#38447e;--glow:#a4aeff}
+.tile:nth-child(2){--hue:#663956;--glow:#ff9887}
+.tile:nth-child(3){--hue:#254c62;--glow:#7cf2d0}
+.tile:nth-child(4){--hue:#46407a;--glow:#c4a7ff}
+.tile .art{width:108px;max-width:70%;height:auto;filter:drop-shadow(0 9px 7px #09132e59)}
+.tile .arrow{position:absolute;top:12px;right:12px;color:var(--glow);width:20px;height:20px}
+.tile.chosen{border:2px solid var(--star)}
+@media(hover:hover){.tile:hover{border-color:var(--glow);transform:translateY(-4px)}.cta:hover{filter:brightness(1.07)}}
+.custom{margin-top:20px;gap:10px;padding:7px 7px 7px 15px;border-radius:19px;background:#0d122c93;border:1px solid #464f78}
+.custom:focus-within{border-color:var(--mint)}
+.custom input{padding:8px 0;border:none;outline:0;color:white;background:none;min-width:0;flex:1;font-size:16px}
+input::placeholder{color:var(--dim)}
+.custom button{background:var(--mint);color:var(--ink);border-radius:13px;padding:11px}
+.small{font-size:13px;color:var(--dim);margin-top:11px}
+.ticket,.panel{position:relative;padding:24px;border-radius:28px;border:1px solid #5b628d;background:#202746;box-shadow:0 10px 40px #05081f40}
+.ticket{background:radial-gradient(ellipse at 96% 2%,#665070,transparent 47%),linear-gradient(138deg,#44447b,#20264c 68%);overflow:hidden;border-color:#8782be}
+.flag{display:inline-flex;align-items:center;text-transform:uppercase;font-size:11px;font-weight:850;letter-spacing:1.4px;gap:7px;color:var(--mint)}
+.ticket>.flag{letter-spacing:2px;color:var(--star)}
+.seal{position:absolute;right:17px;top:14px;transform:rotate(12deg);color:var(--star)}
+.perf{position:relative;height:1px;border-top:2px dashed #c8d8ff45;margin:2px -24px}
+.perf:before,.perf:after{content:"";position:absolute;top:-10px;width:18px;height:18px;border-radius:50%;background:var(--ink)}
+.perf:before{left:-9px}.perf:after{right:-9px}
+.entry{padding:19px 0;display:flex;align-items:center;gap:16px;min-width:0}
+.entry:last-child{padding-bottom:0}
+.entry .art{width:76px;height:auto;filter:drop-shadow(0 7px 5px #080e2f65)}
+.entry p,.status{color:var(--dim);font-size:14px;margin-bottom:3px}
+h2,h3{margin:0;font-size:23px;line-height:1.2;letter-spacing:-.6px;overflow-wrap:anywhere;text-wrap:pretty}
+h3{font-size:20px}
+.cta{background:var(--star);color:var(--ink);font-size:17px;width:100%;padding:14px;min-height:54px;margin-top:20px;border-radius:18px;box-shadow:0 4px 0 #c38127;font-weight:850}
+.cta.ok{background:var(--mint);box-shadow:0 4px 0 #298d80}
+.mini{margin:10px auto 0;color:var(--dim)}
+.row{padding:12px 0 18px;border-bottom:1px solid #454e73}
+.row:first-child{padding-top:0}
+.row:last-of-type{border-bottom:none;padding-bottom:0}
+.row .name{display:block;margin-top:6px;font-size:20px;font-weight:800;line-height:1.25;overflow-wrap:anywhere}
+.stepper{gap:4px;flex-shrink:0}
+.stepper button,.stepper input{height:44px;border-radius:13px;text-align:center}
+.stepper button{width:44px;background:#3a456e;font-size:23px;font-weight:800}
+.stepper input{appearance:textfield;-moz-appearance:textfield;background:#101733;border:1px solid #434e74;width:54px;font-variant-numeric:tabular-nums;font-size:18px;color:var(--star);font-weight:800}
+.stepper input::-webkit-inner-spin-button,.stepper input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.row .line{margin-top:12px;flex-wrap:wrap}
+.row .small{margin:0}
+.note{color:var(--mint);margin-top:16px;font-size:15px}
+progress{width:100%;display:block;margin:12px 0 0;height:13px;appearance:none;border:none;overflow:hidden;border-radius:20px;background:#111736;color:var(--star)}
+progress::-webkit-progress-bar{background:#111736;border-radius:20px}
+progress::-webkit-progress-value{background:linear-gradient(90deg,#ff9e68,#ffe886);border-radius:20px}
+progress::-moz-progress-bar{background:var(--star);border-radius:20px}
+.track{padding:14px 0 22px;border-bottom:1px dashed #53618c}
+.task{margin-top:18px}
+.task .entry{padding:10px 0}
+.task .art{width:55px}
+.badge{display:inline-flex;color:var(--mint);gap:5px;align-items:center;font-size:15px}
+.info{margin-top:16px;border-top:1px solid var(--line);padding-top:10px;color:var(--dim);font-size:13px;line-height:1.5}
+.info a{display:inline-block;color:var(--mint);padding:9px 0;font-weight:750;text-underline-offset:4px}
+footer{border-top:1px solid #ffffff1c;min-height:70px;font-size:13px;color:var(--dim);padding:16px 0;flex-wrap:wrap}
+footer span{display:flex;gap:7px;align-items:center}
+footer svg{color:var(--mint)}
+dialog{color:var(--paper);background:#212749;padding:26px;max-width:min(390px,90vw);border:1px solid #606a9a;border-radius:24px}
+dialog p{margin-top:12px;color:var(--dim)}
+dialog::backdrop{background:#070c20ba}
+@media(max-width:760px){
+header,main,footer{max-width:500px}
+header{min-height:68px}
+main{display:block;padding:23px 0 29px;min-height:0}
+.intro{position:relative;padding:0;margin-bottom:20px}
+.hero{position:absolute;width:110px;height:auto;aspect-ratio:4/3;right:-8px;top:0;margin:0}
+h1{font-size:clamp(34px,8vw,42px);max-width:calc(100% - 96px);margin:10px 0}
+.lead{font-size:16px;max-width:100%}
+.grid{gap:12px}
+.tile{padding:12px 6px 14px;border-radius:21px;font-size:15px;gap:6px}
+.tile .art{width:clamp(76px,22vw,98px)}
+.tile .arrow{width:16px;height:16px;top:10px;right:10px}
+.ticket,.panel{padding:19px}
+.entry{gap:13px}
+.entry .art{width:63px}
+h2{font-size:21px}
+.brand{font-size:17px;gap:6px}
+header .btn{font-size:14px;padding:7px 8px;gap:5px}
+.nav{gap:1px}
+footer{gap:6px}
+.custom{margin-top:16px}
+}
+@media(max-width:405px){.brand{font-size:16px;gap:4px}.brand>svg{width:26px}.nav .btn{font-size:13px;padding:5px}.nav .btn svg{width:16px}.tile{font-size:14px}header .nav .reset span{display:none}.intro .step{font-size:11px;letter-spacing:.8px}.hero{width:95px}h1{max-width:calc(100% - 81px)}}
+@media(max-width:340px){body{padding-inline:13px}.step i{width:10px}.hero{width:83px}.tile .arrow{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#fff7a8"/><stop offset=".54" stop-color="#ffda58"/><stop offset="1" stop-color="#ff9b42"/></linearGradient>
+<linearGradient id="ice" x2=".4" y2="1"><stop stop-color="#e0e6ff"/><stop offset="1" stop-color="#9292ff"/></linearGradient>
+<linearGradient id="aqua" x2=".4" y2="1"><stop stop-color="#b3ffdf"/><stop offset="1" stop-color="#44c9b9"/></linearGradient>
+<linearGradient id="red" x2=".4" y2="1"><stop stop-color="#ffb289"/><stop offset="1" stop-color="#fa577e"/></linearGradient>
+<symbol id="star" viewBox="0 0 100 100"><path d="M42 10Q50-4 58 10L69 29L90 33Q105 36 94 48L79 64L81 85Q83 101 68 94L50 84L31 94Q16 101 19 85L21 64L6 48Q-5 36 10 33L31 29Z" fill="url(#gold)" stroke="#ffeb87" stroke-width="2"/><path d="M36 33L47 14" fill="none" stroke="#fff9d0" stroke-width="5" stroke-linecap="round"/></symbol>
+<symbol id="hero" viewBox="0 0 200 150">
+<ellipse cx="100" cy="79" rx="99" ry="28" transform="rotate(-19 100 79)" stroke="#888dce" fill="none" stroke-dasharray="5 5"/>
+<circle cx="19" cy="90" r="5" fill="#ffa28f"/><circle cx="166" cy="108" r="4" fill="#79f2d0"/>
+<path d="M42 9l4 12 12 4-12 4-4 12-4-12-12-4 12-4zM173 66l4 10 9 4-9 4-4 10-4-10-9-4 9-4z" fill="#8cffdf"/>
+<g class="mascot"><g transform="rotate(10 100 73)">
+<use href="#star" x="37" y="10" width="126" height="126"/>
+<g fill="#282042"><ellipse cx="83" cy="70" rx="5.5" ry="9"/><ellipse cx="117" cy="70" rx="5.5" ry="9"/></g>
+<path d="M92 83Q100 94 108 83" fill="none" stroke="#282042" stroke-width="5" stroke-linecap="round"/>
+<path d="M71 80h7m44 0h7" stroke="#fb9277" stroke-width="7" stroke-linecap="round"/>
+</g></g>
+<path d="M19 113Q21 150 182 60" fill="none" stroke="#a6bafa" stroke-width="2.5" stroke-linecap="round"/>
+<use href="#star" x="164" y="8" width="21" height="21"/>
+</symbol>
+<symbol id="phones" viewBox="0 0 110 110">
+<g transform="rotate(-13 55 55)" stroke-linejoin="round" stroke-linecap="round">
+<path d="M16 67V49a39 39 0 0 1 78 0v18" stroke="#161d48" stroke-width="18" fill="none"/>
+<path d="M16 65V49a39 39 0 0 1 78 0v16" stroke="url(#ice)" stroke-width="12" fill="none"/>
+<path d="M22 27Q39 4 66 11" stroke="white" stroke-opacity=".8" stroke-width="3" fill="none"/>
+<g stroke="#24275c" stroke-width="3"><rect x="5" y="52" width="31" height="42" rx="14" fill="url(#aqua)"/><rect x="74" y="52" width="31" height="42" rx="14" fill="url(#aqua)"/>
+<rect x="24" y="49" width="17" height="49" rx="8" fill="url(#ice)"/><rect x="69" y="49" width="17" height="49" rx="8" fill="url(#ice)"/></g><path d="M14 62v11m81-11v11" stroke="white" stroke-width="4"/></g></symbol>
+<symbol id="movie" viewBox="0 0 110 110"><g transform="rotate(7 55 55)"><g fill="#ffdc84" stroke="#fb9d58" stroke-width="3"><circle cx="31" cy="33" r="16"/><circle cx="49" cy="25" r="16"/><circle cx="72" cy="28" r="16"/><circle cx="84" cy="40" r="14"/></g><g fill="#fff5ca"><circle cx="25" cy="39" r="13"/><circle cx="43" cy="35" r="13"/><circle cx="60" cy="23" r="13"/><circle cx="62" cy="40" r="16"/><circle cx="79" cy="36" r="11"/></g><path d="M15 43H95L83 100H27Z" fill="#fff3df"/><path d="M15 43h16l7 57H27zm33 0h14l-1 57H49zm31 0h16l-12 57H72z" fill="url(#red)"/><rect x="12" y="41" width="86" height="8" rx="4" fill="#ff9471"/><circle cx="55" cy="72" r="19" fill="#ae305a"/><use href="#star" x="40" y="56" width="30" height="30"/></g></symbol>
+<symbol id="ball" viewBox="0 0 110 110"><g transform="rotate(-18 55 55)"><circle cx="55" cy="55" r="46" fill="url(#ice)"/><circle cx="51" cy="49" r="40" fill="#f0f4ff"/><g fill="#171f4d"><path d="M54 32l20 14-8 23H42l-7-23zM33 15q22-12 44 0L54 21zM9 48l16 1-2 20-11 4zM83 46l17-2-2 27-13-5zM24 88l14-8 13 10v11zM65 98l2-11 13-11 10 7z"/></g><path d="M54 20v15m-32 17 15-4m33 0 17-1M44 65l-8 19m29-18 7 17" stroke="#273052" stroke-width="3"/></g></symbol>
+<symbol id="camp" viewBox="0 0 110 110"><path d="M84 6l19 32h-9l14 26H60l14-26h-9Z" fill="url(#aqua)"/><path d="M84 39v50" stroke="#614474" stroke-width="5"/><ellipse cx="54" cy="89" rx="52" ry="9" fill="#44ccb3"/><path d="M36 31h36l31 56H6Z" fill="url(#red)"/><path d="M36 31L6 87h61Z" fill="url(#gold)"/><path d="M36 47L19 87h34Z" fill="#36345d"/><path d="M2 94l41-76m28 76L29 18" stroke="#fff0b9" stroke-width="4" stroke-linecap="round"/><use href="#star" x="4" y="2" width="18" height="18"/></symbol>
+<symbol id="table" viewBox="0 0 110 110"><circle cx="55" cy="56" r="37" fill="url(#ice)"/><circle cx="55" cy="56" r="27" fill="#f7fbff"/><use href="#star" x="37" y="38" width="36" height="36"/><path d="M9 40v52m-6-71v17q6 8 12 0V21m-6 0v12m90 13v46" stroke="#c8ffff" stroke-width="5" stroke-linecap="round" fill="none"/><ellipse cx="99" cy="33" rx="9" ry="16" fill="url(#aqua)"/></symbol>
+<symbol id="fold" viewBox="0 0 110 110"><g stroke-linejoin="round" stroke="#1c2353" stroke-width="3"><rect x="13" y="68" width="84" height="25" rx="10" fill="url(#aqua)"/><rect x="10" y="47" width="84" height="25" rx="10" fill="url(#ice)"/><rect x="17" y="23" width="84" height="28" rx="10" fill="url(#red)"/></g><path d="M38 24q15 25 31 0" fill="#b42b5c" stroke="#ffe1c4" stroke-width="4"/><path d="M19 60h21m22 21h24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="plant" viewBox="0 0 110 110"><path d="M55 74V31M55 55L23 33M55 64L85 45" fill="none" stroke="#75eac8" stroke-width="6"/><path d="M55 53Q13 55 8 16Q50 14 55 53M54 62Q57 24 102 28Q94 70 54 62M54 38Q33 19 53 1Q78 19 54 38" fill="url(#aqua)"/><path d="M27 66h56l-7 36H34Z" fill="url(#red)"/><rect x="22" y="62" width="66" height="12" rx="6" fill="#ffbe92"/><path d="M47 83q8 10 16 0" stroke="#813954" fill="none" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="clean" viewBox="0 0 110 110"><path d="M34 50Q5 19 34 11Q59 6 79 20" fill="none" stroke="#beb8ff" stroke-width="8"/><path d="M80 18L52 90" stroke="#9bfcdc" stroke-width="9" stroke-linecap="round"/><path d="M6 76Q10 42 32 40Q56 38 55 76Z" fill="url(#red)"/><rect x="3" y="69" width="53" height="12" rx="6" fill="#6b5287"/><circle cx="25" cy="76" r="13" fill="#141a45" stroke="#d2ceff" stroke-width="5"/><rect x="38" y="86" width="55" height="14" rx="6" fill="url(#ice)"/><use href="#star" x="81" y="44" width="23" height="23"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="M3 21l5-1L21 7q2-2-1-5t-5 0L3 15zM13 5l5 5" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/></symbol>
+<symbol id="go" viewBox="0 0 24 24"><path d="M4 12H20m-7-7 7 7-7 7" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="redo" viewBox="0 0 24 24"><path d="M4 4v7h7M4 11a8 8 0 1 1 1 6" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><path d="M7 10V8a5 5 0 0 1 10 0v2M5 10h14v11H5zM12 14v3" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+</defs></svg>
+<header><div class="brand"><svg aria-hidden="true" width="32" height="32"><use href="#star"/></svg><span>OurFamily<b>Hub</b></span></div><nav aria-label="Valg" class="nav" id="nav"></nav></header>
+<main id="main"><noscript>Slå på JavaScript for å prøve planen på denne enheten.</noscript></main>
+<footer><span><svg width="17" height="17" aria-hidden="true"><use href="#lock"/></svg>Alt blir på denne skjermen.</span><span>Demo · Planen forsvinner når du lukker eller laster inn siden på nytt.</span></footer>
+<dialog id="reset" aria-labelledby="sure"><h2 id="sure">Starte på nytt?</h2><p>Planen og stjernene i demoen blir borte.</p><button type="button" data-do="clear" class="cta">Ja, start på nytt</button><button type="button" data-do="cancel" class="mini" autofocus>Behold planen</button></dialog>
+
+<script>
+'use strict';
+(() => {
+const el = id => document.getElementById(id);
+const goals = [['phones','Hodetelefoner'],['movie','Filmkveld sammen'],['ball','En ny fotball'],['camp','Telttur med familien']];
+const jobs = [['table','Dekke bordet'],['fold','Brette klær'],['plant','Vanne plantene'],['clean','Støvsuge stua']];
+const initial = () => ({stage:0, goal:null, job:null, cost:3, value:3, earned:0, retry:false});
+let p = initial();
+const safe = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const art = (id,size=20,cls='') => '<svg aria-hidden="true" class="'+cls+'" width="'+size+'" height="'+size+'" viewBox="0 0 '+(id==='hero'?'200 150':'100 100')+'"><use href="#'+id+'" width="'+(id==='hero'?200:100)+'" height="'+(id==='hero'?150:100)+'"/></svg>';
+const btn = (action,label,cls='cta') => '<button type="button" class="'+cls+'" data-do="'+action+'">'+label+'</button>';
+const stars = n => n+' '+(n === 1 ? 'stjerne' : 'stjerner');
+function intro(kicker,title,body,step=0){
+  const ticks = step ? [1,2,3].map(i => '<i class="'+(i<=step?'on':'')+'"></i>').join('') : '';
+  return '<section class="intro">'+art('hero',200,'hero')+'<div class="step">'+ticks+'<span>'+kicker+'</span></div><h1 tabindex="-1" id="title">'+title+'</h1><p class="lead">'+body+'</p></section>';
+}
+function picker(){
+  const wish = p.stage===0, list = wish ? goals : jobs, choice = wish ? p.goal : p.job;
+  const tiles = list.map(([icon,text],i) => btn('pick-'+i,art(icon,108,'art')+text+art('go',20,'arrow'),'tile'+(choice?.[0]===icon?' chosen':''))).join('');
+  const hint = wish ? 'Skriv ditt eget ønske' : 'Skriv en annen jobb';
+  const previous = choice?.[0]==='star' ? safe(choice[1]) : '';
+  return '<div class="grid">'+tiles+'</div><form class="custom" id="custom" autocomplete="off">'+art('pen',20)+'<input id="own" autocorrect="off" spellcheck="false" autocomplete="off" maxlength="60" enterkeyhint="go" aria-label="'+hint+'" placeholder="'+hint+'" value="'+previous+'" required><button aria-label="Bruk forslaget mitt" id="next" type="submit"'+(previous?'':' disabled')+'>'+art('go',22)+'</button></form><p class="small">La navn, adresse og telefonnummer være utenfor.</p>';
+}
+function entry([icon,label],caption) {
+  return '<div class="entry">'+art(icon,76,'art')+'<div><p>'+caption+'</p><h2><bdi>'+safe(label)+'</bdi></h2></div></div>';
+}
+function ticket() {
+  return '<article class="ticket"><span class="flag">Min plan</span>'+art('star',34,'seal')+entry(p.goal,'Jeg ønsker meg')+'<div class="perf"></div>'+entry(p.job,'Jeg foreslår en jobb')+'</article>';
+}
+function field(id,label,caption,min,max) {
+  return '<section class="row"><label for="'+id+'"><span class="flag">'+caption+'</span><span class="name"><bdi>'+safe(label)+'</bdi></span></label><div class="line"><span class="small">'+(id==='cost'?'Målet i stjerner':'Stjerner for jobben')+'</span><div class="stepper">'+btn(id+'-less','−','dec')+'<input id="'+id+'" type="number" inputmode="numeric" min="'+min+'" max="'+max+'" value="'+p[id]+'" required>'+btn(id+'-more','+','inc')+'</div></div></section>';
+}
+function terms(){
+  return '<form class="panel" id="terms" autocomplete="off">'+field('cost',p.goal[1],'Ønske',3,1000)+field('value',p.job[1],'Frivillig engangsjobb',1,50)+'<p class="note" id="summary" aria-live="polite"></p><button type="submit" class="cta ok">Avtal mål og jobb '+art('go')+'</button><p class="small">Dette er kun en demo. Ingen penger overføres.</p></form>'+btn('back','Vi vil endre forslaget','mini');
+}
+function readTerms(){
+  let valid = true;
+  for(const id of ['cost','value']){
+    const input = el(id), n = input.valueAsNumber;
+    if(input.validity.valid) p[id] = n;
+    else valid = false;
+    for(const direction of ['less','more']){
+      const control = document.querySelector('[data-do="'+id+'-'+direction+'"]');
+      control.setAttribute('aria-label',(direction==='less'?'Reduser ':'Øk ')+(id==='cost'?'målet':'stjernene for jobben'));
+      control.disabled = direction==='less' ? n<=Number(input.min) : n>=Number(input.max);
+    }
+  }
+  el('summary').textContent = !valid ? 'Velg et heltall fra 3 til 1000 for målet og fra 1 til 50 for jobben.' : p.cost>p.value ? 'Etter jobben gjenstår '+stars(p.cost-p.value)+'. Andre jobber kan også bidra.' : 'Én godkjent jobb er nok til å nå målet.';
+  return valid;
+}
+function track(){
+  const paid = p.earned>0;
+  const jobStatus = paid ? 'Godkjent og ferdig' : p.stage===4 ? 'Frivillig ekstrajobb' : 'Venter på en voksen';
+  return '<section class="panel"><div class="flag">Sparemålet</div>'+entry(p.goal,'Jeg ønsker meg')+'<div class="track"><div class="line"><b>'+Math.min(p.earned,p.cost)+' av '+stars(p.cost)+'</b>'+art('star',23)+'</div><progress aria-label="Fremgang mot målet" value="'+Math.min(p.cost,p.earned)+'" max="'+p.cost+'"></progress></div><div class="task"><span class="flag">'+jobStatus+'</span>'+entry(p.job,(paid?'Fikk ':'Gir ')+stars(p.value))+'</div></section>';
+}
+function parentInfo(){
+  return '<div class="info"><p>For voksne · Dette er en forhåndsvisning. Planen følger ikke med inn i appen.</p><a href="https://apps.apple.com/no/app/ourfamilyhub/id6775283053" target="_blank" rel="noopener noreferrer">Se dagens app i App Store ↗</a></div>';
+}
+function render(focus=true) {
+  let left='',right='';
+  switch (p.stage) {
+    case 0:
+      left=intro('Min plan · 1 av 3','Hva ønsker <em>du deg?</em>','Velg noe du har lyst på, eller noe du vil gjøre sammen med familien.',1);
+      right=picker();break;
+    case 1:
+      left=intro('Min plan · 2 av 3','Hva vil <em>du gjøre?</em>','Foreslå en ekstrajobb du har lyst til å prøve. Du og en voksen bestemmer sammen.',2);
+      right=picker();break;
+    case 2:
+      left=intro('Min plan · 3 av 3','Her er <em>ideen din!</em>','Vis planen til en voksen når det passer. Dere kan endre forslaget sammen.',3);
+      right=ticket()+btn('adult','Gi skjermen til en voksen '+art('go'))+btn('back','Endre jobben','mini');break;
+    case 3:
+      left=intro('Til den voksne','Hva kan dere <em>avtale?</em>','Bli enige om hva som skal til. Dere velger selv hvor mange stjerner som passer.');
+      right=terms()+parentInfo();break;
+    case 4:
+      left=intro('Din tur','Klar for <em>jobben?</em>',p.retry?'Avtal med den voksne hva som gjenstår før du prøver igjen.':'Prøv demoen som om du har gjort jobben. Den voksne får se det på neste skjerm.');
+      right=track()+btn('submit','Jobben er gjort '+art('go'));break;
+    case 5:
+      left=intro('Du har gjort ditt','Nå kan du <em>ta fri.</em>','Jobben venter på svar. Stjernene kommer når en voksen godkjenner på denne skjermen.');
+      right=track()+btn('review','Til den voksne '+art('go'));break;
+    case 6:
+      left=intro('Til den voksne','Er jobben <em>ferdig?</em>','Godkjenn én gang for å se hvordan stjernene teller mot målet i demoen.');
+      right=track()+btn('approve','Godkjenn og gi '+stars(p.value),'cta ok')+btn('retry','Det gjenstår litt','mini')+parentInfo();break;
+    case 7:{
+      const reached = p.earned>=p.cost;
+      left=intro('Jobben er godkjent',reached?'Du klarte <em>det!</em>':'Du er <em>i gang!</em>',reached?'Du har nådd målet i demoen. Snakk med en voksen om hva dere vil gjøre sammen.':'Det er '+stars(p.cost-p.earned)+' igjen til målet. Kanskje dere kommer på en ny jobb sammen?');
+      right=track()+btn('new','Prøv en ny plan '+art('redo'),'cta ok');break;
+    }
+  }
+  const back = [1,2,3,4,6].includes(p.stage);
+  el('nav').innerHTML=(back ? btn('back',art('back')+'Tilbake','btn') : '')+(p.stage===0?'<span class="flag">Demo</span>':btn('reset',art('redo')+'<span>Start på nytt</span>','btn reset'));
+  const resetButton = document.querySelector('[data-do="reset"]');
+  if(resetButton) resetButton.setAttribute('aria-label','Start på nytt');
+  el('main').innerHTML=left+'<div class="board">'+right+'</div>';
+  if(p.stage===3) readTerms();
+  if(focus){
+    el('title').focus({preventScroll:true});
+    window.scrollTo(0,0);
+  }
+}
+function choose(item){
+  if(p.stage===0){ p.goal=item; p.stage=1; }
+  else if(p.stage===1){ p.job=item; p.stage=2; }
+  else return;
+  render();
+}
+document.addEventListener('input',e=>{
+  if(e.target.id==='own') el('next').disabled=!e.target.value.trim();
+  if(e.target.id==='value'||e.target.id==='cost') readTerms();
+});
+document.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(e.target.id==='custom'){
+    const text=el('own').value.trim();
+    if(text && text.length<=60) choose(['star',text]);
+  }else if(e.target.id==='terms'&&p.stage===3&&readTerms()){
+    p.stage=4; p.retry=false;render();
+  }
+});
+document.addEventListener('click',e=>{
+  const control=e.target.closest('button[data-do]');
+  if(!control||control.disabled) return;
+  const action=control.dataset.do;
+  if(action==='reset'||action==='new'){el('reset').showModal();return;}
+  if(action==='cancel'){el('reset').close();return;}
+  if(action==='clear'){el('reset').close();p=initial();render();return;}
+  if(action.startsWith('pick-')){
+    return choose((p.stage===0?goals:jobs)[Number(action.slice(5))]);
+  }
+  if(action.startsWith('cost-')||action.startsWith('value-')){
+    const [key,sign]=action.split('-'), input=el(key);
+    if(!input.validity.valid) input.value=String(p[key]);
+    else if(sign==='more') input.stepUp();
+    else input.stepDown();
+    readTerms();
+    return;
+  }
+  if(action==='back'&&[1,2,3,4,6].includes(p.stage)) p.stage--;
+  else if(action==='adult'&&p.stage===2) p.stage=3;
+  else if(action==='submit'&&p.stage===4) p.stage=5;
+  else if(action==='review'&&p.stage===5) p.stage=6;
+  else if(action==='retry'&&p.stage===6) {p.stage=4;p.retry=true;}
+  else if(action==='approve'&&p.stage===6) {p.earned=p.value;p.stage=7;}
+  else return;
+  render();
+});
+window.addEventListener('pageshow',event=>{ if(event.persisted){el('reset').close();p=initial();render(false);} });
+render(false);
+})();
+</script>
+</body>
+</html>
