@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="design/styles.css">
 <script src="./support.js"></script>
 <title>OurFamilyHub — Slik avtaler dere det første målet</title>
 <meta name="description" content="Start med et ønske og en frivillig jobb. Se hvordan dere kan bruke én telefon eller koble barnets mobil til familien.">
@@ -11,13 +12,10 @@
 <body>
 <x-dc>
 <helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;color:#F1ECFF;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:#0B0A1F}
+body{margin:0;font-family:var(--ofh-font-body);color:var(--ofh-text);line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:var(--ofh-bg-base)}
 a{text-decoration:none;color:inherit}
 img{display:block}
 @keyframes ofhDrift{0%{transform:translateY(8px) rotate(0deg)}50%{transform:translateY(-26px) rotate(12deg)}100%{transform:translateY(8px) rotate(0deg)}}
@@ -37,16 +35,17 @@ img{display:block}
   [style*="min-height:480px"]{min-height:auto !important}
   [style*="width:330px"],[style*="width:300px"]{width:86vw !important;max-width:330px}
 }
-.ofh-plan{display:inline-flex;align-items:center;justify-content:center;gap:14px;background:linear-gradient(115deg,#FF95AE,#FFCA66);color:#21122e;font-weight:800;font-size:1.04rem;min-height:56px;padding:12px 23px;border-radius:16px;box-shadow:0 10px 32px rgba(255,158,120,.24)}
+.ofh-plan{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ofh-grad-warm);color:#21122e;font-weight:700;font-size:1rem;min-height:var(--ofh-tap);padding:14px 28px;border-radius:var(--ofh-radius-pill);box-shadow:var(--ofh-shadow-cta);transition:transform var(--ofh-dur-fast) var(--ofh-ease)}
+.ofh-plan:active{transform:scale(var(--ofh-press-scale))}
 .ofh-plan:hover{filter:brightness(1.09)}
-a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ofh-cream);outline-offset:5px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}[data-reveal]{opacity:1!important;transform:none!important}}
 </style>
 </helmet>
 
-<div id="ofh-prog" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:linear-gradient(90deg,#FF7EA5,#FFC861);box-shadow:0 0 14px rgba(255,158,120,.6)"></div>
+<div id="ofh-prog" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:var(--ofh-grad-progress);box-shadow:0 0 14px rgba(255,158,120,.6)"></div>
 
-<div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(1100px 720px at 10% -10%,rgba(168,85,247,.20),transparent 60%),radial-gradient(1000px 620px at 102% 2%,rgba(255,197,61,.09),transparent 55%),radial-gradient(960px 820px at 50% 120%,rgba(236,72,153,.14),transparent 60%)"></div>
+<div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:var(--ofh-glow)"></div>
 <div style="position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden">
   <sc-for list="{{ floaties }}" as="fl" hint-placeholder-count="14">
     <span style="position:absolute;left:{{ fl.l }}%;top:{{ fl.t }}%;font-size:{{ fl.s }}px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:{{ fl.d }}s;animation-delay:{{ fl.dl }}s">{{ fl.g }}</span>
@@ -58,7 +57,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <header style="position:sticky;top:0;z-index:60;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:rgba(11,10,31,.66);border-bottom:1px solid rgba(255,255,255,.10)">
     <div style="max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:13px 24px">
       <a href="index.no.html" style="display:flex;align-items:center;gap:11px;font-weight:700;font-size:1.06rem;color:#F4EFFF">
-        <span style="width:34px;height:34px;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(168,85,247,.45);flex-shrink:0"><img src="icon.png" alt="OurFamilyHub" style="width:100%;height:100%;object-fit:cover"></span>
+        <span style="width:34px;height:34px;border-radius:10px;overflow:hidden;box-shadow:var(--ofh-shadow-glow);flex-shrink:0"><img src="icon.png" alt="OurFamilyHub" style="width:100%;height:100%;object-fit:cover"></span>
         OurFamilyHub
       </a>
       <input type="checkbox" id="ofh-mnav" aria-hidden="true" style="display:none"><label for="ofh-mnav" id="ofh-burger" aria-label="Meny" role="button" tabindex="0">☰</label><nav id="ofh-nav" style="margin-left:auto;display:flex;gap:4px;align-items:center">
@@ -69,7 +68,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
         <a href="updates.no.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Nyheter</a>
         <a href="privacy.no.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Personvern</a>
         <a href="blog.no.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Artikler</a>
-        <a href="https://apps.apple.com/app/id6775283053" style="display:inline-flex;align-items:center;gap:7px;background:linear-gradient(120deg,#FF7EA5,#FFC861);color:#21122e;font-size:.86rem;font-weight:700;padding:9px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(255,158,120,.35);margin-left:6px;white-space:nowrap">Last ned</a>
+        <a href="https://apps.apple.com/app/id6775283053" style="display:inline-flex;align-items:center;gap:7px;background:var(--ofh-grad-warm);color:#21122e;font-size:.86rem;font-weight:700;padding:9px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(255,158,120,.35);margin-left:6px;white-space:nowrap">Last ned</a>
         <span style="display:inline-flex;border:1px solid rgba(255,255,255,.18);border-radius:999px;overflow:hidden;margin-left:8px">
           <a href="guide.html" style="padding:7px 11px;font-size:.76rem;font-weight:800;letter-spacing:.4px;color:#B6AED4">EN</a>
           <a href="guide.no.html" style="padding:7px 11px;font-size:.76rem;font-weight:800;letter-spacing:.4px;color:#F4EFFF;background:rgba(255,255,255,.10)">NO</a>
@@ -82,7 +81,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <div style="max-width:1080px;margin:0 auto;padding:0 24px">
     <section style="text-align:center;padding:66px 0 40px">
       <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:22px">⭐ Oppsettsguide for familien</span>
-      <h1 style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.04;letter-spacing:-1px;margin:0 auto 18px;max-width:800px">Fra ønske <span style="background:linear-gradient(100deg,#FF8FB1,#FFC861);-webkit-background-clip:text;background-clip:text;color:transparent">til avtale</span></h1>
+      <h1 style="font-family:var(--ofh-font-display);font-weight:700;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.04;letter-spacing:-1px;margin:0 auto 18px;max-width:800px">Fra ønske <span style="background:var(--ofh-grad-star);-webkit-background-clip:text;background-clip:text;color:transparent">til avtale</span></h1>
       <p style="font-size:clamp(1.02rem,1.7vw,1.22rem);color:#C2BAD9;max-width:620px;margin:0 auto 28px">La barnet starte med «Lag min plan». Sammen velger dere hva som skal gjøres og hvor mange stjerner jobben gir.</p>
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:14px">
         <a class="ofh-plan" href="/min-plan.html">Lag min plan <span aria-hidden="true">→</span></a>
@@ -95,12 +94,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="parent" style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">På én telefon eller to</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Slik avtaler dere jobben</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Slik avtaler dere jobben</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">Start med det første steget og velg deretter veien som passer. På én telefon følger dere steg 2. På to telefoner følger dere steg 3.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:16px;max-width:860px;margin:0 auto">
       <sc-for list="{{ setupSteps }}" as="st" hint-placeholder-count="6">
-        <div data-reveal="1" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
+        <div data-reveal="1" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
           <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">{{ st.ic }}</div>
           <div>
             <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">{{ st.n }}</span>{{ st.h }}</h3>
@@ -118,7 +117,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="videoer" style="max-width:1080px;margin:0 auto;padding:56px 24px">
     <div data-reveal="1" style="max-width:680px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">How-to-videoer</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Se hvordan dere bruker appen</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Se hvordan dere bruker appen</h2>
       <p style="color:#B6AED4;font-size:1.06rem;margin:0">Videoene viser en tidligere versjon. Bruk stegene over for den nye planen.</p>
     </div>
     <div data-reveal="1" style="position:relative;width:100%;max-width:860px;margin:0 auto 26px;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 70px rgba(0,0,0,.5);background:#0a0a0a">
@@ -132,13 +131,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="concept" style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Første forslag</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Én jobb, én filmkveld</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Én jobb, én filmkveld</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">«Jeg kan dekke bordet. Kan vi ha filmkveld på fredag?» En slik avtale kan være hele starten.</p>
     </div>
     <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
       <sc-for list="{{ flow }}" as="s" hint-placeholder-count="4">
-        <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px 20px;text-align:center">
-          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.1rem;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861);box-shadow:0 8px 20px rgba(255,158,120,.35)">{{ s.n }}</div>
+        <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861);box-shadow:0 8px 20px rgba(255,158,120,.35)">{{ s.n }}</div>
           <h4 style="margin:0 0 7px;font-size:1.05rem;font-weight:700">{{ s.t }}</h4>
           <p style="margin:0;font-size:.9rem;color:#B6AED4">{{ s.d }}</p>
         </div>
@@ -154,12 +153,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Tre byggeklosser</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Rutiner, oppgaver og sykluser</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Rutiner, oppgaver og sykluser</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">De ser like ut, men fungerer ulikt. Når du kjenner forskjellen blir oppsettet opplagt — og du trenger bare noen få av hver.</p>
     </div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
       <sc-for list="{{ blocks }}" as="b" hint-placeholder-count="3">
-        <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
+        <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
           <div style="width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">{{ b.ic }}</div>
           <h3 style="margin:0 0 4px;font-size:1.18rem;font-weight:700">{{ b.h }}</h3>
           <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8E86AE;margin-bottom:10px">{{ b.who }}</div>
@@ -192,13 +191,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Flere muligheter</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Legg til rutiner og oppgaver</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Legg til rutiner og oppgaver</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">Velg en rutine når dere vil bruke den. Begynn gjerne med ett fast gjøremål.</p>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:26px">
+      <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:26px">
         <div style="font-size:38px;margin-bottom:10px">📋</div>
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.2rem">Kategorier og rutiner</h3>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.2rem">Kategorier og rutiner</h3>
         <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Innstillinger → Aktiviteter</div>
         <div data-html="{{ catBody }}" style="color:#B6AED4;font-size:.93rem;margin-bottom:12px"></div>
         <ul style="list-style:none;padding:0;margin:0">
@@ -207,9 +206,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
           <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span> Barna fullfører dem på familietavla eller egen telefon; du godkjenner stjernen</li>
         </ul>
       </div>
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:26px">
+      <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:26px">
         <div style="font-size:38px;margin-bottom:10px">✅</div>
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.2rem">Oppgaver</h3>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.2rem">Oppgaver</h3>
         <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Fanen Oppgaver</div>
         <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">Enkelthandlinger under en kategori. Velg en type og, om du vil, begrens den til bestemte ukedager.</p>
         <ul style="list-style:none;padding:0;margin:0">
@@ -234,7 +233,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="child" style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#FFE0A6;margin-bottom:12px">Del 2 · På iPaden</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Familietavla på iPaden</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Familietavla på iPaden</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">På en delt iPad kan barna se målene sine og krysse av det de har gjort.</p>
     </div>
     <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:center">
@@ -265,7 +264,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Fine ekstrafunksjoner</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Kalender og vær</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Kalender og vær</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">Med tilgang til kalender og posisjon kan tavla vise avtaler og lokalt vær.</p>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
@@ -284,28 +283,28 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="plans" style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:680px;margin:0 auto 38px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">For foreldre</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Gratis for opptil to barn</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Gratis for opptil to barn</h2>
       <p style="color:#B6AED4;font-size:1.06rem;margin:0">Familien kan bruke gratisversjonen så lenge dere vil. En voksen kan velge Plus i appen.</p>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin:0 auto">
       <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem">Gratis</h3>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem">Gratis</h3>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Opptil 2 barn og 2 foreldre</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Barnets mobil og familietavla på iPad</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Morgenrutine, kveldsrutine og oppgaver</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Tre rundepremier og ett aktivt sparemål per barn</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Ukelønn som en voksen betaler ut manuelt</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Opptil 2 barn og 2 foreldre</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Barnets mobil og familietavla på iPad</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Morgenrutine, kveldsrutine og oppgaver</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Tre rundepremier og ett aktivt sparemål per barn</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Ukelønn som en voksen betaler ut manuelt</li>
         </ul>
       </div>
       <div data-reveal="1" style="position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(255,197,61,.42);border-radius:24px;box-shadow:0 0 0 1px rgba(255,197,61,.18),0 22px 56px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem">OurFamilyHub Plus</h3>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem">OurFamilyHub Plus</h3>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Alt som følger med gratis</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Plass til opptil 6 barn</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Egne rutiner og flere premier og mål</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Felles sparemål for søsken</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Automatisk godkjenning av småoppgaver</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Alt som følger med gratis</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Plass til opptil 6 barn</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Egne rutiner og flere premier og mål</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Felles sparemål for søsken</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Automatisk godkjenning av småoppgaver</li>
         </ul>
       </div>
     </div>
@@ -318,7 +317,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="faq" style="max-width:860px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="margin:0 auto 24px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Hjelp og feilsøking</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Vanlige spørsmål</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Vanlige spørsmål</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">Raske svar på det familier spør om mest. Trykk på et spørsmål for å utvide det.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:12px">
@@ -341,8 +340,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section data-reveal="1" style="max-width:920px;margin:24px auto 0;padding:0 24px">
     <div style="text-align:center;border-radius:30px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,rgba(168,85,247,.18),rgba(236,72,153,.12),rgba(255,197,61,.10));box-shadow:0 30px 70px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.10);padding:52px 28px">
       <div style="font-size:32px;margin-bottom:10px">🚀</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:-.5px;margin:0 0 12px">Prøv med ett ønske</h2>
-      <p style="color:#D5CEEA;font-size:1.05rem;margin:0 auto 24px;max-width:480px">Dere kan tilpasse resten senere. Trenger du hjelp? <a href="support.no.html" style="color:#FFD08A;font-weight:600">Hjelpen er her</a></p>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:-.5px;margin:0 0 12px">Prøv med ett ønske</h2>
+      <p style="color:var(--ofh-text-soft);font-size:1.05rem;margin:0 auto 24px;max-width:480px">Dere kan tilpasse resten senere. Trenger du hjelp? <a href="support.no.html" style="color:#FFD08A;font-weight:600">Hjelpen er her</a></p>
       <div style="display:flex;justify-content:center"><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/no-no?size=250x83" alt="Last ned i App Store" style="height:56px;width:auto"></a></div>
     </div>
   </section>

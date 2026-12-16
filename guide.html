@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="design/styles.css">
 <script src="./support.js"></script>
 <title>OurFamilyHub — How to agree on your first goal</title>
 <meta name="description" content="Start with a wish and an optional job. Learn how to use one phone together or link your child’s phone to the family.">
@@ -11,13 +12,10 @@
 <body>
 <x-dc>
 <helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;color:#F1ECFF;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:#0B0A1F}
+body{margin:0;font-family:var(--ofh-font-body);color:var(--ofh-text);line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:var(--ofh-bg-base)}
 a{text-decoration:none;color:inherit}
 img{display:block}
 @keyframes ofhDrift{0%{transform:translateY(8px) rotate(0deg)}50%{transform:translateY(-26px) rotate(12deg)}100%{transform:translateY(8px) rotate(0deg)}}
@@ -37,16 +35,17 @@ img{display:block}
   [style*="min-height:480px"]{min-height:auto !important}
   [style*="width:330px"],[style*="width:300px"]{width:86vw !important;max-width:330px}
 }
-.ofh-plan{display:inline-flex;align-items:center;justify-content:center;gap:14px;background:linear-gradient(115deg,#FF95AE,#FFCA66);color:#21122e;font-weight:800;font-size:1.04rem;min-height:56px;padding:12px 23px;border-radius:16px;box-shadow:0 10px 32px rgba(255,158,120,.24)}
+.ofh-plan{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ofh-grad-warm);color:#21122e;font-weight:700;font-size:1rem;min-height:var(--ofh-tap);padding:14px 28px;border-radius:var(--ofh-radius-pill);box-shadow:var(--ofh-shadow-cta);transition:transform var(--ofh-dur-fast) var(--ofh-ease)}
+.ofh-plan:active{transform:scale(var(--ofh-press-scale))}
 .ofh-plan:hover{filter:brightness(1.09)}
-a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ofh-cream);outline-offset:5px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}[data-reveal]{opacity:1!important;transform:none!important}}
 </style>
 </helmet>
 
-<div id="ofh-prog" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:linear-gradient(90deg,#FF7EA5,#FFC861);box-shadow:0 0 14px rgba(255,158,120,.6)"></div>
+<div id="ofh-prog" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:var(--ofh-grad-progress);box-shadow:0 0 14px rgba(255,158,120,.6)"></div>
 
-<div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(1100px 720px at 10% -10%,rgba(168,85,247,.20),transparent 60%),radial-gradient(1000px 620px at 102% 2%,rgba(255,197,61,.09),transparent 55%),radial-gradient(960px 820px at 50% 120%,rgba(236,72,153,.14),transparent 60%)"></div>
+<div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:var(--ofh-glow)"></div>
 <div style="position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden">
   <sc-for list="{{ floaties }}" as="fl" hint-placeholder-count="14">
     <span style="position:absolute;left:{{ fl.l }}%;top:{{ fl.t }}%;font-size:{{ fl.s }}px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:{{ fl.d }}s;animation-delay:{{ fl.dl }}s">{{ fl.g }}</span>
@@ -58,7 +57,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <header style="position:sticky;top:0;z-index:60;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:rgba(11,10,31,.66);border-bottom:1px solid rgba(255,255,255,.10)">
     <div style="max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:13px 24px">
       <a href="index.html" style="display:flex;align-items:center;gap:11px;font-weight:700;font-size:1.06rem;color:#F4EFFF">
-        <span style="width:34px;height:34px;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(168,85,247,.45);flex-shrink:0"><img src="icon.png" alt="OurFamilyHub" style="width:100%;height:100%;object-fit:cover"></span>
+        <span style="width:34px;height:34px;border-radius:10px;overflow:hidden;box-shadow:var(--ofh-shadow-glow);flex-shrink:0"><img src="icon.png" alt="OurFamilyHub" style="width:100%;height:100%;object-fit:cover"></span>
         OurFamilyHub
       </a>
       <input type="checkbox" id="ofh-mnav" aria-hidden="true" style="display:none"><label for="ofh-mnav" id="ofh-burger" aria-label="Meny" role="button" tabindex="0">☰</label><nav id="ofh-nav" style="margin-left:auto;display:flex;gap:4px;align-items:center">
@@ -69,7 +68,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
         <a href="updates.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">What's new</a>
         <a href="privacy.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Privacy</a>
         <a href="blog.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Blog</a>
-        <a href="https://apps.apple.com/app/id6775283053" style="display:inline-flex;align-items:center;gap:7px;background:linear-gradient(120deg,#FF7EA5,#FFC861);color:#21122e;font-size:.86rem;font-weight:700;padding:9px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(255,158,120,.35);margin-left:6px;white-space:nowrap">Download</a>
+        <a href="https://apps.apple.com/app/id6775283053" style="display:inline-flex;align-items:center;gap:7px;background:var(--ofh-grad-warm);color:#21122e;font-size:.86rem;font-weight:700;padding:9px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(255,158,120,.35);margin-left:6px;white-space:nowrap">Download</a>
         <span style="display:inline-flex;border:1px solid rgba(255,255,255,.18);border-radius:999px;overflow:hidden;margin-left:8px">
           <a href="guide.html" style="padding:7px 11px;font-size:.76rem;font-weight:800;letter-spacing:.4px;color:#F4EFFF;background:rgba(255,255,255,.10)">EN</a>
           <a href="guide.no.html" style="padding:7px 11px;font-size:.76rem;font-weight:800;letter-spacing:.4px;color:#B6AED4">NO</a>
@@ -82,7 +81,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <div style="max-width:1080px;margin:0 auto;padding:0 24px">
     <section style="text-align:center;padding:66px 0 40px">
       <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:22px">⭐ Family setup guide</span>
-      <h1 style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.04;letter-spacing:-1px;margin:0 auto 18px;max-width:800px">From a wish <span style="background:linear-gradient(100deg,#FF8FB1,#FFC861);-webkit-background-clip:text;background-clip:text;color:transparent">to a plan</span></h1>
+      <h1 style="font-family:var(--ofh-font-display);font-weight:700;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.04;letter-spacing:-1px;margin:0 auto 18px;max-width:800px">From a wish <span style="background:var(--ofh-grad-star);-webkit-background-clip:text;background-clip:text;color:transparent">to a plan</span></h1>
       <p style="font-size:clamp(1.02rem,1.7vw,1.22rem);color:#C2BAD9;max-width:620px;margin:0 auto 28px">Have your child start with “Make my plan”. Agree on a job together and decide how many stars it earns.</p>
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:14px">
         <a class="ofh-plan" href="/my-plan.html">Make my plan <span aria-hidden="true">→</span></a>
@@ -95,12 +94,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="parent" style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">On one or two phones</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">How to agree on the job</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">How to agree on the job</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">Start with step 1, then choose step 2 for one phone or step 3 for two phones.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:16px;max-width:860px;margin:0 auto">
       <sc-for list="{{ setupSteps }}" as="st" hint-placeholder-count="6">
-        <div data-reveal="1" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
+        <div data-reveal="1" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
           <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">{{ st.ic }}</div>
           <div>
             <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">{{ st.n }}</span>{{ st.h }}</h3>
@@ -118,7 +117,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="videoer" style="max-width:1080px;margin:0 auto;padding:56px 24px">
     <div data-reveal="1" style="max-width:680px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">How-to videos</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">See how the app works</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">See how the app works</h2>
       <p style="color:#B6AED4;font-size:1.06rem;margin:0">Videos show an earlier version. Use the steps above for the new plan.</p>
     </div>
     <div data-reveal="1" style="position:relative;width:100%;max-width:860px;margin:0 auto 26px;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 70px rgba(0,0,0,.5);background:#0a0a0a">
@@ -132,13 +131,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="concept" style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">First idea</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">One job, one movie night</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">One job, one movie night</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">“I can set the table. Could we have a movie night on Friday?” That’s all you need to get started.</p>
     </div>
     <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
       <sc-for list="{{ flow }}" as="s" hint-placeholder-count="4">
-        <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px 20px;text-align:center">
-          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.1rem;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861);box-shadow:0 8px 20px rgba(255,158,120,.35)">{{ s.n }}</div>
+        <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861);box-shadow:0 8px 20px rgba(255,158,120,.35)">{{ s.n }}</div>
           <h4 style="margin:0 0 7px;font-size:1.05rem;font-weight:700">{{ s.t }}</h4>
           <p style="margin:0;font-size:.9rem;color:#B6AED4">{{ s.d }}</p>
         </div>
@@ -154,12 +153,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Three building blocks</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Routines, tasks and cycles</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Routines, tasks and cycles</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">They look alike but work differently. Once you know the difference, setup becomes obvious — and you only need a few of each.</p>
     </div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
       <sc-for list="{{ blocks }}" as="b" hint-placeholder-count="3">
-        <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
+        <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
           <div style="width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">{{ b.ic }}</div>
           <h3 style="margin:0 0 4px;font-size:1.18rem;font-weight:700">{{ b.h }}</h3>
           <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8E86AE;margin-bottom:10px">{{ b.who }}</div>
@@ -192,13 +191,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">More options</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Add routines and tasks</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Add routines and tasks</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">Choose a routine when you need it. Try starting with one regular chore.</p>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:26px">
+      <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:26px">
         <div style="font-size:38px;margin-bottom:10px">📋</div>
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.2rem">Categories and routines</h3>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.2rem">Categories and routines</h3>
         <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Settings → Activities</div>
         <div data-html="{{ catBody }}" style="color:#B6AED4;font-size:.93rem;margin-bottom:12px"></div>
         <ul style="list-style:none;padding:0;margin:0">
@@ -207,9 +206,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
           <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span> Kids complete them on the family board or their own phone; you approve the star</li>
         </ul>
       </div>
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:26px">
+      <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:26px">
         <div style="font-size:38px;margin-bottom:10px">✅</div>
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.2rem">Tasks</h3>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.2rem">Tasks</h3>
         <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">The Chores tab</div>
         <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">Single actions under a category. Choose a type and, if you like, limit it to specific weekdays.</p>
         <ul style="list-style:none;padding:0;margin:0">
@@ -234,7 +233,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="child" style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#FFE0A6;margin-bottom:12px">Part 2 · On the iPad</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">The family board on the iPad</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">The family board on the iPad</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">On a shared iPad, children can see their goals and check off completed tasks.</p>
     </div>
     <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:center">
@@ -265,7 +264,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Nice extras</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Calendar and weather</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Calendar and weather</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">With calendar and location access, the board can show family events and local weather.</p>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
@@ -284,28 +283,28 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="plans" style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:680px;margin:0 auto 38px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">For parents</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Free for up to two children</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Free for up to two children</h2>
       <p style="color:#B6AED4;font-size:1.06rem;margin:0">Keep the free plan as long as you like. A parent can choose Plus in the app.</p>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin:0 auto">
       <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem">Free</h3>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem">Free</h3>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Up to 2 children and 2 parents</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Child’s phone and shared iPad board</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Morning and evening routines and chores</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Three rewards per round and one active savings goal per child</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Weekly allowance and manual payouts by a parent</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Up to 2 children and 2 parents</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Child’s phone and shared iPad board</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Morning and evening routines and chores</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Three rewards per round and one active savings goal per child</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Weekly allowance and manual payouts by a parent</li>
         </ul>
       </div>
       <div data-reveal="1" style="position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(255,197,61,.42);border-radius:24px;box-shadow:0 0 0 1px rgba(255,197,61,.18),0 22px 56px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem">OurFamilyHub Plus</h3>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem">OurFamilyHub Plus</h3>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Everything in the free plan</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Room for up to 6 children</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Custom routines, extra rewards and goals</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Shared savings goals for siblings</li>
-          <li style="padding:8px 0;font-size:.94rem;color:#D5CEEA;display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Automatic approval of small tasks</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Everything in the free plan</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Room for up to 6 children</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Custom routines, extra rewards and goals</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Shared savings goals for siblings</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Automatic approval of small tasks</li>
         </ul>
       </div>
     </div>
@@ -318,7 +317,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section id="faq" style="max-width:860px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="margin:0 auto 24px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Help & troubleshooting</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Frequently asked questions</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Frequently asked questions</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">Quick answers to what families ask most. Tap a question to expand it.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:12px">
@@ -341,8 +340,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #86e5be;outline-offset:5p
   <section data-reveal="1" style="max-width:920px;margin:24px auto 0;padding:0 24px">
     <div style="text-align:center;border-radius:30px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,rgba(168,85,247,.18),rgba(236,72,153,.12),rgba(255,197,61,.10));box-shadow:0 30px 70px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.10);padding:52px 28px">
       <div style="font-size:32px;margin-bottom:10px">🚀</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:-.5px;margin:0 0 12px">Try one wish</h2>
-      <p style="color:#D5CEEA;font-size:1.05rem;margin:0 auto 24px;max-width:480px">The rest can wait. Need help? <a href="support.html" style="color:#FFD08A;font-weight:600">Support is here</a></p>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:-.5px;margin:0 0 12px">Try one wish</h2>
+      <p style="color:var(--ofh-text-soft);font-size:1.05rem;margin:0 auto 24px;max-width:480px">The rest can wait. Need help? <a href="support.html" style="color:#FFD08A;font-weight:600">Support is here</a></p>
       <div style="display:flex;justify-content:center"><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" style="height:56px;width:auto"></a></div>
     </div>
   </section>

@@ -1,0 +1,71 @@
+/* ===========================================================================
+   Colors — OurFamilyHub
+   A deep-purple "night sky" canvas lit by a warm pink→gold star economy.
+   Base values are unified from the marketing site (index.html) and the iOS
+   app (DesignSystem.swift). Where the two differ slightly, both are kept:
+   the *-bright variants are the app's slightly more saturated values.
+   =========================================================================== */
+:root {
+  /* ---- Backgrounds (the night sky) ---- */
+  --ofh-bg-base:    #0B0A1F;  /* web canvas — near-black indigo */
+  --ofh-bg-purple:  #1B1147;  /* app primary bg — deep purple */
+  --ofh-bg-mid:     #3A1D6E;  /* mid purple — gradient stop */
+  --ofh-bg-deep:    #0F0A2E;  /* darkest purple — gradient end */
+  --ofh-bg-raise:   #14122B;  /* raised panel on the canvas */
+
+  /* ---- Brand accents ---- */
+  --ofh-pink:        #FF7EA5;  /* hot pink — primary accent (web) */
+  --ofh-pink-bright: #FF7AC6;  /* pink — app accent */
+  --ofh-gold:        #FFC861;  /* gold — stars, CTAs (web) */
+  --ofh-gold-bright: #FFD246;  /* gold — app star colour */
+  --ofh-mint:        #4ADE80;  /* green — success / "done" */
+  --ofh-mint-soft:   #34D399;  /* green — allowance / money */
+  --ofh-sky:         #5EC8FF;  /* sky blue — secondary accent */
+  --ofh-sky-soft:    #7FB0FF;  /* periwinkle — info / iPhone label */
+  --ofh-lilac:       #B693FF;  /* lilac — tertiary accent */
+  --ofh-lilac-soft:  #C79BFF;  /* lilac — eyebrow labels */
+  --ofh-coral:       #FF8A6B;  /* coral — app icon background */
+  --ofh-red:         #FF6B6B;  /* error / rejection */
+
+  /* ---- Per-child accent ring colours (cycle in profile order) ---- */
+  --ofh-child-1: var(--ofh-gold);   /* 1st child — gold  */
+  --ofh-child-2: var(--ofh-pink);   /* 2nd child — pink  */
+  --ofh-child-3: var(--ofh-sky);    /* 3rd child — sky   */
+  --ofh-child-4: var(--ofh-mint);   /* 4th child — mint  */
+  --ofh-child-5: var(--ofh-lilac);  /* 5th+ child — lilac */
+
+  /* ---- Text on the dark canvas ---- */
+  --ofh-text:        #F1ECFF;  /* primary — warm white */
+  --ofh-text-soft:   #C2BAD9;  /* body copy */
+  --ofh-text-muted:  #B6AED4;  /* secondary / supporting */
+  --ofh-text-dim:    #8E86AE;  /* captions / metadata */
+  --ofh-text-faint:  #5B5478;  /* dot separators, disabled */
+  --ofh-cream:       #FFF6E6;  /* warm display white (app) */
+
+  /* ---- Glass surfaces (translucent, sit on the canvas) ---- */
+  --ofh-card:        rgba(255,255,255,.05);  /* card fill */
+  --ofh-card-raise:  rgba(255,255,255,.07);  /* nested fill (app) */
+  --ofh-line:        rgba(255,255,255,.12);  /* card border / divider */
+  --ofh-line-soft:   rgba(255,255,255,.10);  /* inner divider */
+  --ofh-hairline:    rgba(255,255,255,.18);  /* control border */
+
+  /* ---- Native iOS admin surfaces (the parent / iPhone screens) ---- */
+  --ofh-ios-bg:      #000000;  /* true-black grouped-list bg */
+  --ofh-ios-row:     #1C1C1E;  /* grouped list row */
+  --ofh-ios-row-2:   #2C2C2E;  /* pressed / secondary row */
+  --ofh-ios-sep:     rgba(255,255,255,.10);  /* row separator */
+  --ofh-ios-label:   #8E8E93;  /* iOS section-header grey */
+
+  /* ---- Semantic aliases (prefer these in product code) ---- */
+  --surface-canvas:  var(--ofh-bg-base);
+  --surface-card:    var(--ofh-card);
+  --surface-line:    var(--ofh-line);
+  --text-body:       var(--ofh-text-soft);
+  --text-strong:     var(--ofh-text);
+  --text-meta:       var(--ofh-text-dim);
+  --accent-primary:  var(--ofh-pink);
+  --accent-star:     var(--ofh-gold);
+  --accent-success:  var(--ofh-mint);
+  --accent-info:     var(--ofh-sky);
+  --accent-danger:   var(--ofh-red);
+}
