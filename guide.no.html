@@ -38,6 +38,11 @@ img{display:block}
 .ofh-plan{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ofh-grad-warm);color:#21122e;font-weight:700;font-size:1rem;min-height:var(--ofh-tap);padding:14px 28px;border-radius:var(--ofh-radius-pill);box-shadow:var(--ofh-shadow-cta);transition:transform var(--ofh-dur-fast) var(--ofh-ease)}
 .ofh-plan:active{transform:scale(var(--ofh-press-scale))}
 .ofh-plan:hover{filter:brightness(1.09)}
+.ofh-turns{display:grid;gap:var(--ofh-space-2);color:var(--ofh-text-soft);font-size:clamp(1rem,1.6vw,1.16rem);line-height:1.5;text-wrap:pretty}
+.ofh-turns p{margin:0}
+.ofh-child{color:var(--ofh-gold)}
+.ofh-grown{color:var(--ofh-sky)}
+.ofh-demo-note{color:var(--ofh-text-muted);font-size:.94rem;text-wrap:pretty}
 a:focus-visible,button:focus-visible{outline:3px solid var(--ofh-cream);outline-offset:5px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}[data-reveal]{opacity:1!important;transform:none!important}}
 </style>
@@ -80,22 +85,25 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ofh-cream);outline-
   <!-- HERO -->
   <div style="max-width:1080px;margin:0 auto;padding:0 24px">
     <section style="text-align:center;padding:66px 0 40px">
-      <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:22px">⭐ Oppsettsguide for familien</span>
+      <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:22px">⭐ Demo for to · Én skjerm</span>
       <h1 style="font-family:var(--ofh-font-display);font-weight:700;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.04;letter-spacing:-1px;margin:0 auto 18px;max-width:800px">Fra ønske <span style="background:var(--ofh-grad-star);-webkit-background-clip:text;background-clip:text;color:transparent">til avtale</span></h1>
-      <p style="font-size:clamp(1.02rem,1.7vw,1.22rem);color:#C2BAD9;max-width:620px;margin:0 auto 28px">La barnet starte med «Lag min plan». Sammen velger dere hva som skal gjøres og hvor mange stjerner jobben gir.</p>
+      <div class="ofh-turns" style="max-width:640px;margin:0 auto var(--ofh-space-6)">
+        <p><strong class="ofh-child">Barnet starter.</strong> Velg et ønske og foreslå en jobb. Gi skjermen til den voksne.</p>
+        <p><strong class="ofh-grown">Den voksne tar over.</strong> Avtal planen med barnet og velg hvor mange stjerner jobben gir.</p>
+      </div>
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:14px">
-        <a class="ofh-plan" href="/min-plan.html">Lag min plan <span aria-hidden="true">→</span></a>
-        <a href="#parent" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.96rem;padding:13px 22px;border-radius:14px">Se oppsettet for foreldre</a>
+        <a class="ofh-plan" href="/min-plan.html" aria-label="Lag min plan – start demoen som barnet">Lag min plan <span aria-hidden="true">→</span></a>
+        <a href="#parent" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.96rem;padding:13px 22px;border-radius:14px">Sett opp appen som forelder</a>
         <a href="#videoer" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.96rem;padding:13px 22px;border-radius:14px">▶ Se videoene</a>
       </div>
-      <div style="color:#8E86AE;font-size:.88rem">Dere kan bruke én telefon. Bare en voksen trenger å logge inn.</div>
+      <div class="ofh-demo-note">Prøv demoen uten innlogging før dere laster ned. Planen følger ikke med inn i appen.</div>
     </section>
   </div>
   <section id="parent" style="max-width:1080px;margin:0 auto;padding:48px 24px">
     <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">På én telefon eller to</div>
-      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Slik avtaler dere jobben</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Start med det første steget og velg deretter veien som passer. På én telefon følger dere steg 2. På to telefoner følger dere steg 3.</p>
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">I appen · Én eller to telefoner</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Slik lager dere en avtale i appen</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Bare den voksne logger inn. Barnet starter i steg 1. Deler dere telefon, går dere til steg 2. Har barnet egen telefon, går dere til steg 3.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:16px;max-width:860px;margin:0 auto">
       <sc-for list="{{ setupSteps }}" as="st" hint-placeholder-count="6">
@@ -137,8 +145,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ofh-cream);outline-
     <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
       <sc-for list="{{ flow }}" as="s" hint-placeholder-count="4">
         <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
-          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861);box-shadow:0 8px 20px rgba(255,158,120,.35)">{{ s.n }}</div>
-          <h4 style="margin:0 0 7px;font-size:1.05rem;font-weight:700">{{ s.t }}</h4>
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#21122e;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(255,158,120,.35)">{{ s.n }}</div>
+          <h3 class="{{ s.role }}" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">{{ s.t }}</h3>
           <p style="margin:0;font-size:.9rem;color:#B6AED4">{{ s.d }}</p>
         </div>
       </sc-for>
@@ -393,10 +401,10 @@ class Component extends DCLogic {
       floaties:this._floaties,
       toggle:(e)=>this.toggle(e),
       flow:[
-        {"n":"1","t":"Velg et ønske","d":"Hva har du lyst på? En filmkveld sammen, nye hodetelefoner eller noe helt annet?"},
-        {"n":"2","t":"Foreslå en jobb","d":"Velg noe du har lyst til å bidra med. Kanskje du kan brette klær eller vanne plantene?"},
-        {"n":"3","t":"Avtal sammen","d":"Vis planen til en voksen. Bli enige om hvor mange stjerner jobben gir og hvor mange du trenger."},
-        {"n":"4","t":"Følg målet","d":"Kryss av når du er ferdig. Når jobben er godkjent, ser du hvor langt du har kommet."}
+        {"n":"1","t":"Barnet","d":"Velg filmkveld som ønske og foreslå å dekke bordet. Vis planen til den voksne.","role":"ofh-child"},
+        {"n":"2","t":"Den voksne","d":"Avtal med barnet at en filmkveld koster tre stjerner, og at jobben gir tre stjerner.","role":"ofh-grown"},
+        {"n":"3","t":"Barnet","d":"Dekk bordet og kryss av når du er ferdig. Nå er det den voksnes tur.","role":"ofh-child"},
+        {"n":"4","t":"Den voksne","d":"Sjekk bordet og godkjenn jobben. Barnet får tre stjerner. God filmkveld!","role":"ofh-grown"}
 
       ],
       blocks:[
@@ -406,11 +414,11 @@ class Component extends DCLogic {
       ],
       ruleOfThumb:'<h4 style="margin:0 0 4px;font-size:1.05rem">Tommelfingerregel</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Flere ordnede steg som gir én stjerne → <b '+b+'>Rutine</b>. En enkelthandling barnet rapporterer → <b '+b+'>Oppgave</b>. Noe hele familien gjør sammen, i takt → <b '+b+'>Syklus</b>.</p>',
       setupSteps:[
-        {"n":"1","ic":"🎯","h":"Barnet lager et forslag","hasTip":true,"body":"Velg «Lag min plan» i appen. Velg et ønske og en frivillig jobb. Vis planen til en voksen.","tip":"Utkastet finnes bare på skjermen. Vent med å lukke appen."},
-        {"n":"2","ic":"🤝","h":"Én telefon","hasTip":true,"body":"Velg «Gi telefonen til en forelder». Den voksne logger inn med Apple og oppretter eller velger barnets profil. Fortsett til steg 4.","tip":"Har dere allerede en familie, kan en invitert forelder bruke invitasjonskoden."},
-        {"n":"3","ic":"📱","h":"To telefoner","hasTip":true,"body":"Velg «Forelder» på den voksnes iPhone. Opprett familien eller logg inn. Lag en kode for barnets profil under «Koble barnets telefon». På barnets telefon velger dere «Jeg har fått en kode». Se gjennom planen og velg «Send til de voksne».","tip":"Telefonen er allerede koblet? Bruk «Lag min plan» i barnets visning."},
-        {"n":"4","ic":"⭐","h":"Avtal verdien","hasTip":true,"body":"En voksen ser gjennom planen. På en koblet telefon kommer den til «Forslag fra barna» hos forelderen. Velg hvor mange stjerner målet koster og hvor mange jobben gir. Godkjenn begge deler sammen.","tip":"En ekstrajobb er frivillig og kan gjøres én gang. Andre opptjente stjerner teller også mot målet."},
-        {"n":"5","ic":"✅","h":"Gjør jobben og kryss av","hasTip":true,"body":"Barnet krysser av etterpå. Når jobben er godkjent, ser barnet at stjernene teller. Gjennomfør det dere ble enige om når målet er nådd.","tip":"Ukelønn er valgfritt. Når den er på, øker stjernene saldoen. En voksen betaler ut pengene og registrerer det i appen."},
+        {"n":"1","ic":"🎯","h":"Barnet starter i appen","hasTip":true,"body":"Barnet trykker på «Lag min plan», velger et ønske og foreslår en frivillig jobb. Har dere prøvd demoen, må barnet legge inn ønsket og jobben på nytt.","tip":"Utkastet finnes bare på skjermen. Vent med å lukke appen."},
+        {"n":"2","ic":"🤝","h":"Én telefon · Gi den videre","hasTip":true,"body":"Barnet velger «Gi telefonen til en forelder» og gir telefonen til den voksne. Den voksne logger inn med Apple og oppretter eller velger barnets profil. Fortsett til steg 4.","tip":"Har dere allerede en familie, kan en invitert forelder bruke invitasjonskoden."},
+        {"n":"3","ic":"📱","h":"To telefoner · Koble med kode","hasTip":true,"body":"Den voksne velger «Forelder» på sin iPhone, logger inn og oppretter familien ved behov. Under «Koble barnets telefon» lager den voksne en kode for barnets profil. Barnet velger «Jeg har fått en kode» på sin mobil, skriver inn koden, ser gjennom planen og trykker på «Send til de voksne».","tip":"Telefonen er allerede koblet? Bruk «Lag min plan» i barnets visning."},
+        {"n":"4","ic":"⭐","h":"Den voksne setter antall stjerner","hasTip":true,"body":"Bruker dere to telefoner, finner den voksne planen under «Forslag fra barna». Når dere er enige, velger den voksne hvor mange stjerner målet krever og hvor mange jobben gir. Den voksne godkjenner både målet og jobben.","tip":"En ekstrajobb er frivillig og kan gjøres én gang. Andre opptjente stjerner teller også mot målet."},
+        {"n":"5","ic":"✅","h":"Barnet krysser av, den voksne godkjenner","hasTip":true,"body":"Barnet gjør jobben og krysser av. Den voksne sjekker jobben og godkjenner den for å gi barnet stjernene. Når målet er nådd, gjør dere det dere avtalte.","tip":"Ukelønn er valgfritt. Når den er på, øker stjernene saldoen. En voksen betaler ut pengene og registrerer det i appen."},
         {"n":"6","ic":"🖥️","h":"Legg til en tavle hvis dere vil","hasTip":true,"body":"Velg «Familietavle» på en iPad. Koble den til med koden en voksen lager under «Koble en familietavle».","tip":"Legg til rutiner senere hvis familien har bruk for dem."}
 
       ],

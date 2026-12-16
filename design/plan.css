@@ -116,3 +116,15 @@ dialog p{margin-top:var(--ofh-space-3)}
 .sky span:nth-child(12){left:77%;top:93%;font-size:30px}
 .sky span:nth-child(13){left:39%;top:81%;font-size:17px}
 .sky span:nth-child(14){left:28%;top:71%;font-size:20px}
+
+/* Text identifies the current role even without colour. The strip stays in view as the board scrolls. */
+.turnbar{display:flex;justify-content:space-between;gap:2px var(--ofh-space-3);flex-wrap:wrap;align-items:center;padding-bottom:var(--ofh-space-3);font-size:var(--ofh-text-sm);color:var(--ofh-text-soft)}
+.turnbar strong{font:600 1.25rem/1.25 var(--ofh-font-display)}
+.child{color:var(--ofh-gold)}
+.adult{color:var(--ofh-sky)}
+.pass{color:var(--ofh-lilac-soft)}
+.transfer h2{font-size:var(--ofh-text-h3)}
+.transfer p{margin-top:var(--ofh-space-2);color:var(--ofh-text-soft)}
+html{scroll-padding-top:120px}
+@media(max-width:400px){.turnbar{font-size:.75rem}.turnbar strong{font-size:1.06rem}}
+@media(max-height:440px){header{position:relative}html{scroll-padding-top:0}}

@@ -51,6 +51,11 @@ img{display:block}
 .ofh-plan{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ofh-grad-warm);color:#21122e;font-weight:700;font-size:1rem;min-height:var(--ofh-tap);padding:14px 28px;border-radius:var(--ofh-radius-pill);box-shadow:var(--ofh-shadow-cta);transition:transform var(--ofh-dur-fast) var(--ofh-ease)}
 .ofh-plan:active{transform:scale(var(--ofh-press-scale))}
 .ofh-plan:hover{filter:brightness(1.09)}
+.ofh-turns{display:grid;gap:var(--ofh-space-2);color:var(--ofh-text-soft);font-size:clamp(1rem,1.6vw,1.16rem);line-height:1.5;text-wrap:pretty}
+.ofh-turns p{margin:0}
+.ofh-child{color:var(--ofh-gold)}
+.ofh-grown{color:var(--ofh-sky)}
+.ofh-demo-note{color:var(--ofh-text-muted);font-size:.94rem;text-wrap:pretty}
 a:focus-visible,button:focus-visible{outline:3px solid var(--ofh-cream);outline-offset:5px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}[data-reveal]{opacity:1!important;transform:none!important}}
 </style>
@@ -102,11 +107,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ofh-cream);outline-
     <sc-if value="{{ isShowcase }}" hint-placeholder-val="{{ true }}">
     <section style="display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:72px 0 56px">
       <div>
-        <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:24px">⭐ Et forslag fra deg</span>
+        <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:24px">⭐ Demo for to · Én skjerm</span>
         <h1 style="font-family:var(--ofh-font-display);font-weight:700;font-size:clamp(2.5rem,5.2vw,4rem);line-height:1.04;letter-spacing:-1px;margin:0 0 18px">Hva ønsker <span style="background:var(--ofh-grad-star);-webkit-background-clip:text;background-clip:text;color:transparent">du deg?</span></h1>
-        <p style="font-size:clamp(1.05rem,1.7vw,1.25rem);color:#C2BAD9;max-width:520px;margin:0 0 28px">Velg et mål og foreslå en jobb du vil gjøre. Vis planen til en voksen. <b style="color:#F1ECFF">Dere bestemmer sammen hva som skal til.</b></p>
-        <div style="display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-bottom:16px"><a class="ofh-plan" href="/min-plan.html">Lag min plan <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/no-no?size=250x83" alt="Last ned i App Store" style="height:56px;width:auto"></a></div>
-        <div style="color:#C2BAD9;font-size:.94rem">Prøv i nettleseren uten innlogging.</div>
+        <div class="ofh-turns" style="max-width:520px;margin:0 0 var(--ofh-space-6)">
+          <p><strong class="ofh-child">Barnet starter.</strong> Velg et ønske og foreslå en jobb. Gi skjermen til den voksne.</p>
+          <p><strong class="ofh-grown">Den voksne tar over.</strong> Avtal planen med barnet og velg hvor mange stjerner jobben gir.</p>
+        </div>
+        <div style="display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-bottom:16px"><a class="ofh-plan" href="/min-plan.html" aria-label="Lag min plan – start demoen som barnet">Lag min plan <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/no-no?size=250x83" alt="Last ned i App Store" style="height:56px;width:auto"></a></div>
+        <div class="ofh-demo-note">Prøv demoen uten innlogging før dere laster ned. Planen følger ikke med inn i appen.</div>
 
       </div>
       <div style="position:relative;min-height:480px;display:flex;justify-content:center;align-items:center">
@@ -123,11 +131,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ofh-cream);outline-
     <!-- VARIANT B: CENTERED -->
     <sc-if value="{{ isCentered }}" hint-placeholder-val="{{ false }}">
     <section style="text-align:center;padding:74px 0 48px">
-      <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:24px">⭐ Et forslag fra deg</span>
+      <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:24px">⭐ Demo for to · Én skjerm</span>
       <h1 style="font-family:var(--ofh-font-display);font-weight:700;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.03;letter-spacing:-1.2px;margin:0 auto 18px;max-width:880px">Hva ønsker <span style="background:var(--ofh-grad-star);-webkit-background-clip:text;background-clip:text;color:transparent">du deg?</span></h1>
-      <p style="font-size:clamp(1.05rem,1.8vw,1.28rem);color:#C2BAD9;max-width:600px;margin:0 auto 30px">Velg et mål og foreslå en jobb du vil gjøre. Vis planen til en voksen. <b style="color:#F1ECFF">Dere bestemmer sammen hva som skal til.</b></p>
-      <div style="display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:16px;margin-bottom:16px"><a class="ofh-plan" href="/min-plan.html">Lag min plan <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/no-no?size=250x83" alt="Last ned i App Store" style="height:56px;width:auto"></a></div>
-      <div style="color:#C2BAD9;font-size:.94rem;margin-bottom:40px">Prøv i nettleseren uten innlogging.</div>
+      <div class="ofh-turns" style="max-width:640px;margin:0 auto var(--ofh-space-6)">
+        <p><strong class="ofh-child">Barnet starter.</strong> Velg et ønske og foreslå en jobb. Gi skjermen til den voksne.</p>
+        <p><strong class="ofh-grown">Den voksne tar over.</strong> Avtal planen med barnet og velg hvor mange stjerner jobben gir.</p>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:16px;margin-bottom:16px"><a class="ofh-plan" href="/min-plan.html" aria-label="Lag min plan – start demoen som barnet">Lag min plan <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/no-no?size=250x83" alt="Last ned i App Store" style="height:56px;width:auto"></a></div>
+      <div class="ofh-demo-note" style="margin-bottom:var(--ofh-space-10)">Prøv demoen uten innlogging før dere laster ned. Planen følger ikke med inn i appen.</div>
 
       <div style="position:relative;display:flex;justify-content:center;align-items:center;min-height:480px">
         <div style="position:absolute;width:440px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(236,72,153,.34),rgba(168,85,247,.22),transparent 68%);filter:blur(26px);animation:ofhPulse 5s ease-in-out infinite"></div>
@@ -144,11 +155,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ofh-cream);outline-
     <sc-if value="{{ isBoard }}" hint-placeholder-val="{{ false }}">
     <section style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:72px 0 56px">
       <div>
-        <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:24px">⭐ Et forslag fra deg</span>
+        <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:24px">⭐ Demo for to · Én skjerm</span>
         <h1 style="font-family:var(--ofh-font-display);font-weight:700;font-size:clamp(2.5rem,5vw,3.9rem);line-height:1.04;letter-spacing:-1px;margin:0 0 18px">Hva ønsker <span style="background:var(--ofh-grad-star);-webkit-background-clip:text;background-clip:text;color:transparent">du deg?</span></h1>
-        <p style="font-size:clamp(1.05rem,1.7vw,1.25rem);color:#C2BAD9;max-width:520px;margin:0 0 28px">Velg et mål og foreslå en jobb du vil gjøre. Vis planen til en voksen. <b style="color:#F1ECFF">Dere bestemmer sammen hva som skal til.</b></p>
-        <div style="display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-bottom:16px"><a class="ofh-plan" href="/min-plan.html">Lag min plan <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/no-no?size=250x83" alt="Last ned i App Store" style="height:56px;width:auto"></a></div>
-        <div style="color:#C2BAD9;font-size:.94rem">Prøv i nettleseren uten innlogging.</div>
+        <div class="ofh-turns" style="max-width:520px;margin:0 0 var(--ofh-space-6)">
+          <p><strong class="ofh-child">Barnet starter.</strong> Velg et ønske og foreslå en jobb. Gi skjermen til den voksne.</p>
+          <p><strong class="ofh-grown">Den voksne tar over.</strong> Avtal planen med barnet og velg hvor mange stjerner jobben gir.</p>
+        </div>
+        <div style="display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-bottom:16px"><a class="ofh-plan" href="/min-plan.html" aria-label="Lag min plan – start demoen som barnet">Lag min plan <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/no-no?size=250x83" alt="Last ned i App Store" style="height:56px;width:auto"></a></div>
+        <div class="ofh-demo-note">Prøv demoen uten innlogging før dere laster ned. Planen følger ikke med inn i appen.</div>
 
       </div>
       <div style="position:relative;animation:ofhBobC 7s ease-in-out infinite">
@@ -196,8 +210,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ofh-cream);outline-
     <div data-reveal="1" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
       <sc-for list="{{ steps }}" as="s" hint-placeholder-count="4">
         <div style="position:relative;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
-          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861);box-shadow:0 8px 20px rgba(255,158,120,.35)">{{ s.n }}</div>
-          <h4 style="margin:0 0 7px;font-size:1.05rem;font-weight:700">{{ s.t }}</h4>
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#21122e;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(255,158,120,.35)">{{ s.n }}</div>
+          <h3 class="{{ s.role }}" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">{{ s.t }}</h3>
           <p style="margin:0;font-size:.9rem;color:#B6AED4">{{ s.d }}</p>
         </div>
       </sc-for>
@@ -207,24 +221,24 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ofh-cream);outline-
   <!-- ============ TRE SKJERMER ============ -->
   <section id="funksjoner" style="max-width:1120px;margin:0 auto;padding:56px 24px">
     <div data-reveal="1" style="max-width:720px;margin:0 auto 34px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Mobil og familietavle</div>
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">I appen · Mobil og familietavle</div>
       <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Én telefon holder</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Bruk samme telefon og gi den til en forelder når planen er klar. Har barnet egen mobil, kan dere koble den til med en kode fra forelderen.</p>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Barnet lager forslaget i appen og gir telefonen til den voksne. Bare den voksne logger inn og godkjenner planen. Har barnet egen mobil, kan barnet koble den til med en kode fra den voksne og sende forslaget derfra.</p>
     </div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start">
       <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 22px">
         <div style="font-size:.74rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#FFC861;margin-bottom:6px">Forelderens iPhone</div>
         <h3 style="font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem;margin:0 0 8px">«I dag»</h3>
-        <p style="margin:0;color:#B6AED4;font-size:.95rem">Se barnets forslag, avtal stjerneverdien og godkjenn jobben når den er gjort.</p>
+        <p style="margin:0;color:#B6AED4;font-size:.95rem">Den voksne avtaler planen med barnet, setter antall stjerner og godkjenner jobben når den er gjort.</p>
         <div class="ofh-phone" style="margin:18px auto 14px;max-width:240px"><img src="nettside-bilder/3.9/nb-today.jpg" alt="«I dag» på forelderens iPhone" loading="lazy"></div>
         <ul style="list-style:none;padding:0;margin:0"><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Godkjenn flere oppgaver samtidig</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Barnas stjerner og saldo samlet</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Været med påkledningstips</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Innstillingene bak tannhjulet</span></li></ul>
       </div>
       <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 22px">
         <div style="font-size:.74rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#FFC861;margin-bottom:6px">Barnets telefon</div>
         <h3 style="font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem;margin:0 0 8px">Meg · Min dag</h3>
-        <p style="margin:0;color:#B6AED4;font-size:.95rem">Følg målet, se hva som venter på en voksen, og velg om du vil gjøre en ekstrajobb.</p>
+        <p style="margin:0;color:#B6AED4;font-size:.95rem">Barnet foreslår en jobb, krysser av når den er gjort og ser hvor mange stjerner som gjenstår.</p>
         <div class="ofh-phone" style="margin:18px auto 14px;max-width:240px"><img src="nettside-bilder/3.9/nb-myday.jpg" alt="«Min dag» på barnets telefon" loading="lazy"></div>
-        <ul style="list-style:none;padding:0;margin:0"><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Saldo, ukelønn og sparemål</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Dagens oppgaver som en enkel liste</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Be en voksen om utbetaling</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Koblet med en kode fra deg</span></li></ul>
+        <ul style="list-style:none;padding:0;margin:0"><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Saldo, ukelønn og sparemål</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Dagens oppgaver som en enkel liste</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Be en voksen om utbetaling</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Koblet med en kode fra den voksne</span></li></ul>
       </div>
       <div data-reveal="1" style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 22px">
         <div style="font-size:.74rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#FFC861;margin-bottom:6px">Familietavla på iPad</div>
@@ -495,10 +509,10 @@ class Component extends DCLogic {
       swB: hv === 'centered' ? active : idle,
       swC: hv === 'board' ? active : idle,
       steps: [
-        {"n":"1","t":"Velg et ønske","d":"Hva har du lyst på? En filmkveld sammen, nye hodetelefoner eller noe helt annet?"},
-        {"n":"2","t":"Foreslå en jobb","d":"Velg noe du har lyst til å bidra med. Kanskje du kan brette klær eller vanne plantene?"},
-        {"n":"3","t":"Avtal sammen","d":"Vis planen til en voksen. Bli enige om hvor mange stjerner jobben gir og hvor mange du trenger."},
-        {"n":"4","t":"Følg målet","d":"Kryss av når du er ferdig. Når jobben er godkjent, ser du hvor langt du har kommet."}
+        {"n":"1","t":"Barnet","d":"Velg filmkveld som ønske og foreslå å dekke bordet. Vis planen til den voksne.","role":"ofh-child"},
+        {"n":"2","t":"Den voksne","d":"Avtal med barnet at en filmkveld koster tre stjerner, og at jobben gir tre stjerner.","role":"ofh-grown"},
+        {"n":"3","t":"Barnet","d":"Dekk bordet og kryss av når du er ferdig. Nå er det den voksnes tur.","role":"ofh-child"},
+        {"n":"4","t":"Den voksne","d":"Sjekk bordet og godkjenn jobben. Barnet får tre stjerner. God filmkveld!","role":"ofh-grown"}
 
       ],
       parentFeatures: [

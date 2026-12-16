@@ -12,7 +12,10 @@
 </head>
 <body>
 <div class="sky" aria-hidden="true"><span>⭐</span><span>✨</span><span>🌟</span><span>💫</span><span>🌙</span><span>✨</span><span>⭐</span><span>💫</span><span>✨</span><span>🌟</span><span>⭐</span><span>✨</span><span>🌟</span><span>⭐</span></div>
-<header><div class="head container"><div class="brand"><img alt="" src="icon.png" width="34" height="34">OurFamilyHub</div><nav aria-label="Valg" class="nav" id="nav"></nav></div></header>
+<header><div class="head container"><div class="brand"><img alt="" src="icon.png" width="34" height="34">OurFamilyHub</div><nav aria-label="Valg" class="nav" id="nav"></nav></div>
+  <div class="container turnbar"><strong id="turn" role="status" aria-live="polite" aria-atomic="true"></strong>
+    <span>Demo for to · Én skjerm</span></div>
+</header>
 <main id="main" class="container"><noscript>Slå på JavaScript for å prøve planen på denne enheten.</noscript></main>
 <footer class="container"><span><span aria-hidden="true">🔒</span>Alt blir på denne skjermen.</span><span>Demo · Planen forsvinner når du lukker eller laster inn siden på nytt.</span></footer>
 <dialog id="reset" aria-labelledby="sure"><h2 id="sure">Starte på nytt?</h2><p>Planen og stjernene i demoen blir borte.</p><button type="button" data-do="clear" class="cta">Ja, start på nytt</button><button type="button" data-do="cancel" class="mini" autofocus>Behold planen</button></dialog>
@@ -23,7 +26,7 @@
 const el = id => document.getElementById(id);
 const goals = [['phones','Hodetelefoner'],['movie','Filmkveld sammen'],['ball','En ny fotball'],['camp','Telttur med familien']];
 const jobs = [['table','Dekke bordet'],['fold','Brette klær'],['plant','Vanne plantene'],['clean','Støvsuge stua']];
-const initial = () => ({stage:0, goal:null, job:null, cost:3, value:3, earned:0, retry:false});
+const initial = () => ({stage:0, handoff:null, goal:null, job:null, cost:3, value:3, earned:0, retry:false});
 let p = initial();
 const safe = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const glyphs = {phones:'🎧', movie:'🍿', ball:'⚽', camp:'🏕️', table:'🍽️', fold:'🧦', plant:'🌱', clean:'🧹', star:'⭐', go:'→', back:'←', redo:'↻'};
@@ -32,7 +35,7 @@ const btn = (action,label,cls='cta') => '<button type="button" class="'+cls+'" d
 const stars = n => n+' '+(n === 1 ? 'stjerne' : 'stjerner');
 function intro(kicker,title,body,step=0){
   const ticks = step ? [1,2,3].map(i => '<i class="'+(i<=step?'on':'')+'"></i>').join('') : '';
-  return '<section class="intro"><div class="step">'+ticks+'<span>'+kicker.replace(/[0-9]+/g, '<span class="number">$&</span>')+'</span></div><h1 tabindex="-1" id="title">'+title+'</h1><p class="lead">'+body+'</p></section>';
+  return '<section class="intro"><div class="step">'+ticks+'<span>'+kicker.replace(/[0-9]+/g, '<span class="number">$&</span>')+'</span></div><h1 tabindex="-1" id="title" aria-describedby="turn">'+title+'</h1><p class="lead">'+body+'</p></section>';
 }
 function picker(){
   const wish = p.stage===0, list = wish ? goals : jobs, choice = wish ? p.goal : p.job;
@@ -51,7 +54,7 @@ function field(id,label,caption,min,max) {
   return '<section class="row"><label for="'+id+'"><span class="flag">'+caption+'</span><span class="name"><bdi>'+safe(label)+'</bdi></span></label><div class="line"><span class="small">'+(id==='cost'?'Målet i stjerner':'Stjerner for jobben')+'</span><div class="stepper">'+btn(id+'-less','−','dec')+'<input id="'+id+'" type="number" inputmode="numeric" min="'+min+'" max="'+max+'" value="'+p[id]+'" required>'+btn(id+'-more','+','inc')+'</div></div></section>';
 }
 function terms(){
-  return '<form class="panel" id="terms" autocomplete="off">'+field('cost',p.goal[1],'Ønske',3,1000)+field('value',p.job[1],'Frivillig engangsjobb',1,50)+'<p class="note" id="summary" aria-live="polite"></p><button type="submit" class="cta ok">Avtal mål og jobb '+art('go')+'</button><p class="small">Dette er kun en demo. Ingen penger overføres.</p></form>'+btn('back','Vi vil endre forslaget','mini');
+  return '<form class="panel" id="terms" autocomplete="off">'+field('cost',p.goal[1],'Ønske',3,1000)+field('value',p.job[1],'Frivillig engangsjobb',1,50)+'<p class="note" id="summary" aria-live="polite"></p><button type="submit" class="cta ok">Bekreft avtalen '+art('go')+'</button><p class="small">Dette er kun en demo. Ingen penger overføres.</p></form>'+btn('edit','La barnet endre forslaget','mini');
 }
 function readTerms(){
   let valid = true;
@@ -70,83 +73,115 @@ function readTerms(){
 }
 function track(){
   const paid = p.earned>0;
-  const jobStatus = paid ? 'Godkjent og ferdig' : p.stage===4 ? 'Frivillig ekstrajobb' : 'Venter på en voksen';
-  return '<section class="panel"><div class="flag">Sparemålet</div>'+entry(p.goal,'Jeg ønsker meg')+'<div class="track"><div class="line"><b class="count">'+Math.min(p.earned,p.cost)+' av '+stars(p.cost)+'</b>'+art('star')+'</div><progress aria-label="Fremgang mot målet" value="'+Math.min(p.cost,p.earned)+'" max="'+p.cost+'"></progress></div><div class="task'+(paid?' done':'')+'"><span class="flag">'+jobStatus+'</span>'+entry(p.job,(paid?'Fikk ':'Gir ')+stars(p.value))+'</div></section>';
+  const jobStatus = paid ? 'Godkjent og ferdig' : p.stage===4 ? 'Frivillig ekstrajobb' : 'Barnet har meldt jobben ferdig';
+  return '<section class="panel"><div class="flag">Sparemålet</div>'+entry(p.goal,p.stage===5?'Barnets ønske':'Jeg ønsker meg')+'<div class="track"><div class="line"><b class="count">'+Math.min(p.earned,p.cost)+' av '+stars(p.cost)+'</b>'+art('star')+'</div><progress aria-label="Fremgang mot målet" value="'+Math.min(p.cost,p.earned)+'" max="'+p.cost+'"></progress></div><div class="task'+(paid?' done':'')+'"><span class="flag">'+jobStatus+'</span>'+entry(p.job,(paid?'Fikk ':'Gir ')+stars(p.value))+'</div></section>';
 }
 function parentInfo(){
   return '<div class="info"><p>For voksne · Dette er en forhåndsvisning. Planen følger ikke med inn i appen.</p><a href="https://apps.apple.com/no/app/ourfamilyhub/id6775283053" target="_blank" rel="noopener noreferrer">Se dagens app i App Store ↗</a></div>';
 }
+
+// Roles in this shared-screen demo are prompts, never account permissions.
+const roles = {child:'Barnets tur', adult:'Den voksnes tur', pass:'Gi skjermen videre'};
+const child = stage => stage!==3 && stage!==5;
+function handoff(to,reason){
+  p.handoff = {to,reason};
+  render();
+}
 function render(focus=true) {
   let left='',right='';
-  switch (p.stage) {
+  const role = p.handoff ? 'pass' : child(p.stage) ? 'child' : 'adult';
+  const turn = el('turn');
+  turn.className = role;
+  turn.textContent = roles[role];
+  if(p.handoff){
+    const {to,reason} = p.handoff;
+    const nextChild = child(to);
+    left=intro(reason,nextChild?'Gi skjermen <em>til barnet.</em>':'Gi skjermen <em>til en voksen.</em>',nextChild?'La barnet trykke på knappen for å fortsette.':'La den voksne trykke på knappen for å fortsette.');
+    const who = nextChild?'Barnet tar over':'Den voksne tar over';
+    const next = {0:'Velg et nytt ønske.',2:'Du kan endre ønsket eller jobben før dere avtaler stjernene.',3:'Se forslaget og bestem hvor mange stjerner som trengs.',4:'Se avtalen og meld fra når du er ferdig med jobben.',5:'Sjekk jobben før du gir stjerner.',6:'Se hvor mange stjerner du har fått.'};
+    right='<section class="panel transfer '+(nextChild?'child':'adult')+'"><h2>'+who+'</h2><p>'+next[to]+'</p>'+btn('take', (nextChild?'Jeg er barnet':'Jeg er den voksne')+' '+art('go'))+'</section>';
+  } else switch (p.stage) {
     case 0:
-      left=intro('Min plan · 1 av 3','Hva ønsker <em>du deg?</em>','Velg noe du har lyst på, eller noe du vil gjøre sammen med familien.',1);
+      left=intro('Min plan · 1 av 3','Hva ønsker <em>du deg?</em>','Du velger et ønske og foreslår en jobb. Den voksne setter antall stjerner og godkjenner jobben.',1);
       right=picker();break;
     case 1:
-      left=intro('Min plan · 2 av 3','Hva vil <em>du gjøre?</em>','Foreslå en ekstrajobb du har lyst til å prøve. Du og en voksen bestemmer sammen.',2);
+      left=intro('Min plan · 2 av 3','Hva vil <em>du gjøre?</em>','Velg en ekstrajobb du har lyst til å prøve, eller skriv ditt eget forslag.',2);
       right=picker();break;
     case 2:
-      left=intro('Min plan · 3 av 3','Her er <em>ideen din!</em>','Vis planen til en voksen når det passer. Dere kan endre forslaget sammen.',3);
-      right=ticket()+btn('adult','Gi skjermen til en voksen '+art('go'))+btn('back','Endre jobben','mini');break;
+      left=intro('Min plan · 3 av 3','Her er <em>ideen din!</em>','Er du fornøyd? Vis forslaget til en voksen. Ingenting er avtalt ennå.',3);
+      right=ticket()+btn('adult','Vis planen til en voksen '+art('go'))+btn('back','Endre jobben','mini')+btn('wish','Endre ønsket','mini');break;
     case 3:
-      left=intro('Til den voksne','Hva kan dere <em>avtale?</em>','Bli enige om hva som skal til. Dere velger selv hvor mange stjerner som passer.');
+      left=intro('Barnets forslag','Hvor mange <em>stjerner?</em>','Snakk med barnet. Du bestemmer hvor mange stjerner målet krever og hvor mange jobben gir.');
       right=terms()+parentInfo();break;
     case 4:
-      left=intro('Din tur','Klar for <em>jobben?</em>',p.retry?'Avtal med den voksne hva som gjenstår før du prøver igjen.':'Prøv demoen som om du har gjort jobben. Den voksne får se det på neste skjerm.');
-      right=track()+btn('submit','Jobben er gjort '+art('go'));break;
+      left=intro('Avtalen din','Er du <em>ferdig?</em>',p.retry?'Spør den voksne hva som mangler. Når du er klar, kan du melde fra på nytt.':'I demoen kan du late som du har gjort jobben. Si fra til den voksne, så kan du få stjernene.');
+      right=track()+btn('submit','Jeg er ferdig '+art('go'));break;
     case 5:
-      left=intro('Du har gjort ditt','Nå kan du <em>ta fri.</em>','Jobben venter på svar. Stjernene kommer når en voksen godkjenner på denne skjermen.');
-      right=track()+btn('review','Til den voksne '+art('go'));break;
-    case 6:
-      left=intro('Til den voksne','Er jobben <em>ferdig?</em>','Godkjenn én gang for å se hvordan stjernene teller mot målet i demoen.');
-      right=track()+btn('approve','Godkjenn og gi '+stars(p.value),'cta ok')+btn('retry','Det gjenstår litt','mini')+parentInfo();break;
-    case 7:{
+      left=intro('Barnet er klart','Er jobben <em>gjort?</em>','Sjekk jobben. Du kan gi stjernene nå eller be barnet gjøre ferdig det som mangler.');
+      right=track()+btn('approve','Godkjenn og gi '+stars(p.value),'cta ok')+btn('retry','Be barnet prøve igjen','mini')+parentInfo();break;
+    case 6:{
       const reached = p.earned>=p.cost;
-      left=intro('Jobben er godkjent',reached?'Du klarte <em>det!</em>':'Du er <em>i gang!</em>',reached?'Du har nådd målet i demoen. Snakk med en voksen om hva dere vil gjøre sammen.':'Det er '+stars(p.cost-p.earned)+' igjen til målet. Kanskje dere kommer på en ny jobb sammen?');
+      left=intro('Den voksne har godkjent jobben',reached?'Du klarte <em>det!</em>':'Du er <em>i gang!</em>',reached?'Du har nådd målet i demoen. Snakk med en voksen om hva dere vil gjøre sammen.':'Det er '+stars(p.cost-p.earned)+' igjen til målet. Kanskje dere kommer på en ny jobb sammen?');
       right=track()+btn('new','Prøv en ny plan '+art('redo'),'cta ok');break;
     }
   }
-  const back = [1,2,3,4,6].includes(p.stage);
-  el('nav').innerHTML=(back ? btn('back',art('back')+'Tilbake','btn') : '')+(p.stage===0?'<span class="flag">Demo</span>':btn('reset',art('redo')+'<span>Start på nytt</span>','btn reset'));
+  const back = !p.handoff && (p.stage===1 || p.stage===2);
+  el('nav').innerHTML=(back ? btn('back',art('back')+'Tilbake','btn') : '')+(!p.stage||p.handoff?'':btn('reset',art('redo')+'<span>Start på nytt</span>','btn reset'));
   const resetButton = document.querySelector('[data-do="reset"]');
   if(resetButton) resetButton.setAttribute('aria-label','Start på nytt');
   el('main').innerHTML=left+'<div class="board">'+right+'</div>';
-  if(p.stage===3) readTerms();
+  if(!p.handoff && p.stage===3) readTerms();
   if(focus){
     el('title').focus({preventScroll:true});
     window.scrollTo(0,0);
   }
 }
 function choose(item){
+  if(!item || p.handoff) return;
   if(p.stage===0){ p.goal=item; p.stage=1; }
   else if(p.stage===1){ p.job=item; p.stage=2; }
   else return;
   render();
 }
 document.addEventListener('input',e=>{
-  if(e.target.id==='own') el('next').disabled=!e.target.value.trim();
-  if(e.target.id==='value'||e.target.id==='cost') readTerms();
+  if(p.handoff) return;
+  if(e.target.id==='own' && p.stage<2) el('next').disabled=!e.target.value.trim();
+  if(p.stage===3&&(e.target.id==='value'||e.target.id==='cost')) readTerms();
 });
 document.addEventListener('submit',e=>{
   e.preventDefault();
-  if(e.target.id==='custom'){
+  if(p.handoff) return;
+  if(e.target.id==='custom' && p.stage<2){
     const text=el('own').value.trim();
     if(text && text.length<=60) choose(['star',text]);
   }else if(e.target.id==='terms'&&p.stage===3&&readTerms()){
-    p.stage=4; p.retry=false;render();
+    p.retry=false; handoff(4,'Avtalen er klar');
   }
 });
 document.addEventListener('click',e=>{
   const control=e.target.closest('button[data-do]');
   if(!control||control.disabled) return;
   const action=control.dataset.do;
+  if(p.handoff){
+    if(action==='take'){p.stage=p.handoff.to;p.handoff=null;render();}
+    return;
+  }
+  if(el('reset').open){
+    if(action==='cancel') el('reset').close();
+    if(action==='clear'){
+      const wasChild=child(p.stage);
+      el('reset').close();p=initial();
+      if(wasChild) render();
+      else handoff(0,'Ny plan');
+    }
+    return;
+  }
   if(action==='reset'||action==='new'){el('reset').showModal();return;}
-  if(action==='cancel'){el('reset').close();return;}
-  if(action==='clear'){el('reset').close();p=initial();render();return;}
   if(action.startsWith('pick-')){
     return choose((p.stage===0?goals:jobs)[Number(action.slice(5))]);
   }
   if(action.startsWith('cost-')||action.startsWith('value-')){
+    if(p.stage!==3) return;
     const [key,sign]=action.split('-'), input=el(key);
     if(!input.validity.valid) input.value=String(p[key]);
     else if(sign==='more') input.stepUp();
@@ -154,14 +189,13 @@ document.addEventListener('click',e=>{
     readTerms();
     return;
   }
-  if(action==='back'&&[1,2,3,4,6].includes(p.stage)) p.stage--;
-  else if(action==='adult'&&p.stage===2) p.stage=3;
-  else if(action==='submit'&&p.stage===4) p.stage=5;
-  else if(action==='review'&&p.stage===5) p.stage=6;
-  else if(action==='retry'&&p.stage===6) {p.stage=4;p.retry=true;}
-  else if(action==='approve'&&p.stage===6) {p.earned=p.value;p.stage=7;}
-  else return;
-  render();
+  if(action==='back' && (p.stage===1 || p.stage===2)){p.stage--;render();}
+  else if(action==='wish' && p.stage===2){p.stage=0;render();}
+  else if(action==='adult' && p.stage===2) handoff(3,'Forslaget er klart');
+  else if(action==='edit' && p.stage===3) handoff(2,'Endre forslaget');
+  else if(action==='submit' && p.stage===4) handoff(5,'Jobben er meldt ferdig');
+  else if(action==='retry' && p.stage===5){p.retry=true;handoff(4,'Litt igjen');}
+  else if(action==='approve' && p.stage===5){p.earned=p.value;handoff(6,'Jobben er godkjent');}
 });
 window.addEventListener('pageshow',event=>{ if(event.persisted){el('reset').close();p=initial();render(false);} });
 render(false);

@@ -12,7 +12,10 @@
 </head>
 <body>
 <div class="sky" aria-hidden="true"><span>⭐</span><span>✨</span><span>🌟</span><span>💫</span><span>🌙</span><span>✨</span><span>⭐</span><span>💫</span><span>✨</span><span>🌟</span><span>⭐</span><span>✨</span><span>🌟</span><span>⭐</span></div>
-<header><div class="head container"><div class="brand"><img alt="" src="icon.png" width="34" height="34">OurFamilyHub</div><nav aria-label="Options" class="nav" id="nav"></nav></div></header>
+<header><div class="head container"><div class="brand"><img alt="" src="icon.png" width="34" height="34">OurFamilyHub</div><nav aria-label="Options" class="nav" id="nav"></nav></div>
+  <div class="container turnbar"><strong id="turn" role="status" aria-live="polite" aria-atomic="true"></strong>
+    <span>Demo for two · One screen</span></div>
+</header>
 <main id="main" class="container"><noscript>Turn on JavaScript to try making a plan on this device.</noscript></main>
 <footer class="container"><span><span aria-hidden="true">🔒</span>Your plan stays on this screen.</span><span>Demo · Closing or reloading this page clears your plan.</span></footer>
 <dialog id="reset" aria-labelledby="sure"><h2 id="sure">Start over?</h2><p>This clears your plan and the stars you earned in the demo.</p><button type="button" data-do="clear" class="cta">Yes, start over</button><button type="button" data-do="cancel" class="mini" autofocus>Keep my plan</button></dialog>
@@ -23,7 +26,7 @@
 const el = id => document.getElementById(id);
 const goals = [['phones','Headphones'],['movie','Family movie night'],['ball','A new soccer ball'],['camp','A family camping trip']];
 const jobs = [['table','Set the table'],['fold','Fold the laundry'],['plant','Water the plants'],['clean','Vacuum the living room']];
-const initial = () => ({stage:0, goal:null, job:null, cost:3, value:3, earned:0, retry:false});
+const initial = () => ({stage:0, handoff:null, goal:null, job:null, cost:3, value:3, earned:0, retry:false});
 let p = initial();
 const safe = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const glyphs = {phones:'🎧', movie:'🍿', ball:'⚽', camp:'🏕️', table:'🍽️', fold:'🧦', plant:'🌱', clean:'🧹', star:'⭐', go:'→', back:'←', redo:'↻'};
@@ -32,7 +35,7 @@ const btn = (action,label,cls='cta') => '<button type="button" class="'+cls+'" d
 const stars = n => n+' '+(n === 1 ? 'star' : 'stars');
 function intro(kicker,title,body,step=0){
   const ticks = step ? [1,2,3].map(i => '<i class="'+(i<=step?'on':'')+'"></i>').join('') : '';
-  return '<section class="intro"><div class="step">'+ticks+'<span>'+kicker.replace(/[0-9]+/g, '<span class="number">$&</span>')+'</span></div><h1 tabindex="-1" id="title">'+title+'</h1><p class="lead">'+body+'</p></section>';
+  return '<section class="intro"><div class="step">'+ticks+'<span>'+kicker.replace(/[0-9]+/g, '<span class="number">$&</span>')+'</span></div><h1 tabindex="-1" id="title" aria-describedby="turn">'+title+'</h1><p class="lead">'+body+'</p></section>';
 }
 function picker(){
   const wish = p.stage===0, list = wish ? goals : jobs, choice = wish ? p.goal : p.job;
@@ -51,7 +54,7 @@ function field(id,label,caption,min,max) {
   return '<section class="row"><label for="'+id+'"><span class="flag">'+caption+'</span><span class="name"><bdi>'+safe(label)+'</bdi></span></label><div class="line"><span class="small">'+(id==='cost'?'Stars needed':'Stars for the job')+'</span><div class="stepper">'+btn(id+'-less','−','dec')+'<input id="'+id+'" type="number" inputmode="numeric" min="'+min+'" max="'+max+'" value="'+p[id]+'" required>'+btn(id+'-more','+','inc')+'</div></div></section>';
 }
 function terms(){
-  return '<form class="panel" id="terms" autocomplete="off">'+field('cost',p.goal[1],'Wish',3,1000)+field('value',p.job[1],'Optional one-time job',1,50)+'<p class="note" id="summary" aria-live="polite"></p><button type="submit" class="cta ok">Agree on the goal and job '+art('go')+'</button><p class="small">This is a demo. No money changes hands.</p></form>'+btn('back','Change the plan','mini');
+  return '<form class="panel" id="terms" autocomplete="off">'+field('cost',p.goal[1],'Wish',3,1000)+field('value',p.job[1],'Optional one-time job',1,50)+'<p class="note" id="summary" aria-live="polite"></p><button type="submit" class="cta ok">Confirm the agreement '+art('go')+'</button><p class="small">This is a demo. No money changes hands.</p></form>'+btn('edit','Let the child edit the plan','mini');
 }
 function readTerms(){
   let valid = true;
@@ -65,88 +68,120 @@ function readTerms(){
       control.disabled = direction==='less' ? n<=Number(input.min) : n>=Number(input.max);
     }
   }
-  el('summary').textContent = !valid ? 'Use whole numbers from 3 to 1,000 for the goal and 1 to 50 for the job.' : p.cost>p.value ? 'After this job, you’ll still need '+stars(p.cost-p.value)+'. Other jobs can help you get there.' : 'One approved job is enough to reach the goal.';
+  el('summary').textContent = !valid ? 'Use whole numbers from 3 to 1,000 for the goal and 1 to 50 for the job.' : p.cost>p.value ? 'After this job, your child will still need '+stars(p.cost-p.value)+'. Other jobs can help you get there.' : 'One approved job is enough to reach the goal.';
   return valid;
 }
 function track(){
   const paid = p.earned>0;
-  const jobStatus = paid ? 'Approved and done' : p.stage===4 ? 'Optional extra job' : 'Waiting for a grown-up';
-  return '<section class="panel"><div class="flag">Savings goal</div>'+entry(p.goal,'My wish')+'<div class="track"><div class="line"><b class="count">'+Math.min(p.earned,p.cost)+' of '+stars(p.cost)+'</b>'+art('star')+'</div><progress aria-label="Progress toward your goal" value="'+Math.min(p.cost,p.earned)+'" max="'+p.cost+'"></progress></div><div class="task'+(paid?' done':'')+'"><span class="flag">'+jobStatus+'</span>'+entry(p.job,(paid?'Earned ':'Worth ')+stars(p.value))+'</div></section>';
+  const jobStatus = paid ? 'Approved and done' : p.stage===4 ? 'Optional extra job' : 'Your child marked this job as done';
+  return '<section class="panel"><div class="flag">Savings goal</div>'+entry(p.goal,p.stage===5?'Your child’s wish':'My wish')+'<div class="track"><div class="line"><b class="count">'+Math.min(p.earned,p.cost)+' of '+stars(p.cost)+'</b>'+art('star')+'</div><progress aria-label="Progress toward the goal" value="'+Math.min(p.cost,p.earned)+'" max="'+p.cost+'"></progress></div><div class="task'+(paid?' done':'')+'"><span class="flag">'+jobStatus+'</span>'+entry(p.job,(paid?'Earned ':'Worth ')+stars(p.value))+'</div></section>';
 }
 function parentInfo(){
   return '<div class="info"><p>For grown-ups · This is a preview. Your plan won’t transfer to the app.</p><a href="https://apps.apple.com/app/id6775283053" target="_blank" rel="noopener noreferrer">View the current app on the App Store ↗</a></div>';
 }
+
+// Roles in this shared-screen demo are prompts, never account permissions.
+const roles = {child:'Child’s turn', adult:'Grown-up’s turn', pass:'Switch turns'};
+const child = stage => stage!==3 && stage!==5;
+function handoff(to,reason){
+  p.handoff = {to,reason};
+  render();
+}
 function render(focus=true) {
   let left='',right='';
-  switch (p.stage) {
+  const role = p.handoff ? 'pass' : child(p.stage) ? 'child' : 'adult';
+  const turn = el('turn');
+  turn.className = role;
+  turn.textContent = roles[role];
+  if(p.handoff){
+    const {to,reason} = p.handoff;
+    const nextChild = child(to);
+    left=intro(reason,nextChild?'Pass the screen <em>to the child.</em>':'Pass the screen <em>to a grown-up.</em>',nextChild?'Let the child tap the button to continue.':'Let the grown-up tap the button to continue.');
+    const who = nextChild?'Child’s turn next':'Grown-up’s turn next';
+    const next = {0:'Pick a new wish.',2:'You can change the wish or job before you agree on the stars.',3:'Review the idea and set the stars.',4:'Check the plan and say when you’ve finished the job.',5:'Check the job before awarding stars.',6:'See how many stars you earned.'};
+    right='<section class="panel transfer '+(nextChild?'child':'adult')+'"><h2>'+who+'</h2><p>'+next[to]+'</p>'+btn('take', (nextChild?'I’m the child':'I’m the grown-up')+' '+art('go'))+'</section>';
+  } else switch (p.stage) {
     case 0:
-      left=intro('My plan · 1 of 3','What’s <em>your wish?</em>','Pick something you’d like to have or something you’d like to do with your family.',1);
+      left=intro('My plan · 1 of 3','What’s <em>your wish?</em>','You pick a wish and suggest a job. A grown-up sets the stars and approves the job.',1);
       right=picker();break;
     case 1:
-      left=intro('My plan · 2 of 3','How can <em>you help?</em>','Pick an extra job you’d like to try. You and a grown-up can decide together.',2);
+      left=intro('My plan · 2 of 3','What would <em>you like to do?</em>','Choose an extra job you’d like to try, or write your own idea.',2);
       right=picker();break;
     case 2:
-      left=intro('My plan · 3 of 3','Here’s <em>your plan!</em>','Show your plan to a grown-up when you’re ready. You can change it together.',3);
-      right=ticket()+btn('adult','Hand over to a grown-up '+art('go'))+btn('back','Change the job','mini');break;
+      left=intro('My plan · 3 of 3','Here’s <em>your idea!</em>','Happy with your idea? Show it to a grown-up. It’s still a suggestion.',3);
+      right=ticket()+btn('adult','Show my plan to a grown-up '+art('go'))+btn('back','Change the job','mini')+btn('wish','Change the wish','mini');break;
     case 3:
-      left=intro('For the grown-up','What’s <em>the deal?</em>','Decide together how many stars the goal takes and how many the job earns.');
+      left=intro('Your child’s idea','How many <em>stars?</em>','Talk it over with your child. You decide how many stars the goal takes and how many the job earns.');
       right=terms()+parentInfo();break;
     case 4:
-      left=intro('Your turn','Ready <em>to help?</em>',p.retry?'Ask your grown-up what’s left to do before you try again.':'Pretend you’ve finished the job. You can show your grown-up on the next screen.');
-      right=track()+btn('submit','I’ve done the job '+art('go'));break;
+      left=intro('Your plan','All <em>done?</em>',p.retry?'Ask your grown-up what’s left to do. Let them know when you’re ready to try again.':'Pretend you’ve done the job in this demo. Tell your grown-up so they can check it.');
+      right=track()+btn('submit','I’m done '+art('go'));break;
     case 5:
-      left=intro('You’ve done your part','Time for <em>a break.</em>','You’ll get your stars when a grown-up approves the job on this screen.');
-      right=track()+btn('review','For the grown-up '+art('go'));break;
-    case 6:
-      left=intro('For the grown-up','Is the job <em>done?</em>','Approve the job once to see the stars count toward the goal in this demo.');
-      right=track()+btn('approve','Approve and give '+stars(p.value),'cta ok')+btn('retry','There’s a little more to do','mini')+parentInfo();break;
-    case 7:{
+      left=intro('Ready to check','Is the job <em>done?</em>','Check the job. You can give the stars now or ask your child to finish what’s left.');
+      right=track()+btn('approve','Approve and give '+stars(p.value),'cta ok')+btn('retry','Ask the child to try again','mini')+parentInfo();break;
+    case 6:{
       const reached = p.earned>=p.cost;
-      left=intro('Job approved',reached?'You <em>did it!</em>':'You’re <em>on your way!</em>',reached?'You reached your goal in the demo. Talk to your grown-up about what you’d like to do together.':'You need '+stars(p.cost-p.earned)+' more to reach your goal. Can you think of another job together?');
+      left=intro('Your grown-up approved the job',reached?'You <em>did it!</em>':'You’re <em>on your way!</em>',reached?'You reached your goal in the demo. Talk to your grown-up about what you’d like to do together.':'You need '+stars(p.cost-p.earned)+' more to reach your goal. Can you think of another job together?');
       right=track()+btn('new','Try a new plan '+art('redo'),'cta ok');break;
     }
   }
-  const back = [1,2,3,4,6].includes(p.stage);
-  el('nav').innerHTML=(back ? btn('back',art('back')+'Back','btn') : '')+(p.stage===0?'<span class="flag">Demo</span>':btn('reset',art('redo')+'<span>Start over</span>','btn reset'));
+  const back = !p.handoff && (p.stage===1 || p.stage===2);
+  el('nav').innerHTML=(back ? btn('back',art('back')+'Back','btn') : '')+(!p.stage||p.handoff?'':btn('reset',art('redo')+'<span>Start over</span>','btn reset'));
   const resetButton = document.querySelector('[data-do="reset"]');
   if(resetButton) resetButton.setAttribute('aria-label','Start over');
   el('main').innerHTML=left+'<div class="board">'+right+'</div>';
-  if(p.stage===3) readTerms();
+  if(!p.handoff && p.stage===3) readTerms();
   if(focus){
     el('title').focus({preventScroll:true});
     window.scrollTo(0,0);
   }
 }
 function choose(item){
+  if(!item || p.handoff) return;
   if(p.stage===0){ p.goal=item; p.stage=1; }
   else if(p.stage===1){ p.job=item; p.stage=2; }
   else return;
   render();
 }
 document.addEventListener('input',e=>{
-  if(e.target.id==='own') el('next').disabled=!e.target.value.trim();
-  if(e.target.id==='value'||e.target.id==='cost') readTerms();
+  if(p.handoff) return;
+  if(e.target.id==='own' && p.stage<2) el('next').disabled=!e.target.value.trim();
+  if(p.stage===3&&(e.target.id==='value'||e.target.id==='cost')) readTerms();
 });
 document.addEventListener('submit',e=>{
   e.preventDefault();
-  if(e.target.id==='custom'){
+  if(p.handoff) return;
+  if(e.target.id==='custom' && p.stage<2){
     const text=el('own').value.trim();
     if(text && text.length<=60) choose(['star',text]);
   }else if(e.target.id==='terms'&&p.stage===3&&readTerms()){
-    p.stage=4; p.retry=false;render();
+    p.retry=false; handoff(4,'Plan agreed');
   }
 });
 document.addEventListener('click',e=>{
   const control=e.target.closest('button[data-do]');
   if(!control||control.disabled) return;
   const action=control.dataset.do;
+  if(p.handoff){
+    if(action==='take'){p.stage=p.handoff.to;p.handoff=null;render();}
+    return;
+  }
+  if(el('reset').open){
+    if(action==='cancel') el('reset').close();
+    if(action==='clear'){
+      const wasChild=child(p.stage);
+      el('reset').close();p=initial();
+      if(wasChild) render();
+      else handoff(0,'New plan');
+    }
+    return;
+  }
   if(action==='reset'||action==='new'){el('reset').showModal();return;}
-  if(action==='cancel'){el('reset').close();return;}
-  if(action==='clear'){el('reset').close();p=initial();render();return;}
   if(action.startsWith('pick-')){
     return choose((p.stage===0?goals:jobs)[Number(action.slice(5))]);
   }
   if(action.startsWith('cost-')||action.startsWith('value-')){
+    if(p.stage!==3) return;
     const [key,sign]=action.split('-'), input=el(key);
     if(!input.validity.valid) input.value=String(p[key]);
     else if(sign==='more') input.stepUp();
@@ -154,14 +189,13 @@ document.addEventListener('click',e=>{
     readTerms();
     return;
   }
-  if(action==='back'&&[1,2,3,4,6].includes(p.stage)) p.stage--;
-  else if(action==='adult'&&p.stage===2) p.stage=3;
-  else if(action==='submit'&&p.stage===4) p.stage=5;
-  else if(action==='review'&&p.stage===5) p.stage=6;
-  else if(action==='retry'&&p.stage===6) {p.stage=4;p.retry=true;}
-  else if(action==='approve'&&p.stage===6) {p.earned=p.value;p.stage=7;}
-  else return;
-  render();
+  if(action==='back' && (p.stage===1 || p.stage===2)){p.stage--;render();}
+  else if(action==='wish' && p.stage===2){p.stage=0;render();}
+  else if(action==='adult' && p.stage===2) handoff(3,'Idea ready');
+  else if(action==='edit' && p.stage===3) handoff(2,'Edit the idea');
+  else if(action==='submit' && p.stage===4) handoff(5,'Job marked as done');
+  else if(action==='retry' && p.stage===5){p.retry=true;handoff(4,'A little more to do');}
+  else if(action==='approve' && p.stage===5){p.earned=p.value;handoff(6,'Job approved');}
 });
 window.addEventListener('pageshow',event=>{ if(event.persisted){el('reset').close();p=initial();render(false);} });
 render(false);
