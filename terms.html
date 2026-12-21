@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FamilyHub — Terms of Service</title>
+<title>MyStellation — Terms of Service</title>
 <style>
   :root { color-scheme: light dark; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -21,8 +21,14 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 
 
   ttq.holdConsent();
-  ttq.load('D91CHVRC77U49J863US0');
-  ttq.page();
+  // Nothing is fetched from TikTok until the visitor has accepted. An earlier yes is kept in ofh-consent.
+  w.ofhPixel=function(){
+    if(w.ofhPixelOn)return;
+    w.ofhPixelOn=true;
+    ttq.load('D91CHVRC77U49J863US0');
+    ttq.page();
+  };
+  try{if(w.localStorage.getItem('ofh-consent')==='granted')w.ofhPixel();}catch(e){}
 }(window, document, 'ttq');
 </script>
 <!-- TikTok Pixel Code End -->
@@ -30,7 +36,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 <script>
 document.addEventListener('click',function(e){
   var t=e.target;var a=t&&t.closest?t.closest('a[href*="apps.apple.com"]'):null;
-  if(a&&window.ttq){
+  if(a&&window.ttq&&window.ofhPixelOn){
     var name=((a.textContent||'App Store').trim().replace(/\s+/g,' ')).slice(0,60);
     ttq.track('ClickButton',{content_name:name||'App Store',content_type:'product'});
   }
@@ -44,7 +50,7 @@ document.addEventListener('click',function(e){
   var T=no?{title:'Vi bruker informasjonskapsler',body:'Vi bruker TikTok-pixel for å måle besøk og forbedre markedsføringen vår. Du bestemmer — og kan ombestemme deg når som helst.',accept:'Godta',decline:'Avvis',more:'Personvern',privacy:'privacy.no.html',reopen:'Informasjonskapsler'}:{title:'We use cookies',body:'We use the TikTok pixel to measure visits and improve our marketing. You decide — and can change your mind anytime.',accept:'Accept',decline:'Decline',more:'Privacy',privacy:'privacy.html',reopen:'Cookies'};
   function get(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
   function set(v){try{localStorage.setItem(KEY,v);}catch(e){}}
-  function apply(v){try{if(window.ttq){if(v==='granted'){ttq.grantConsent();}else{ttq.revokeConsent();}}}catch(e){}}
+  function apply(v){try{if(v==='granted'){if(window.ofhPixel)ofhPixel();if(window.ttq)ttq.grantConsent();}else if(window.ttq&&window.ofhPixelOn){ttq.revokeConsent();}}catch(e){}}
   function el(tag,css,html){var n=document.createElement(tag);if(css)n.style.cssText=css;if(html!=null)n.innerHTML=html;return n;}
   function showReopen(){
     if(document.getElementById('ofh-cookie-reopen'))return;
@@ -79,17 +85,17 @@ document.addEventListener('click',function(e){
 </script>
 </head>
 <body>
-  <h1>FamilyHub Terms of Service</h1>
-  <p class="muted">Last updated: 11 August 2026</p>
+  <h1>MyStellation Terms of Service</h1>
+  <p class="muted">Last updated: December 21, 2026</p>
 
-  <p>These Terms of Service ("Terms") govern your use of the FamilyHub app ("the app"). By
-  downloading, accessing, or using FamilyHub, you agree to these Terms. If you do not agree,
+  <p>These Terms of Service ("Terms") govern your use of the MyStellation app, called Lommestjerner in Norwegian and previously OurFamilyHub ("the app"). By
+  downloading, accessing, or using MyStellation, you agree to these Terms. If you do not agree,
   do not use the app.</p>
 
   <p>The app is provided by <strong>Noema Holdings AS</strong> (Norwegian org. no. 938 008 345),
   Lilleruts vei 1, 1364 Fornebu, Norway ("we", "us", "our").</p>
 
-  <h2>1. Who may use FamilyHub</h2>
+  <h2>1. Who may use MyStellation</h2>
   <p>You must be at least 18 years old and the parent or legal guardian of any child whose
   profile you create. You are responsible for the information you enter about your family and
   for supervising children's use of the app on shared devices.</p>
@@ -99,10 +105,8 @@ document.addEventListener('click',function(e){
   ID secure. You are responsible for activity that occurs under your account.</p>
 
   <h2>3. Subscriptions and payments</h2>
-  <p>FamilyHub offers a free tier and optional paid subscriptions. Free use includes the
-  morning routine for up to two children. Premium features are available through a 14-day free
-  trial and then a paid subscription. Subscription pricing depends on the number of profiles
-  and the plan you choose, as shown in the app at the time of purchase.</p>
+  <p>MyStellation is free for up to two children, with no time limit. The optional Plus subscription adds room
+  for up to six children and more features. The price and billing period are shown in the app before you buy.</p>
   <p>All purchases are processed by Apple through your App Store account. Payment is charged to
   your Apple ID, and subscriptions renew automatically unless cancelled at least 24 hours
   before the end of the current period. You manage or cancel subscriptions in your Apple ID
@@ -120,13 +124,13 @@ document.addEventListener('click',function(e){
   you provide.</p>
 
   <h2>6. Third-party services</h2>
-  <p>FamilyHub relies on Apple (authentication, payments), Google Firebase (backend hosting),
+  <p>MyStellation relies on Apple (authentication, payments), Google Firebase (backend hosting),
   and optionally Google Calendar (read-only) and Apple WeatherKit. Your use of those features
   is also subject to the respective providers' terms. We are not responsible for third-party
   services.</p>
 
   <h2>7. Availability</h2>
-  <p>We aim to keep FamilyHub available and reliable but do not guarantee uninterrupted or
+  <p>We aim to keep MyStellation available and reliable but do not guarantee uninterrupted or
   error-free operation. Features may change, and we may suspend or discontinue parts of the
   service.</p>
 

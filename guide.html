@@ -1,114 +1,51 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="./support.js"></script>
-<!-- TikTok Pixel Code Start -->
-<script>
-!function (w, d, t) {
-  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
-var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
-;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+<link rel="stylesheet" href="design/styles.css">
+<title>MyStellation — How to agree on your first goal</title>
+<meta name="description" content="Start with a wish and an optional job. Learn how to use one phone together or link your child’s phone to the family.">
+<link rel="canonical" href="https://ourfamilyhub.no/guide.html">
+<link rel="alternate" hreflang="en" href="https://ourfamilyhub.no/guide.html">
+<link rel="alternate" hreflang="nb" href="https://ourfamilyhub.no/guide.no.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MyStellation">
+<meta property="og:title" content="MyStellation — How to agree on your first goal">
+<meta property="og:description" content="Start with a wish and an optional job. Learn how to use one phone together or link your child’s phone to the family.">
+<meta property="og:url" content="https://ourfamilyhub.no/guide.html">
+<meta property="og:image" content="https://ourfamilyhub.no/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="MyStellation — How to agree on your first goal">
+<meta name="twitter:description" content="Start with a wish and an optional job. Learn how to use one phone together or link your child’s phone to the family.">
+<meta name="twitter:image" content="https://ourfamilyhub.no/icon.png">
+<link rel="icon" href="icon.png">
 
-
-  ttq.holdConsent();
-  ttq.load('D91CHVRC77U49J863US0');
-  ttq.page();
-}(window, document, 'ttq');
-</script>
-<!-- TikTok Pixel Code End -->
-<!-- OFH event tracking -->
-<script>
-document.addEventListener('click',function(e){
-  var t=e.target;var a=t&&t.closest?t.closest('a[href*="apps.apple.com"]'):null;
-  if(a&&window.ttq){
-    var name=((a.textContent||'App Store').trim().replace(/\s+/g,' ')).slice(0,60);
-    ttq.track('ClickButton',{content_name:name||'App Store',content_type:'product'});
-  }
-},true);
-</script>
-<!-- OFH cookie consent -->
-<script>
-(function(){
-  var KEY='ofh-consent';
-  var no=/\.no\.html?($|[?#])/.test(location.pathname)||/(^|\/)[a-z]*\.no\b/.test(location.pathname);
-  var T=no?{title:'Vi bruker informasjonskapsler',body:'Vi bruker TikTok-pixel for å måle besøk og forbedre markedsføringen vår. Du bestemmer — og kan ombestemme deg når som helst.',accept:'Godta',decline:'Avvis',more:'Personvern',privacy:'privacy.no.html',reopen:'Informasjonskapsler'}:{title:'We use cookies',body:'We use the TikTok pixel to measure visits and improve our marketing. You decide — and can change your mind anytime.',accept:'Accept',decline:'Decline',more:'Privacy',privacy:'privacy.html',reopen:'Cookies'};
-  function get(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
-  function set(v){try{localStorage.setItem(KEY,v);}catch(e){}}
-  function apply(v){try{if(window.ttq){if(v==='granted'){ttq.grantConsent();}else{ttq.revokeConsent();}}}catch(e){}}
-  function el(tag,css,html){var n=document.createElement(tag);if(css)n.style.cssText=css;if(html!=null)n.innerHTML=html;return n;}
-  function showReopen(){
-    if(document.getElementById('ofh-cookie-reopen'))return;
-    var b=el('button','position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:7px;background:rgba(11,10,31,.82);color:#C2BAD9;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:8px 14px;font:600 12px/1 -apple-system,BlinkMacSystemFont,sans-serif;cursor:pointer;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 22px rgba(0,0,0,.4)','🍪 '+T.reopen);
-    b.id='ofh-cookie-reopen';b.onclick=function(){b.remove();banner();};
-    document.body.appendChild(b);
-  }
-  function banner(){
-    if(document.getElementById('ofh-cookie-banner'))return;
-    var wrap=el('div','position:fixed;left:0;right:0;bottom:0;z-index:2147483001;display:flex;justify-content:center;padding:16px;pointer-events:none');
-    wrap.id='ofh-cookie-banner';
-    var card=el('div','pointer-events:auto;max-width:560px;width:100%;background:rgba(17,15,38,.96);border:1px solid rgba(255,255,255,.14);border-radius:20px;box-shadow:0 26px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:20px 22px;color:#F1ECFF;font-family:-apple-system,BlinkMacSystemFont,\'Segoe UI\',sans-serif');
-    var h=el('div','font-weight:700;font-size:1rem;margin-bottom:6px',T.title);
-    var p=el('div','color:#C2BAD9;font-size:.9rem;line-height:1.5;margin-bottom:14px',T.body+' <a href="'+T.privacy+'" style="color:#FFC861;text-decoration:underline">'+T.more+'</a>');
-    var row=el('div','display:flex;gap:10px;flex-wrap:wrap');
-    var dec=el('button','flex:1;min-width:120px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.9rem;padding:11px 16px;border-radius:12px;cursor:pointer',T.decline);
-    var acc=el('button','flex:1;min-width:120px;background:linear-gradient(120deg,#FF7EA5,#FFC861);border:none;color:#21122e;font-weight:800;font-size:.9rem;padding:11px 16px;border-radius:12px;cursor:pointer',T.accept);
-    dec.onclick=function(){set('denied');apply('denied');wrap.remove();showReopen();};
-    acc.onclick=function(){set('granted');apply('granted');wrap.remove();showReopen();};
-    row.appendChild(dec);row.appendChild(acc);
-    card.appendChild(h);card.appendChild(p);card.appendChild(row);wrap.appendChild(card);
-    document.body.appendChild(wrap);
-  }
-  function init(){
-    var v=get();
-    if(v==='granted'){apply('granted');showReopen();}
-    else if(v==='denied'){apply('denied');showReopen();}
-    else{banner();}
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
-})();
-</script>
+<link rel="stylesheet" href="landing.css">
+<link rel="stylesheet" href="design/drakt.css">
+<script defer src="landing.js"></script>
 </head>
 <body>
-<x-dc>
-<helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;color:#F1ECFF;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:#0B0A1F}
-a{text-decoration:none;color:inherit}
-img{display:block}
-@keyframes ofhDrift{0%{transform:translateY(8px) rotate(0deg)}50%{transform:translateY(-26px) rotate(12deg)}100%{transform:translateY(8px) rotate(0deg)}}
+<a href="#top" class="ofh-skip">Skip to content</a>
 
-/* ===== Responsiv / mobil ===== */
-#ofh-burger{display:none}
-@media(max-width:820px){
-  #ofh-burger{display:inline-flex !important;align-items:center;justify-content:center;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#F4EFFF;font-size:21px;line-height:1;cursor:pointer;flex:none}
-  #ofh-nav{display:none !important;position:absolute;top:100%;left:0;right:0;margin:0 !important;flex-direction:column;align-items:stretch !important;gap:6px !important;padding:14px 16px 18px;background:rgba(11,10,31,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 26px 54px rgba(0,0,0,.55)}
-  #ofh-mnav:checked ~ #ofh-nav{display:flex !important}
-  #ofh-nav a{padding:12px 14px !important}
-  #ofh-nav a[href*="apps.apple.com"]{justify-content:center;margin-left:0 !important;margin-top:4px}
-  #ofh-nav > span{margin-left:0 !important;align-self:flex-start;margin-top:4px}
-}
-@media(max-width:620px){
-  [style*="grid-template-columns"]{grid-template-columns:1fr !important}
-  [style*="min-height:480px"]{min-height:auto !important}
-  [style*="width:330px"],[style*="width:300px"]{width:86vw !important;max-width:330px}
-}
-</style>
-</helmet>
+<div id="ofh-prog" aria-hidden="true" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:var(--ofh-grad-progress);box-shadow:0 0 14px rgba(255,158,120,.6)"></div>
 
-<div id="ofh-prog" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:linear-gradient(90deg,#FF7EA5,#FFC861);box-shadow:0 0 14px rgba(255,158,120,.6)"></div>
-
-<div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(1100px 720px at 10% -10%,rgba(168,85,247,.20),transparent 60%),radial-gradient(1000px 620px at 102% 2%,rgba(255,197,61,.09),transparent 55%),radial-gradient(960px 820px at 50% 120%,rgba(236,72,153,.14),transparent 60%)"></div>
-<div style="position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden">
-  <sc-for list="{{ floaties }}" as="fl" hint-placeholder-count="14">
-    <span style="position:absolute;left:{{ fl.l }}%;top:{{ fl.t }}%;font-size:{{ fl.s }}px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:{{ fl.d }}s;animation-delay:{{ fl.dl }}s">{{ fl.g }}</span>
-  </sc-for>
+<div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:var(--ofh-glow)"></div>
+<div class="ofh-sky" aria-hidden="true">
+    <span style="position:absolute;left:4%;top:19%;font-size:15px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:10s;animation-delay:0s">⭐</span>
+    <span style="position:absolute;left:9%;top:70%;font-size:16px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:11s;animation-delay:-1s">✨</span>
+    <span style="position:absolute;left:20%;top:94%;font-size:17px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:12s;animation-delay:-2s">🌟</span>
+    <span style="position:absolute;left:24%;top:9%;font-size:18px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:13s;animation-delay:-3s">💫</span>
+    <span style="position:absolute;left:33%;top:54%;font-size:19px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:14s;animation-delay:-4s">⭐</span>
+    <span style="position:absolute;left:42%;top:81%;font-size:20px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:15s;animation-delay:-5s">✨</span>
+    <span style="position:absolute;left:54%;top:18%;font-size:21px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:16s;animation-delay:-6s">🌙</span>
+    <span style="position:absolute;left:61%;top:61%;font-size:22px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:17s;animation-delay:-7s">⭐</span>
+    <span style="position:absolute;left:71%;top:93%;font-size:23px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:18s;animation-delay:-8s">✨</span>
+    <span style="position:absolute;left:76%;top:44%;font-size:24px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:19s;animation-delay:-9s">🌟</span>
+    <span style="position:absolute;left:86%;top:73%;font-size:25px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:20s;animation-delay:-10s">💫</span>
+    <span style="position:absolute;left:92%;top:18%;font-size:26px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:21s;animation-delay:-11s">⭐</span>
+    <span style="position:absolute;left:96%;top:55%;font-size:27px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:22s;animation-delay:-12s">✨</span>
+    <span style="position:absolute;left:97%;top:90%;font-size:28px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:23s;animation-delay:-13s">🌙</span>
 </div>
 
 <div style="position:relative;z-index:1">
@@ -116,390 +53,507 @@ img{display:block}
   <header style="position:sticky;top:0;z-index:60;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:rgba(11,10,31,.66);border-bottom:1px solid rgba(255,255,255,.10)">
     <div style="max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:13px 24px">
       <a href="index.html" style="display:flex;align-items:center;gap:11px;font-weight:700;font-size:1.06rem;color:#F4EFFF">
-        <span style="width:34px;height:34px;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(168,85,247,.45);flex-shrink:0"><img src="icon.png" alt="OurFamilyHub" style="width:100%;height:100%;object-fit:cover"></span>
-        OurFamilyHub
+        <span style="width:34px;height:34px;border-radius:10px;overflow:hidden;box-shadow:var(--ofh-shadow-glow);flex-shrink:0"><img src="icon.png" alt="" style="width:100%;height:100%;object-fit:cover"></span>
+        MyStellation
       </a>
-      <input type="checkbox" id="ofh-mnav" aria-hidden="true" style="display:none"><label for="ofh-mnav" id="ofh-burger" aria-label="Meny" role="button" tabindex="0">☰</label><nav id="ofh-nav" style="margin-left:auto;display:flex;gap:4px;align-items:center">
-        <a href="index.html#funksjoner" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Features</a>
+      <button type="button" id="ofh-burger" aria-controls="ofh-nav" aria-expanded="false" aria-label="Menu"><span aria-hidden="true">☰</span></button>
+      <nav id="ofh-nav" aria-label="Main menu">
+        <a href="index.html#funksjoner">Features</a>
         <a href="guide.html" style="color:#F4EFFF;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.10)">Guide</a>
-        <a href="#videoer" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Videos</a>
-                <a href="support.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Support</a>
-        <a href="updates.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">What's new</a>
-        <a href="privacy.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Privacy</a>
-        <a href="blog.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Blog</a>
-        <a href="https://apps.apple.com/app/id6775283053" style="display:inline-flex;align-items:center;gap:7px;background:linear-gradient(120deg,#FF7EA5,#FFC861);color:#21122e;font-size:.86rem;font-weight:700;padding:9px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(255,158,120,.35);margin-left:6px;white-space:nowrap">Download</a>
-        <span style="display:inline-flex;border:1px solid rgba(255,255,255,.18);border-radius:999px;overflow:hidden;margin-left:8px">
-          <a href="guide.html" style="padding:7px 11px;font-size:.76rem;font-weight:800;letter-spacing:.4px;color:#F4EFFF;background:rgba(255,255,255,.10)">EN</a>
-          <a href="guide.no.html" style="padding:7px 11px;font-size:.76rem;font-weight:800;letter-spacing:.4px;color:#B6AED4">NO</a>
+        <a href="#videoer">Videos</a>
+        <a href="https://ourfamilyhub.no/support.html">Support</a>
+        <a href="https://ourfamilyhub.no/updates.html">What's new</a>
+        <a href="https://ourfamilyhub.no/privacy.html">Privacy</a>
+        <a href="https://ourfamilyhub.no/blog.html">Blog</a>
+        <a href="https://apps.apple.com/app/id6775283053" style="display:inline-flex;align-items:center;gap:7px;background:var(--ofh-grad-warm);color:#fff;font-size:.86rem;font-weight:700;padding:9px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(139,108,255,.4);margin-left:6px;white-space:nowrap">Download</a>
+        <span class="ofh-languages">
+          <a href="guide.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+          <a href="guide.no.html" lang="nb" hreflang="nb" aria-label="Norsk">NO</a>
         </span>
       </nav>
     </div>
   </header>
 
-  <!-- HERO -->
-  <div style="max-width:1080px;margin:0 auto;padding:0 24px">
-    <section style="text-align:center;padding:66px 0 40px">
-      <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:22px">⭐ Family setup guide</span>
-      <h1 style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.04;letter-spacing:-1px;margin:0 auto 18px;max-width:800px">From download to a working family in <span style="background:linear-gradient(100deg,#FF8FB1,#FFC861);-webkit-background-clip:text;background-clip:text;color:transparent">under 10 minutes</span></h1>
-      <p style="font-size:clamp(1.02rem,1.7vw,1.22rem);color:#C2BAD9;max-width:620px;margin:0 auto 28px">OurFamilyHub rewards kids with stars for completing routines and tasks — and lets you run everything from your own iPhone. This guide takes you through the whole setup.</p>
-      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:14px">
-        <a href="#parent" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(120deg,#FF7EA5,#FFC861);color:#21122e;font-weight:700;font-size:.96rem;padding:13px 22px;border-radius:14px;box-shadow:0 10px 28px rgba(255,158,120,.35)">Start setup →</a>
-        <a href="#concept" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.96rem;padding:13px 22px;border-radius:14px">First: how does it work?</a>
-        <a href="#videoer" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.96rem;padding:13px 22px;border-radius:14px">▶ Watch the videos</a>
+  <main id="top" tabindex="-1">
+    <section class="ofh-hero ofh-guide">
+      <div>
+        <span class="ofh-eyebrow">Trial with example data</span>
+        <h1 style="font-family:var(--ofh-font-display);font-weight:700;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.04;letter-spacing:-1px;margin:0 auto 18px;max-width:800px">From a wish <span style="background:var(--ofh-grad-star);-webkit-background-clip:text;background-clip:text;color:transparent">to a plan</span></h1>
+        <div class="ofh-turns">
+          <p><strong class="ofh-child">The child</strong> suggests a job. You agree on what it’s worth.</p>
+          <p><strong class="ofh-grown">A grown-up</strong> approves when it’s done. Then the child gets the stars.</p>
+        </div>
+        <div class="ofh-actions">
+          <a class="ofh-plan" href="my-plan.html" aria-label="See how it works – try a deal with example data">See how it works <span aria-hidden="true">→</span></a>
+          <a class="ofh-setup" href="#parent">For parents</a>
+        </div>
+        <div class="ofh-demo-note">Try it right away. No sign-in, just example data.</div>
       </div>
-      <div style="color:#8E86AE;font-size:.88rem">No spreadsheets. No accounts for kids. Just one parent login.</div>
     </section>
-  </div>
+  <section id="parent" style="max-width:1080px;margin:0 auto;padding:48px 24px">
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">In the app · One or two phones</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">How to make a plan in the app</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Only the grown-up signs in. Start at step 1 on the grown-up’s iPhone if you share one phone. If you have two, start on the child’s phone.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;max-width:860px;margin:0 auto">
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">🎯</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">1</span>The child starts in the app</h3>
+            <div style="color:#B6AED4;font-size:.95rem">The child taps “Make my plan”, picks a wish and suggests an optional job. The trial on this website doesn’t carry over to the app.</div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px">The draft lasts only while the app is open.</div>
+
+          </div>
+        </div>
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">🤝</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">2</span>One phone · Pass it over</h3>
+            <div style="color:#B6AED4;font-size:.95rem">The child taps “Hand the phone to a parent” and gives the phone back. On their own iPhone, the parent taps “Yes, sign me in as a parent”, signs in with Apple and chooses or creates the child’s profile. Continue to step 4.</div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px">Using the child’s own phone? Choose the code option in step 3.</div>
+
+          </div>
+        </div>
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">📱</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">3</span>Two phones · Link with a code</h3>
+            <div style="color:#B6AED4;font-size:.95rem">The grown-up chooses “Parent” on their iPhone, signs in and sets up the family if needed. Create a code for the child’s profile under Settings → Link child’s phone. On their own phone, the child taps “I have a code”, enters the code, reviews the plan and taps “Send to grown-ups”.</div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px"><strong>Already linked?</strong> The child chooses “Make my plan”, then “Review before sending”. If the child already has a goal or a plan waiting for a reply, look for “Make my plan” in the speech bubble menu with the plus sign.</div>
+              <div style="color:#B6AED4;font-size:.95rem;margin-top:12px"><strong>No send button?</strong> Ask a parent to open the updated app and check “Let kids suggest chores and wishes”. If the child has a total of five wishes and plans waiting for a reply, a grown-up needs to review one first.</div>
+
+          </div>
+        </div>
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">⭐</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">4</span>The grown-up sets the stars</h3>
+            <div style="color:#B6AED4;font-size:.95rem">With two phones, the grown-up opens Today → Waiting for you → Suggestions from the kids. The grown-up sets how many stars the goal needs and how many the job earns. Once you agree, the grown-up taps “Confirm the agreement”.</div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px">The agreement itself earns no stars. The extra job is optional and can be done once. Your child can choose one of their own savings goals. New stars then count towards that goal. Otherwise they count towards all their open savings goals. Stars also count towards any shared goals your child is part of.</div>
+
+          </div>
+        </div>
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">✅</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">5</span>The child marks it done, the grown-up approves</h3>
+            <div style="color:#B6AED4;font-size:.95rem"><p style="margin:0"><strong class="ofh-child">One phone.</strong> The board opens automatically after you agree. Once the job is done, the child swipes left from the stars. If there’s more than one child, they select their own profile. They mark the job as done and hand the phone back. The grown-up taps the gear at the top right and enters the PIN if asked.</p>
+              <p style="margin:12px 0"><strong class="ofh-child">Two phones.</strong> On their own phone, the child finds the job under “Want to earn more?” in My day. Younger children may see large tiles instead. The child marks the job as done when they finish.</p>
+              <p style="margin:0"><strong class="ofh-grown">The grown-up</strong> checks the work and opens Today → Waiting for you → Approvals on their iPhone. The child earns stars when the job is approved. When the child reaches the goal, follow through on your agreement.</p></div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px">Back on the regular tabs? Go to Family board and tap the full-screen icon at the top left (“Show as full-screen board”) to reopen the board.</div>
+
+          </div>
+        </div>
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">🖥️</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">6</span>Add a family board if you like</h3>
+            <div style="color:#B6AED4;font-size:.95rem">On their iPhone, a parent creates a code under Settings → Family board → Connect a family board. Choose “Family board” on the iPad and enter the code. The board doesn’t need an Apple ID.</div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px">The child selects “My day” in the menu at the top of the iPad. The grown-up approves jobs on their own phone.</div>
+
+          </div>
+        </div>
+
+    </div>
+  </section>
 
   <!-- ============ HOW-TO VIDEOER ============ -->
   <section id="videoer" style="max-width:1080px;margin:0 auto;padding:56px 24px">
-    <div data-reveal="1" style="max-width:680px;margin:0 auto 34px;text-align:center">
+    <div style="max-width:680px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">How-to videos</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">See exactly how it works</h2>
-      <p style="color:#B6AED4;font-size:1.06rem;margin:0">Short animated walkthroughs of every part of OurFamilyHub — pick a topic and watch, in English or Norwegian.</p>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">See how the app works</h2>
+      <p style="color:#B6AED4;font-size:1.06rem;margin:0">Videos show an earlier version. Use the steps above for the new plan.</p>
     </div>
-    <div data-reveal="1" style="position:relative;width:100%;max-width:860px;margin:0 auto 26px;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 70px rgba(0,0,0,.5);background:#0a0a0a">
-      <x-import component-from-global-scope="HowToEmbed" from="./animations.jsx ./howto-scenes.jsx" tema="loop" sprak="en" hint-size="1280,720" style="position:absolute;inset:0"></x-import>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;max-width:860px;margin:0 auto"><a href="howto.html?tema=setup&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📲</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Getting started</span><span style="font-size:.8rem;color:#8E86AE">34s · Watch →</span></span></a><a href="howto.html?tema=loop&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">⭐</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">The core loop</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a><a href="howto.html?tema=blocks&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🧩</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Routines · Tasks · Cycles</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a><a href="howto.html?tema=ladder&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🎁</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Reward ladder</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a><a href="howto.html?tema=cashout&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💸</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Cash out</span><span style="font-size:.8rem;color:#8E86AE">25s · Watch →</span></span></a><a href="howto.html?tema=allowance&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💰</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Weekly allowance</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a><a href="howto.html?tema=morning&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🌅</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Morning Round</span><span style="font-size:.8rem;color:#8E86AE">18s · Watch →</span></span></a><a href="howto.html?tema=widgets&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🖥️</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Widgets & StandBy</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a><a href="howto.html?tema=ownphone&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📱</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Their own phone</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a></div>
-    <div style="text-align:center;margin-top:24px"><a href="howto.html?sprak=en" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.95rem;padding:12px 22px;border-radius:13px">Open the full player →</a></div>
+    <template id="ofh-video">
+      <video controls playsinline preload="none" aria-label="How to use the app (earlier version)" src="videos/howto-loop-en.mp4" poster="videos/howto-loop-en.jpg"></video>
+    </template>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:12px;max-width:860px;margin:0 auto">
+      <a href="https://ourfamilyhub.no/howto.html?tema=setup&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📲</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Getting started</span><span style="font-size:.8rem;color:#8E86AE">34s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=loop&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">⭐</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">The core loop</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=blocks&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🧩</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Routines · Tasks · Cycles</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=ladder&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🎁</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Reward ladder</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=cashout&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💸</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Cash out</span><span style="font-size:.8rem;color:#8E86AE">25s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=allowance&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💰</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Weekly allowance</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=morning&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🌅</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Morning Round</span><span style="font-size:.8rem;color:#8E86AE">18s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=widgets&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🖥️</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Widgets &amp; StandBy</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=ownphone&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📱</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Their own phone</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a></div>
+    <div style="text-align:center;margin-top:24px">
+      <a href="https://ourfamilyhub.no/howto.html?sprak=en" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.95rem;padding:12px 22px;border-radius:13px">Open the full player →</a></div>
   </section>
 
   <!-- KONSEPT -->
   <section id="concept" style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">The big idea</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">A star economy the whole family gets</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Kids earn stars for things they do. Stars build toward a goal. Reach the goal and a trophy unlocks — plus a real-world reward you choose.</p>
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">First idea</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">One job, one trip to the movies</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">“I want to go to the movies on Friday. Can I wash both bikes?” That’s all you need to get started.</p>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
-      <sc-for list="{{ flow }}" as="s" hint-placeholder-count="4">
-        <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px 20px;text-align:center">
-          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.1rem;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861);box-shadow:0 8px 20px rgba(255,158,120,.35)">{{ s.n }}</div>
-          <h4 style="margin:0 0 7px;font-size:1.05rem;font-weight:700">{{ s.t }}</h4>
-          <p style="margin:0;font-size:.9rem;color:#B6AED4">{{ s.d }}</p>
+    <div class="ofh-four" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">1</div>
+          <h3 class="ofh-child" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Child</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">You have six of the eight stars for the movies. Offer to wash both bikes before Friday.</p>
         </div>
-      </sc-for>
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">2</div>
+          <h3 class="ofh-grown" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Grown-up</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">Agree on two stars for the job. In the app, the goal must cost more than the last reward in the round.</p>
+        </div>
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">3</div>
+          <h3 class="ofh-child" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Child</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">Wash the bikes and mark the job as done. You still have six stars while you wait.</p>
+        </div>
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">4</div>
+          <h3 class="ofh-grown" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Grown-up</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">Check the job and approve it. Six becomes eight. You order the tickets yourself.</p>
+        </div>
+
     </div>
-    <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;margin-top:22px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
+    <div style="display:flex;gap:16px;align-items:flex-start;margin-top:22px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
       <span style="font-size:26px;flex:none">💡</span>
-      <div><h4 style="margin:0 0 4px;font-size:1.05rem">Why the approval step?</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">It keeps you in control and means kids can\'t "cheat" their way to stars. Rejected tasks show red with a friendly "Try again" and can be redone the same day.</p></div>
+      <div><h4 style="margin:0 0 4px;font-size:1.05rem">What if you disagree?</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Talk about what’s possible. A grown-up can decline a proposal and the child can try a different idea.</p></div>
     </div>
   </section>
 
   <!-- TRE BYGGEKLOSSER -->
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Three building blocks</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Routines, tasks and cycles</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Routines, tasks and cycles</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">They look alike but work differently. Once you know the difference, setup becomes obvious — and you only need a few of each.</p>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
-      <sc-for list="{{ blocks }}" as="b" hint-placeholder-count="3">
-        <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
-          <div style="width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">{{ b.ic }}</div>
-          <h3 style="margin:0 0 4px;font-size:1.18rem;font-weight:700">{{ b.h }}</h3>
-          <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8E86AE;margin-bottom:10px">{{ b.who }}</div>
-          <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">{{ b.p }}</p>
+    <div class="ofh-three" style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">📋</div>
+          <h3 style="margin:0 0 4px;font-size:1.18rem;font-weight:700">Routine</h3>
+          <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8E86AE;margin-bottom:10px">Several steps</div>
+          <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">A list of small steps that belong together, like a morning routine.</p>
           <ul style="margin:0 0 12px;padding-left:18px;color:#B6AED4;font-size:.88rem">
-            <sc-for list="{{ b.items }}" as="it" hint-placeholder-count="3">
-              <li style="margin-bottom:5px">{{ it }}</li>
-            </sc-for>
+            <li style="margin-bottom:5px">Your child checks off each step</li>
+              <li style="margin-bottom:5px">The whole routine earns one star</li>
           </ul>
-          <span data-html="{{ b.chip }}"></span>
+          <span>Approved by a grown-up</span>
         </div>
-      </sc-for>
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">✅</div>
+          <h3 style="margin:0 0 4px;font-size:1.18rem;font-weight:700">Task</h3>
+          <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8E86AE;margin-bottom:10px">One action</div>
+          <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">Choose a regular chore or an optional job.</p>
+          <ul style="margin:0 0 12px;padding-left:18px;color:#B6AED4;font-size:.88rem">
+            <li style="margin-bottom:5px">Your child checks off the job when it’s done</li>
+              <li style="margin-bottom:5px">Choose a one-time or repeating task</li>
+          </ul>
+          <span>A grown-up approves the extra job</span>
+        </div>
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">🔄</div>
+          <h3 style="margin:0 0 4px;font-size:1.18rem;font-weight:700">Cycle</h3>
+          <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8E86AE;margin-bottom:10px">Whole family</div>
+          <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">Children can check in and take part in a family morning round.</p>
+          <ul style="margin:0 0 12px;padding-left:18px;color:#B6AED4;font-size:.88rem">
+            <li style="margin-bottom:5px">Each child checks in</li>
+              <li style="margin-bottom:5px">The family can follow everyone’s progress together</li>
+          </ul>
+          <span>Instant check-in</span>
+        </div>
+
     </div>
-    <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
+    <div style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
       <span style="font-size:26px;flex:none">🧭</span>
-      <div data-html="{{ ruleOfThumb }}"></div>
+      <div><h4 style="margin:0 0 4px;font-size:1.05rem">Rule of thumb</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Several ordered steps that give one star → <b style="color:#F1ECFF;font-weight:700">Routine</b>. A single action the child reports → <b style="color:#F1ECFF;font-weight:700">Task</b>. Something the whole family does together, in sync → <b style="color:#F1ECFF;font-weight:700">Cycle</b>.</p></div>
     </div>
   </section>
 
   <div style="max-width:1080px;margin:0 auto;padding:0 24px"><div style="height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent)"></div></div>
 
   <!-- FORELDREOPPSETT -->
-  <section id="parent" style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Part 1 · On your iPhone</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Parent setup, step by step</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">You do all of this once, from your iPhone. Most families are done in well under ten minutes. Afterwards, everything lives in the tabs at the bottom — Today, The kids, Chores and Family board — with Settings behind the gear at the top right.</p>
-    </div>
-    <div style="display:flex;flex-direction:column;gap:16px;max-width:860px;margin:0 auto">
-      <sc-for list="{{ setupSteps }}" as="st" hint-placeholder-count="5">
-        <div data-reveal="1" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
-          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">{{ st.ic }}</div>
-          <div>
-            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">{{ st.n }}</span>{{ st.h }}</h3>
-            <div data-html="{{ st.body }}" style="color:#B6AED4;font-size:.95rem"></div>
-            <sc-if value="{{ st.hasTip }}" hint-placeholder-val="{{ false }}">
-              <div data-html="{{ st.tip }}" style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px"></div>
-            </sc-if>
-          </div>
-        </div>
-      </sc-for>
-    </div>
-  </section>
 
-  <div data-reveal="1" style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
-    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><img src="nettside-bilder/3.9/en-settings.jpg" alt="Parent settings" loading="lazy" style="width:100%"></div>
-    <div style="color:#8E86AE;font-size:.85rem;margin-top:10px">Settings — kids, activities, rewards and devices. On the iPad they sit behind a PIN.</div>
+  <div style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
+    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><div class="ofh-example" data-photo="nettside-bilder/3.9/en-settings.jpg" data-alt="Parent settings"><span>Example</span><span aria-hidden="true">⚙️</span><strong>Chores and routines</strong>Choose family routines</div></div>
+    <div style="color:#8E86AE;font-size:.85rem;margin-top:10px">On the parent’s iPhone, tap the gear to open settings. An iPad linked with a code has no parental settings.</div>
   </div>
 
   <!-- RUTINER & OPPGAVER -->
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Part 1 · continued</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Add routines and tasks</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">This is where the day takes shape. Our advice: start from the default setup and adjust — don\'t build from scratch.</p>
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">More options</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Add routines and tasks</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Choose a routine when you need it. Try starting with one regular chore.</p>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:26px">
+    <div class="ofh-two" style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:26px">
         <div style="font-size:38px;margin-bottom:10px">📋</div>
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.2rem">Categories and routines</h3>
-        <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Settings → Activities</div>
-        <div data-html="{{ catBody }}" style="color:#B6AED4;font-size:.93rem;margin-bottom:12px"></div>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.2rem">Categories and routines</h3>
+        <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Settings → Chores and routines</div>
+        <div style="color:#B6AED4;font-size:.93rem;margin-bottom:12px"><p style="margin:0">Start a new family with “Make my plan” on the same phone and routines start off. Choose “Parent” first and you start with standard routines. A grown-up can turn routines on or off and adjust the steps.</p></div>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span> Categories are just labels for where a star came from</li>
-          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span> Edit steps any time; nothing is lost</li>
-          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span> Kids complete them on the family board or their own phone; you approve the star</li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> Categories are just labels for where a star came from</li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> A grown-up can edit the steps</li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> Children use the board or their own phone. A grown-up approves the routine.</li>
         </ul>
       </div>
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:26px">
+      <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:26px">
         <div style="font-size:38px;margin-bottom:10px">✅</div>
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.2rem">Tasks</h3>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.2rem">Tasks</h3>
         <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">The Chores tab</div>
         <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">Single actions under a category. Choose a type and, if you like, limit it to specific weekdays.</p>
         <ul style="list-style:none;padding:0;margin:0">
-          <li data-html="{{ taskLi1 }}" style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"></li>
-          <li data-html="{{ taskLi2 }}" style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"></li>
-          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span> Weekday limits, e.g. "Pack school bag" on weekdays only</li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> <span><b style="color:#F1ECFF;font-weight:700">Recurring</b> — once per day per child, resets overnight</span></li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> <span><b style="color:#F1ECFF;font-weight:700">One-time</b> can be completed once</span></li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> Weekday limits, e.g. "Pack school bag" on weekdays only</li>
         </ul>
       </div>
     </div>
-    <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
+    <div style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
       <span style="font-size:26px;flex:none">🌙</span>
-      <div><h4 style="margin:0 0 4px;font-size:1.05rem">What "resets overnight" means</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">At midnight, daily tasks and routine progress are cleared, so it\'s a clean slate every morning. Stars already earned stay on the board — only the to-do status resets.</p></div>
+      <div><h4 style="margin:0 0 4px;font-size:1.05rem">What "resets overnight" means</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Children can do their daily tasks and routines again each morning. They keep the stars they’ve earned.</p></div>
     </div>
   </section>
 
-  <div data-reveal="1" style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
-    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><img src="nettside-bilder/3.9/en-steps.jpg" alt="Edit routine steps" loading="lazy" style="width:100%"></div>
-    <div style="color:#8E86AE;font-size:.85rem;margin-top:10px">Edit the steps of a routine under Settings → Activities — the child taps through them on the family board.</div>
+  <div style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
+    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><div class="ofh-example" data-photo="nettside-bilder/3.9/en-steps.jpg" data-alt="Edit routine steps"><span>Example</span><span aria-hidden="true">🪥</span><strong>Morning routine</strong>Get dressed and brush your teeth</div></div>
+    <div style="color:#8E86AE;font-size:.85rem;margin-top:10px">Choose a routine under Settings → Chores and routines. Edit the steps the child will check off.</div>
   </div>
 
   <!-- BARNEMODUS -->
   <section id="child" style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#FFE0A6;margin-bottom:12px">Part 2 · On the iPad</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">The family board on the iPad</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">The iPad is a calm, always-on screen kids actually want to look at. No login and nothing to break — they just tap.</p>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">The family board on the iPad</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">On a shared iPad, children can see their goals and check off completed tasks.</p>
     </div>
-    <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:center">
-      <div data-reveal="1" style="border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5)"><img src="nettside-bilder/3.9/en-ipad-stars.jpg" alt="The star board on iPad" loading="lazy" style="width:100%"></div>
-      <div data-reveal="1">
+    <div class="ofh-two" style="display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:center">
+      <div style="border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5)"><div class="ofh-example" data-photo="nettside-bilder/3.9/en-ipad-stars.jpg" data-alt="The star board on iPad"><span>Example</span><span aria-hidden="true">⭐</span><strong>My stars</strong>0 of 3 before approval</div></div>
+      <div>
         <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px;margin-bottom:14px">
           <h3 style="margin:0 0 8px;font-size:1.12rem">The menu at the top</h3>
-          <div data-html="{{ threePages }}" style="color:#B6AED4;font-size:.93rem"></div>
+          <div style="color:#B6AED4;font-size:.93rem"><p style="margin:0">Choose <b>Stars</b> for the board and trophies, <b>My day</b> for one child’s tasks or <b>Family</b> for photos, weather and the calendar. With two or more children, <b>All tasks</b> shows them side by side.</p></div>
         </div>
         <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
-          <h3 style="margin:0 0 8px;font-size:1.12rem">Tap when done</h3>
-          <div data-html="{{ tapDone }}" style="color:#B6AED4;font-size:.93rem"></div>
+          <h3 style="margin:0 0 8px;font-size:1.12rem">When the job is done</h3>
+          <div style="color:#B6AED4;font-size:.93rem"><p style="margin:0">The child selects their profile and marks the extra job as done. It waits for a grown-up to approve it. Approval earns the child stars. If the child sees “Try again”, they can finish the job and mark it as done again.</p></div>
         </div>
       </div>
     </div>
-    <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
+    <div style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
       <span style="font-size:26px;flex:none">🔄</span>
-      <div data-html="{{ morningRound }}"></div>
+      <div><h4 style="margin:0 0 4px;font-size:1.05rem">Optional: the Morning Round (a cycle)</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Set up a calm, shared morning check-in under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Settings → Morning round</span>. Kids check in as they wake up and move through the steps you choose, one at a time. </p></div>
     </div>
   </section>
 
-  <div data-reveal="1" style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
-    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><img src="nettside-bilder/3.9/en-today.jpg" alt="Today: waiting for you" loading="lazy" style="width:100%"></div>
-    <div style="color:#8E86AE;font-size:.85rem;margin-top:10px">Approvals sit under "Waiting for you" in the Today tab on iPhone — approve or reject each, or "Approve all".</div>
+  <div style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
+    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><div class="ofh-example" data-photo="nettside-bilder/3.9/en-today.jpg" data-alt="Today: waiting for you"><span>Example</span><span aria-hidden="true">🍽️</span><strong>Set the table</strong>Waiting for a grown-up</div></div>
+    <div id="review-jobs" class="ofh-turns" style="max-width:62ch;margin:var(--ofh-space-5) auto 0;text-align:left">
+      <p><strong class="ofh-child">The child</strong> checks off the job on the board. Stars appear once a grown-up approves the job.</p>
+      <p><strong class="ofh-grown">The grown-up</strong> opens Today → Waiting for you → Approvals on their iPhone. Review one job at a time there. To approve several, go back to Today and tap “Approve all” at the bottom.</p>
+      <p>“Approve all” skips submissions added or changed after you open the confirmation. Check older jobs without a date one at a time.</p>
+    </div>
   </div>
 
   <!-- KALENDER & VÆR -->
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Nice extras</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Calendar and weather — zero setup</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">The Family page on the board shows the shared calendar and local weather automatically. Nothing to configure inside the app.</p>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Calendar and weather</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">With calendar and location access, the board can show family events and local weather.</p>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
-      <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
+    <div class="ofh-two" style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <div style="display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
         <span style="font-size:26px;flex:none">📅</span>
-        <div><h4 style="margin:0 0 4px;font-size:1.05rem">Shared family calendar</h4><div data-html="{{ calBody }}" style="margin:0;color:#B6AED4;font-size:.93rem"></div></div>
+        <div><h4 style="margin:0 0 4px;font-size:1.05rem">Shared family calendar</h4><div style="margin:0;color:#B6AED4;font-size:.93rem"><p style="margin:0">Upcoming events are read straight from the iPad's iOS calendar. Just make sure there is a calendar named "Family" (or "Familie") and that the app has calendar access in <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">iOS Settings → Privacy &amp; Security → Calendars</span>. Works with iCloud, Google or Outlook accounts added in iOS.</p></div></div>
       </div>
-      <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
+      <div style="display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
         <span style="font-size:26px;flex:none">☀️</span>
-        <div><h4 style="margin:0 0 4px;font-size:1.05rem">Local weather</h4><p style="margin:0;color:#B6AED4;font-size:.93rem">Pulled from Apple Weather using your approximate location — we never see or store where you are. It updates on its own; nothing to switch on.</p></div>
+        <div><h4 style="margin:0 0 4px;font-size:1.05rem">Local weather</h4><p style="margin:0;color:#B6AED4;font-size:.93rem">Local weather comes from Apple Weather using your approximate location.</p></div>
       </div>
     </div>
   </section>
 
   <!-- PRISER -->
   <section id="plans" style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Free & Premium</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">What\'s included</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Start free with two kids. Upgrade when your family — or your ambitions — grow.</p>
+    <div style="max-width:680px;margin:0 auto 38px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">For parents</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Free for up to two children</h2>
+      <p style="color:#B6AED4;font-size:1.06rem;margin:0">Keep the free plan as long as you like. A parent can choose Plus in the app.</p>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin:0 auto">
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem">Free</h3>
-        <div style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.9rem;margin:6px 0 18px">$0</div>
+    <div class="ofh-two" style="display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin:0 auto">
+      <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem">Free</h3>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Up to 2 child profiles</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Categories marked "Free" (the Morning routine is included)</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Stars, approvals, trophies — the entire core loop</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Calendar and weather on the family board</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Up to 2 children and 2 parents</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Child’s phone and shared iPad board</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Morning and evening routines and chores</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Three rewards per round and one open savings goal per child</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Weekly allowance and manual payouts by a parent</li>
         </ul>
       </div>
-      <div data-reveal="1" style="position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(255,197,61,.42);border-radius:24px;box-shadow:0 0 0 1px rgba(255,197,61,.18),0 22px 56px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
-        <span style="position:absolute;top:-13px;right:22px;background:linear-gradient(120deg,#FFC861,#FF9A3D);color:#3a2a00;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:999px">Most families</span>
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem">Premium</h3>
-        <div style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.9rem;margin:6px 0 18px">$4.99 <span style="font-size:.82rem;color:#8E86AE;font-weight:500;font-family:'Plus Jakarta Sans',sans-serif">/mo · or $49.99 /yr</span></div>
+      <div style="position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(255,197,61,.42);border-radius:24px;box-shadow:0 0 0 1px rgba(255,197,61,.18),0 22px 56px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem">MyStellation Plus</h3>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Every category unlocked</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Up to 4 profiles (extra slots +$1.99/mo)</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Full routines, tasks and cycles</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Everything in Free</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Everything in the free plan</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Room for up to 6 children</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Custom routines, extra rewards and goals</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Shared savings goals for siblings</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Automatic approval of small tasks</li>
         </ul>
       </div>
     </div>
-    <p style="color:#8E86AE;font-size:.84rem;margin:16px auto 0;max-width:780px;text-align:center">Hit a limit (like adding a 3rd profile on Free)? An unlock prompt appears automatically — that\'s expected, not a bug. All billing is handled by Apple and shown in your local currency; use "Restore purchases" if something looks off.</p>
+    <p style="color:#8E86AE;font-size:.84rem;margin:16px auto 0;max-width:780px;text-align:center">The app shows the local subscription price before purchase. Apple handles subscriptions. You pay your child’s allowance yourself.</p>
   </section>
 
   <div style="max-width:1080px;margin:0 auto;padding:0 24px"><div style="height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent)"></div></div>
 
   <!-- FAQ -->
   <section id="faq" style="max-width:860px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="margin:0 auto 24px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Help & troubleshooting</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Frequently asked questions</h2>
+    <div style="margin:0 auto 24px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Help &amp; troubleshooting</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Frequently asked questions</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">Quick answers to what families ask most. Tap a question to expand it.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:12px">
-      <sc-for list="{{ faqs }}" as="qa" hint-placeholder-count="8">
-        <div data-qa="1" data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;box-shadow:0 14px 36px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:hidden">
-          <button onClick="{{ toggle }}" style="width:100%;text-align:left;background:none;border:none;color:#F1ECFF;font-size:1rem;font-weight:600;font-family:'Plus Jakarta Sans',sans-serif;padding:18px 22px;cursor:pointer;display:flex;align-items:center;gap:14px">
-            <span style="flex:none;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-size:15px;background:rgba(168,85,247,.18);border:1px solid rgba(168,85,247,.32)">{{ qa.ic }}</span>
-            <span style="flex:1">{{ qa.q }}</span>
-            <span data-plus="1" style="margin-left:auto;font-size:1.5rem;color:#FF9FBC;transition:transform .3s;flex:none;line-height:1">+</span>
-          </button>
-          <div data-ans="1" style="max-height:0;overflow:hidden;transition:max-height .35s ease">
-            <div data-html="{{ qa.a }}" style="padding:0 22px 20px 64px;color:#B6AED4;font-size:.95rem"></div>
-          </div>
-        </div>
-      </sc-for>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🍿</span>Does the website trial carry over to the app?</summary>
+          <div>No. The trial uses example data about Ada and saves nothing. In the app, the child selects “Make my plan” and enters their own wish and job. <a href="#parent">See the setup steps</a>.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">📱</span>Do we need more than one device?</summary>
+          <div>One iPhone is enough. You can link a child’s phone or a shared iPad with a code from a parent.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🌍</span>What languages are supported?</summary>
+          <div>Norwegian and English. The app adapts automatically to your device's region — language, time format, currency and payment app.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🆓</span>What is free?</summary>
+          <div>For up to two children, the child’s phone, family board, standard routines, tasks and allowance are free with no time limit. Each child gets three rewards per round and one open savings goal.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">💸</span>Does the app move money?</summary>
+          <div>No. Pay your child yourself and record the payout in the app afterwards.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">👨‍👩‍👧</span>Can both parents take part?</summary>
+          <div>Yes. Go to <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Settings → People and devices → Invite a parent</span> and share the code with the other parent. Both parents can approve jobs on their own phones.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">💰</span>Can I give my kids real pocket money?</summary>
+          <div>Yes. Turn on allowance under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Settings → Allowance</span> and set the value of a star. Add the child as a recipient in the settings for your chosen payment app. On their own phone, the child can tap “Payout”, choose how many stars to use and tap “Send request”. Pay the child yourself, then record the payout in the app.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🔒</span>Can I lock the iPad to the app?</summary>
+          <div>Yes. Use Guided Access on the iPad. On the parent’s phone, open the guide under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Settings → Family board → Lock the iPad to the app</span>.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🎁</span>What is the reward ladder?</summary>
+          <div>It’s a set of rewards the child unlocks by earning stars. A grown-up chooses rewards under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">The kids → choose a child → Prizes and savings goals → Reward ladder</span>.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">👶</span>My child can't sign in</summary>
+          <div>Only parents sign in. The child uses a family profile. On their own phone, the parent creates a code under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Settings → Link child’s phone</span>. The child chooses “I have a code” on their phone and enters the code.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">📶</span>Do I need to be online?</summary>
+          <div>Yes. Connect your phone or family board to the internet to mark a job or routine as done in the app. If you see an error, check the connection and see if the job is already waiting for a grown-up before you try again.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">⭐</span>Why haven’t I earned my stars yet?</summary>
+          <div>An extra job usually waits for a grown-up to check it. You earn stars when the job is approved. If you see “Try again”, ask what’s left to do and mark it as done when you finish. With Plus, a grown-up can set a limit for automatic approval of small jobs submitted from the child’s own phone. Routines and jobs submitted from the board still need a grown-up’s approval.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🏆</span>I reached the goal but got no trophy</summary>
+          <div>A trophy marks a completed round on the star board. Your savings goal counts stars across rounds. When you reach it, it’s time for the reward you and your grown-up agreed on.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">✏️</span>How do I change a goal or reward?</summary>
+          <div>Open <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">The kids → choose a child → Prizes and savings goals</span>. Choose “Reward ladder” to change the rewards.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">📱</span>I don't see the kids on the iPad</summary>
+          <div>Check that the children appear on the parent’s phone. Create a new code on that phone under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Settings → Family board → Connect a family board</span>. Choose “Family board” on the iPad and enter the code. The board doesn’t need an Apple ID.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🔢</span>How do I remove the PIN?</summary>
+          <div>On the parent’s phone, go to <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Settings → Family board → PIN for settings → Remove PIN</span> and confirm.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">📅</span>The calendar card is empty</summary>
+          <div>Make sure (a) a calendar named "Family" or "Familie" exists on the iPad, and (b) the app has calendar access under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">iOS Settings → Privacy &amp; Security → Calendars</span>. Google calendars only appear if the account is added in iOS Settings → Calendar.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">👥</span>Can two kids share one profile?</summary>
+          <div>No — each profile is individual and tracks its own stars and tasks. Give each child their own profile so progress stays separate.</div>
+        </details>
+
     </div>
   </section>
 
-  <!-- BUNN-CTA -->
-  <section data-reveal="1" style="max-width:920px;margin:24px auto 0;padding:0 24px">
+  <!-- App Store -->
+  <section style="max-width:920px;margin:24px auto 0;padding:0 24px">
     <div style="text-align:center;border-radius:30px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,rgba(168,85,247,.18),rgba(236,72,153,.12),rgba(255,197,61,.10));box-shadow:0 30px 70px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.10);padding:52px 28px">
       <div style="font-size:32px;margin-bottom:10px">🚀</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:-.5px;margin:0 0 12px">That\'s it — go set it up</h2>
-      <p style="color:#D5CEEA;font-size:1.05rem;margin:0 auto 24px;max-width:480px">Download free and get your family going in under ten minutes. Need help? <a href="support.html" style="color:#FFD08A;font-weight:600">Support is here</a>.</p>
-      <div style="display:flex;justify-content:center"><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" style="height:56px;width:auto"></a></div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:-.5px;margin:0 0 12px">Try one wish</h2>
+      <p style="color:var(--ofh-text-soft);font-size:1.05rem;margin:0 auto 24px;max-width:480px">The rest can wait. Need help? <a href="https://ourfamilyhub.no/support.html" style="color:#FFD08A;font-weight:600">Support is here</a></p>
+      <div style="display:flex;justify-content:center"><a class="ofh-plan" href="https://apps.apple.com/app/id6775283053">Download on the App Store</a></div>
+      <p style="color:var(--ofh-text-soft);font-size:.94rem;margin:14px 0 0">MyStellation was previously called OurFamilyHub.</p>
     </div>
   </section>
 
+  </main>
   <footer style="text-align:center;padding:48px 24px 60px;color:#7C749E;border-top:1px solid rgba(255,255,255,.08);margin-top:56px">
     <div style="display:flex;align-items:center;gap:11px;justify-content:center;margin-bottom:16px">
       <span style="width:30px;height:30px;border-radius:9px;overflow:hidden;display:inline-block;box-shadow:0 4px 14px rgba(168,85,247,.4)"><img src="icon.png" alt="" style="width:100%;height:100%;object-fit:cover"></span>
-      <span style="font-weight:700;font-size:1.06rem;color:#F4EFFF">OurFamilyHub</span>
+      <span style="font-weight:700;font-size:1.06rem;color:#F4EFFF">MyStellation</span>
     </div>
     <div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-bottom:18px">
       <a href="index.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Home</a>
-      <a href="support.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Support</a>
-      <a href="updates.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">What's new</a>
-      <a href="privacy.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Privacy</a>
+      <a href="https://ourfamilyhub.no/support.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Support</a>
+      <a href="https://ourfamilyhub.no/updates.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">What's new</a>
+      <a href="https://ourfamilyhub.no/privacy.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Privacy</a>
       <a href="mailto:post@ourfamilyhub.no" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Contact</a>
     </div>
     <p style="font-size:.82rem;margin:0">App Store ID 6775283053 · © 2026 Noema Holdings AS</p>
   </footer>
 
 </div>
-</x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1080,&quot;height&quot;:820}}">
-class Component extends DCLogic {
-  componentDidMount(){
-    this.io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='none';this.io.unobserve(e.target);}});},{threshold:.08});
-    document.querySelectorAll('[data-reveal]').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(22px)';el.style.transition='opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1)';this.io.observe(el);});
-    this._prog=()=>{const h=document.documentElement;const b=document.getElementById('ofh-prog');if(b)b.style.width=(h.scrollTop/((h.scrollHeight-h.clientHeight)||1)*100)+'%';};
-    window.addEventListener('scroll',this._prog,{passive:true});this._prog();
-    document.querySelectorAll('[data-html]').forEach(el=>{ el.innerHTML = el.getAttribute('data-html'); });
-  }
-  componentWillUnmount(){window.removeEventListener('scroll',this._prog);if(this.io)this.io.disconnect();}
-  toggle(e){
-    const card=e.currentTarget.closest('[data-qa]'); if(!card)return;
-    const ans=card.querySelector('[data-ans]'); const plus=card.querySelector('[data-plus]');
-    const isOpen=card.getAttribute('data-open')==='1';
-    document.querySelectorAll('[data-qa]').forEach(c=>{c.setAttribute('data-open','0');const a=c.querySelector('[data-ans]');if(a)a.style.maxHeight='0';const p=c.querySelector('[data-plus]');if(p)p.style.transform='none';});
-    if(!isOpen){card.setAttribute('data-open','1');ans.style.maxHeight=ans.scrollHeight+'px';if(plus)plus.style.transform='rotate(45deg)';}
-  }
-  renderVals(){
-    if(!this._floaties){const g=['⭐','✨','🌟','💫','🦊','🐻','🌙','🏆','🪥','🛏️','🥗','💛'];this._floaties=Array.from({length:14},(_,i)=>({g:g[i%g.length],l:Math.floor(Math.random()*94)+2,t:Math.floor(Math.random()*94)+2,s:15+Math.floor(Math.random()*20),d:11+Math.floor(Math.random()*12),dl:-Math.floor(Math.random()*12)}));}
-    const st='style="color:#F1ECFF;font-weight:700"';
-    const b='style="color:#F1ECFF;font-weight:700"';
-    const em='style="font-style:italic"';
-    const k='style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF"';
-    const chipApp='display:inline-block;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(255,197,61,.12);color:#FFE0A6;border:1px solid rgba(255,197,61,.25)';
-    const chipV='display:inline-block;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(52,211,153,.12);color:#34D399;border:1px solid rgba(52,211,153,.3)';
-    const star='<span style="color:#FFC861;flex:none">★</span> ';
-    return {
-      floaties:this._floaties,
-      toggle:(e)=>this.toggle(e),
-      flow:[
-        {n:'1',t:'Kid taps',d:'On the family board or their own phone, the child taps a task they\'ve finished.'},
-        {n:'2',t:'You approve',d:'It lands under "Waiting for you" in the Today tab on your iPhone. One tap to approve — or reject.'},
-        {n:'3',t:'The star counts',d:'Approved stars fill a board, grouped in fives, toward the goal.'},
-        {n:'4',t:'Trophy unlocks',d:'Reach the goal → a trophy is earned, the board resets, and the cycle starts over.'}
-      ],
-      blocks:[
-        {ic:'📋',h:'Routine',who:'Kid-reported · ordered steps',p:'An ordered series of small steps that belong together — "Get dressed → Brush teeth → Eat breakfast".',items:['Sits at the top of the child\'s task list','The child taps through each step, then claims one star','You approve it — all steps together = one star'],chip:'<span style="'+chipApp+'">Approval required</span>'},
-        {ic:'✅',h:'Task',who:'Kid-reported · standalone',p:'A single standalone action — "Tidied the room". The child decides when it\'s done.',items:['The child taps it themselves on the board or their own phone','Requires your approval before it counts','Recurring (daily) or one-time'],chip:'<span style="'+chipApp+'">Approval required</span>'},
-        {ic:'🔄',h:'Cycle',who:'Family-synced · together',p:'A shared check-in ritual across categories — like the "Morning Round" the whole family does in sync.',items:['Each child checks in; progress is shared','Check-ins count right away, no approval','No stars or prizes — it simply gets the morning going'],chip:'<span style="'+chipV+'">Instant check-in</span>'}
-      ],
-      ruleOfThumb:'<h4 style="margin:0 0 4px;font-size:1.05rem">Rule of thumb</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Several ordered steps that give one star → <b '+b+'>Routine</b>. A single action the child reports → <b '+b+'>Task</b>. Something the whole family does together, in sync → <b '+b+'>Cycle</b>.</p>',
-      setupSteps:[
-        {n:'1',ic:'🍎',h:'Sign in with Apple',hasTip:true,body:'<p style="margin:0">The only way to sign in — no passwords to remember, no email required. Apple gives the app a private identifier and nothing else, unless you choose to share it.</p>',tip:'⭐ Kids never sign in. They are profiles inside your family, chosen from a list on the iPad.'},
-        {n:'2',ic:'🏡',h:'Name your family',hasTip:false,body:'<p style="margin:0">This shows at the top of the family board — "The Hansen Family", "The Berg Family", whatever you like. You can change it later in Settings.</p>'},
-        {n:'3',ic:'🦊',h:'Add your kids',hasTip:true,body:'<p style="margin:0">For each child: a name, an emoji avatar (or a photo), and two things that make the magic — a <b '+b+'>goal</b> (number of stars before a trophy, default 15) and a <b '+b+'>reward</b> in your own words, like "Movie night with pizza".</p>',tip:'⭐ Each profile tracks its own stars and tasks independently — kids can\'t share one profile. Add more kids later under <span '+k+'>Settings → Add child</span>.'},
-        {n:'4',ic:'🔒',h:'Set a PIN',hasTip:true,body:'<p style="margin:0">A 4-digit code locks parent mode so kids can\'t wander into settings from the iPad. Face ID / Touch ID is offered automatically as faster unlocking. A banner reminds you until it\'s done.</p>',tip:'⚠️ Choose a code you\'ll remember and keep it safe — you change or remove it from <span '+k+'>Settings → PIN for parent mode</span> while signed in.'},
-        {n:'5',ic:'📲',h:'Connect the iPad',hasTip:true,body:'<p style="margin:0">Choose "Family board" on the iPad and enter the code you get under <span '+k+'>Settings → Device & app → Connect a family board</span>. You can also sign the iPad in with the same Apple ID. The iPad then becomes the family board — the always-on screen for the kids.</p>',tip:'⭐ Not seeing the kids on the iPad? Make a new code and try again, or check that both devices use the same Apple ID and that the app is installed on both.'},
-        {n:'6',ic:'📱',h:'Link your child\'s phone (optional)',hasTip:true,body:'<p style="margin:0">Does your child have their own iPhone? Go to <span '+k+'>Settings → Device & app → Link child’s phone</span>, pick the child, and let them enter the code. Your child gets the tabs <b '+b+'>Me</b> (balance, cash out, allowance and goals), <b '+b+'>My day</b> (today\'s tasks as a list) and <b '+b+'>Family</b>.</p>',tip:'🎉 When you approve something, your child gets a full-screen celebration — on their own phone and on the family board.'}
-      ],
-      catBody:'<p style="margin:0">Morning and evening routines are pre-filled. Open <b '+b+'>Morning routine</b> or <b '+b+'>Evening routine</b> to edit the <b '+b+'>steps</b> — the checklist the child taps through. Under <b '+b+'>Available content (on/off)</b> you choose what the kids see.</p>',
-      taskLi1:star+'<span><b '+b+'>Recurring</b> — once per day per child, resets overnight</span>',
-      taskLi2:star+'<span><b '+b+'>One-time</b> — stays until you delete it</span>',
-      threePages:'<p style="margin:0">Switch pages with the menu at the top: <b '+b+'>Stars</b> (board + trophies), <b '+b+'>My day</b> (one child\'s tasks), <b '+b+'>All tasks</b> (every child side by side) and <b '+b+'>Family</b> (photos, weather, shared calendar). Nothing to configure — it just shows.</p>',
-      tapDone:'<p style="margin:0">A child selects their profile, taps a finished task, and it goes to <b '+b+'>pending</b> (green) for your approval. When you approve, the board celebrates with full-screen confetti. Rejected tasks turn red with "Try again" and can be retried the same day.</p>',
-      morningRound:'<h4 style="margin:0 0 4px;font-size:1.05rem">Optional: the Morning Round (a cycle)</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Set up a calm, shared morning check-in under <span '+k+'>Settings → Morning round</span>. Kids check in as they wake up and move through the steps you choose, one at a time. The round gives no stars or prizes — it simply gets the morning going. Perfect for school mornings.</p>',
-      calBody:'<p style="margin:0">Upcoming events are read straight from the iPad\'s iOS calendar. Just make sure there is a calendar named "Family" (or "Familie") and that the app has calendar access in <span '+k+'>iOS Settings → Privacy → Calendars</span>. Works with iCloud, Google or Outlook accounts added in iOS.</p>',
-      faqs:[
-        {ic:'📱',q:'Do I need both an iPhone and an iPad?',a:'The iPad is the family board (the kids\' view), and on the iPhone you run everything from the tabs Today, The kids, Chores and Family board. The board works best on an iPad kept on display, but you can use both devices.'},
-        {ic:'🌍',q:'What languages are supported?',a:'Norwegian and English. The app adapts automatically to your device\'s region — language, time format, currency and payment app.'},
-        {ic:'🆓',q:'What\'s free?',a:'The morning routine and up to 2 children are free. Premium unlocks every routine category and up to 6 children.'},
-        {ic:'💸',q:'How does cash out work — does the app move money?',a:'No. The app opens your own payment app (Vipps, Venmo or PayPal) pre-filled with the amount. You pay and confirm yourself, and stars are deducted only when you confirm "sent". No card details, no payment license — full parental control. You enter your payment details under <span '+k+'>Settings → Allowance</span>.'},
-        {ic:'👨‍👩‍👧',q:'Can both parents take part?',a:'Yes. Go to <span '+k+'>Settings → People & devices → Invite a parent</span> and share the code. You both see the same children and can approve and manage from your own phones.'},
-        {ic:'💰',q:'Can I give my kids real pocket money?',a:'Yes — switch on the optional weekly allowance mode under <span '+k+'>Settings → Allowance</span>. Each star gets a cash value you choose, the child builds up a balance, and you pay it out manually. It is your family\'s own money; the app handles no payment between you.'},
-        {ic:'🔒',q:'Can I lock the iPad to the app?',a:'Yes. OurFamilyHub works with iOS\'s built-in Guided Access, so kids can use the app without swiping out to other apps, the home screen or settings. A built-in guide under <span '+k+'>Settings → Lock the iPad to the app</span> walks you through the setup.'},
-        {ic:'🎁',q:'What is the reward ladder?',a:'A ladder of named rewards you decide on, unlocking based on how many stars a child has earned — from an ice cream to a big surprise. The child always sees "Saving toward your next reward" with a progress bar. You find it under <span '+k+'>The kids → pick the child → Reward ladder</span>.'},
-        {ic:'👶',q:'My child can\'t sign in',a:'That\'s by design — kids don\'t sign in at all. They are profiles inside your family, chosen from a list on the family board. If your child has their own phone, link it with a code from <span '+k+'>Settings → Device & app → Link child’s phone</span>. Only parents sign in (with Apple).'},
-        {ic:'⭐',q:'A star disappeared',a:'The task was probably rejected — look for a red mark and "Try again". Rejected and pending tasks don\'t count toward the total until you approve them.'},
-        {ic:'🏆',q:'I reached the goal but got no trophy',a:'Trophies are awarded automatically the moment a child passes their goal, and the star board resets for the next round. If a trophy doesn\'t appear right away, pull to refresh or reopen the app to load the latest status.'},
-        {ic:'✏️',q:'How do I change a goal or reward?',a:'Go to <span '+k+'>The kids → pick the child</span> and tap Edit. Update the goal or reward text any time.'},
-        {ic:'📱',q:'I don\'t see the kids on the iPad',a:'Connect the iPad with a new code from <span '+k+'>Settings → Device & app → Connect a family board</span>. If the iPad uses an Apple ID, check that the iPad and iPhone are signed in with the same Apple ID (or share via Family Sharing), and that the app is installed on both devices.'},
-        {ic:'🔢',q:'How do I remove the PIN?',a:'Go to <span '+k+'>Settings → PIN for parent mode → Remove PIN</span> and confirm. You must be signed in as a parent to do this, so keep the code safe.'},
-        {ic:'📅',q:'The calendar card is empty',a:'Make sure (a) a calendar named "Family" or "Familie" exists on the iPad, and (b) the app has calendar access under <span '+k+'>iOS Settings → Privacy → Calendars</span>. Google calendars only appear if the account is added in iOS Settings → Calendar.'},
-        {ic:'👥',q:'Can two kids share one profile?',a:'No — each profile is individual and tracks its own stars and tasks. Give each child their own profile so progress stays separate.'}
-      ]
-    };
-  }
-}
-</script>
 </body>
 </html>

@@ -1,350 +1,237 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="./support.js"></script>
-<!-- TikTok Pixel Code Start -->
-<script>
-!function (w, d, t) {
-  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
-var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
-;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+<link rel="stylesheet" href="design/styles.css">
+<title>MyStellation — I pick the goal. We make a deal.</title>
+<meta name="description" content="Your child suggests a job. You agree on what it’s worth. A grown-up approves when it’s done. Free for up to two children.">
+<link rel="canonical" href="https://ourfamilyhub.no/index.html">
+<link rel="alternate" hreflang="en" href="https://ourfamilyhub.no/index.html">
+<link rel="alternate" hreflang="nb" href="https://ourfamilyhub.no/index.no.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MyStellation">
+<meta property="og:title" content="MyStellation — I pick the goal. We make a deal.">
+<meta property="og:description" content="Your child suggests a job. You agree on what it’s worth. A grown-up approves when it’s done. Free for up to two children.">
+<meta property="og:url" content="https://ourfamilyhub.no/index.html">
+<meta property="og:image" content="https://ourfamilyhub.no/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="MyStellation — I pick the goal. We make a deal.">
+<meta name="twitter:description" content="Your child suggests a job. You agree on what it’s worth. A grown-up approves when it’s done. Free for up to two children.">
+<meta name="twitter:image" content="https://ourfamilyhub.no/icon.png">
+<link rel="icon" href="icon.png">
 
-
-  ttq.holdConsent();
-  ttq.load('D91CHVRC77U49J863US0');
-  ttq.page();
-}(window, document, 'ttq');
-</script>
-<!-- TikTok Pixel Code End -->
-<!-- OFH event tracking -->
-<script>
-document.addEventListener('click',function(e){
-  var t=e.target;var a=t&&t.closest?t.closest('a[href*="apps.apple.com"]'):null;
-  if(a&&window.ttq){
-    var name=((a.textContent||'App Store').trim().replace(/\s+/g,' ')).slice(0,60);
-    ttq.track('ClickButton',{content_name:name||'App Store',content_type:'product'});
-  }
-},true);
-</script>
-<!-- OFH cookie consent -->
-<script>
-(function(){
-  var KEY='ofh-consent';
-  var no=/\.no\.html?($|[?#])/.test(location.pathname)||/(^|\/)[a-z]*\.no\b/.test(location.pathname);
-  var T=no?{title:'Vi bruker informasjonskapsler',body:'Vi bruker TikTok-pixel for å måle besøk og forbedre markedsføringen vår. Du bestemmer — og kan ombestemme deg når som helst.',accept:'Godta',decline:'Avvis',more:'Personvern',privacy:'privacy.no.html',reopen:'Informasjonskapsler'}:{title:'We use cookies',body:'We use the TikTok pixel to measure visits and improve our marketing. You decide — and can change your mind anytime.',accept:'Accept',decline:'Decline',more:'Privacy',privacy:'privacy.html',reopen:'Cookies'};
-  function get(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
-  function set(v){try{localStorage.setItem(KEY,v);}catch(e){}}
-  function apply(v){try{if(window.ttq){if(v==='granted'){ttq.grantConsent();}else{ttq.revokeConsent();}}}catch(e){}}
-  function el(tag,css,html){var n=document.createElement(tag);if(css)n.style.cssText=css;if(html!=null)n.innerHTML=html;return n;}
-  function showReopen(){
-    if(document.getElementById('ofh-cookie-reopen'))return;
-    var b=el('button','position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:7px;background:rgba(11,10,31,.82);color:#C2BAD9;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:8px 14px;font:600 12px/1 -apple-system,BlinkMacSystemFont,sans-serif;cursor:pointer;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 22px rgba(0,0,0,.4)','🍪 '+T.reopen);
-    b.id='ofh-cookie-reopen';b.onclick=function(){b.remove();banner();};
-    document.body.appendChild(b);
-  }
-  function banner(){
-    if(document.getElementById('ofh-cookie-banner'))return;
-    var wrap=el('div','position:fixed;left:0;right:0;bottom:0;z-index:2147483001;display:flex;justify-content:center;padding:16px;pointer-events:none');
-    wrap.id='ofh-cookie-banner';
-    var card=el('div','pointer-events:auto;max-width:560px;width:100%;background:rgba(17,15,38,.96);border:1px solid rgba(255,255,255,.14);border-radius:20px;box-shadow:0 26px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:20px 22px;color:#F1ECFF;font-family:-apple-system,BlinkMacSystemFont,\'Segoe UI\',sans-serif');
-    var h=el('div','font-weight:700;font-size:1rem;margin-bottom:6px',T.title);
-    var p=el('div','color:#C2BAD9;font-size:.9rem;line-height:1.5;margin-bottom:14px',T.body+' <a href="'+T.privacy+'" style="color:#FFC861;text-decoration:underline">'+T.more+'</a>');
-    var row=el('div','display:flex;gap:10px;flex-wrap:wrap');
-    var dec=el('button','flex:1;min-width:120px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.9rem;padding:11px 16px;border-radius:12px;cursor:pointer',T.decline);
-    var acc=el('button','flex:1;min-width:120px;background:linear-gradient(120deg,#FF7EA5,#FFC861);border:none;color:#21122e;font-weight:800;font-size:.9rem;padding:11px 16px;border-radius:12px;cursor:pointer',T.accept);
-    dec.onclick=function(){set('denied');apply('denied');wrap.remove();showReopen();};
-    acc.onclick=function(){set('granted');apply('granted');wrap.remove();showReopen();};
-    row.appendChild(dec);row.appendChild(acc);
-    card.appendChild(h);card.appendChild(p);card.appendChild(row);wrap.appendChild(card);
-    document.body.appendChild(wrap);
-  }
-  function init(){
-    var v=get();
-    if(v==='granted'){apply('granted');showReopen();}
-    else if(v==='denied'){apply('denied');showReopen();}
-    else{banner();}
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
-})();
-</script>
+<link rel="stylesheet" href="landing.css">
+<link rel="stylesheet" href="design/drakt.css">
+<script defer src="landing.js"></script>
 </head>
 <body>
-<x-dc>
-<helmet>
-<title>OurFamilyHub — Your kid's first real allowance, safe and card-free</title>
-<meta name="description" content="Tweens earn allowance for chores and responsibility on their own phone, save toward their own goals and cash out to real money. Parents approve everything. Younger siblings join on the shared family board.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;color:#F1ECFF;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:#0B0A1F}
-a{text-decoration:none;color:inherit}
-img{display:block}
-@keyframes ofhDrift{0%{transform:translateY(8px) rotate(0deg)}50%{transform:translateY(-26px) rotate(12deg)}100%{transform:translateY(8px) rotate(0deg)}}
-@keyframes ofhBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-@keyframes ofhBobB{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
-@keyframes ofhBobC{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-@keyframes ofhPulse{0%,100%{opacity:.65}50%{opacity:1}}
+<a href="#top" class="ofh-skip">Skip to content</a>
 
+<div id="ofh-prog" aria-hidden="true" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:var(--ofh-grad-progress);box-shadow:0 0 14px rgba(255,158,120,.6)"></div>
 
-/* ===== Telefon- og nettbrettramme (3.9) ===== */
-.ofh-phone{background:linear-gradient(150deg,#34304a 0%,#0c0a14 55%,#1d1a2b 100%);padding:9px;border-radius:50px;box-shadow:0 0 0 1px rgba(255,255,255,.14),inset 0 0 0 1px rgba(255,255,255,.07),0 34px 80px rgba(0,0,0,.55)}
-.ofh-phone img{display:block;width:100%;height:auto;border-radius:41px}
-.ofh-phone.sm{padding:5px;border-radius:25px;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 24px 60px rgba(0,0,0,.6)}
-.ofh-phone.sm img{border-radius:20px}
-.ofh-tablet{background:linear-gradient(150deg,#34304a 0%,#0c0a14 55%,#1d1a2b 100%);padding:10px;border-radius:28px;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 30px 70px rgba(0,0,0,.5)}
-.ofh-tablet img{display:block;width:100%;height:auto;border-radius:19px}
+<div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:var(--ofh-glow)"></div>
 
-/* ===== Responsiv / mobil ===== */
-#ofh-burger{display:none}
-@media(max-width:820px){
-  #ofh-burger{display:inline-flex !important;align-items:center;justify-content:center;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#F4EFFF;font-size:21px;line-height:1;cursor:pointer;flex:none}
-  #ofh-nav{display:none !important;position:absolute;top:100%;left:0;right:0;margin:0 !important;flex-direction:column;align-items:stretch !important;gap:6px !important;padding:14px 16px 18px;background:rgba(11,10,31,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 26px 54px rgba(0,0,0,.55)}
-  #ofh-mnav:checked ~ #ofh-nav{display:flex !important}
-  #ofh-nav a{padding:12px 14px !important}
-  #ofh-nav a[href*="apps.apple.com"]{justify-content:center;margin-left:0 !important;margin-top:4px}
-  #ofh-nav > span{margin-left:0 !important;align-self:flex-start;margin-top:4px}
-}
-@media(max-width:620px){
-  [style*="grid-template-columns"]{grid-template-columns:1fr !important}
-  [style*="min-height:480px"]{min-height:auto !important}
-  [style*="width:330px"],[style*="width:300px"]{width:86vw !important;max-width:330px}
-}
-</style>
-</helmet>
-
-<div id="ofh-prog" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:linear-gradient(90deg,#FF7EA5,#FFC861);box-shadow:0 0 14px rgba(255,158,120,.6)"></div>
-
-<sc-if value="{{ glow }}" hint-placeholder-val="{{ true }}">
-<div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(1100px 720px at 10% -10%,rgba(168,85,247,.22),transparent 60%),radial-gradient(1000px 620px at 102% 2%,rgba(255,197,61,.10),transparent 55%),radial-gradient(960px 820px at 50% 120%,rgba(236,72,153,.16),transparent 60%),radial-gradient(820px 700px at 90% 58%,rgba(59,130,246,.13),transparent 60%)"></div>
-</sc-if>
-
-<sc-if value="{{ showSparkles }}" hint-placeholder-val="{{ true }}">
-<div style="position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden">
-  <sc-for list="{{ floaties }}" as="fl" hint-placeholder-count="14">
-    <span style="position:absolute;left:{{ fl.l }}%;top:{{ fl.t }}%;font-size:{{ fl.s }}px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:{{ fl.d }}s;animation-delay:{{ fl.dl }}s">{{ fl.g }}</span>
-  </sc-for>
+<div class="ofh-sky" aria-hidden="true">
+    <span style="position:absolute;left:4%;top:19%;font-size:15px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:10s;animation-delay:0s">⭐</span>
+    <span style="position:absolute;left:9%;top:70%;font-size:16px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:11s;animation-delay:-1s">✨</span>
+    <span style="position:absolute;left:20%;top:94%;font-size:17px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:12s;animation-delay:-2s">🌟</span>
+    <span style="position:absolute;left:24%;top:9%;font-size:18px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:13s;animation-delay:-3s">💫</span>
+    <span style="position:absolute;left:33%;top:54%;font-size:19px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:14s;animation-delay:-4s">⭐</span>
+    <span style="position:absolute;left:42%;top:81%;font-size:20px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:15s;animation-delay:-5s">✨</span>
+    <span style="position:absolute;left:54%;top:18%;font-size:21px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:16s;animation-delay:-6s">🌙</span>
+    <span style="position:absolute;left:61%;top:61%;font-size:22px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:17s;animation-delay:-7s">⭐</span>
+    <span style="position:absolute;left:71%;top:93%;font-size:23px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:18s;animation-delay:-8s">✨</span>
+    <span style="position:absolute;left:76%;top:44%;font-size:24px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:19s;animation-delay:-9s">🌟</span>
+    <span style="position:absolute;left:86%;top:73%;font-size:25px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:20s;animation-delay:-10s">💫</span>
+    <span style="position:absolute;left:92%;top:18%;font-size:26px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:21s;animation-delay:-11s">⭐</span>
+    <span style="position:absolute;left:96%;top:55%;font-size:27px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:22s;animation-delay:-12s">✨</span>
+    <span style="position:absolute;left:97%;top:90%;font-size:28px;opacity:.16;animation:ofhDrift linear infinite;animation-duration:23s;animation-delay:-13s">🌙</span>
 </div>
-</sc-if>
 
 <div style="position:relative;z-index:1">
 
   <header style="position:sticky;top:0;z-index:60;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:rgba(11,10,31,.66);border-bottom:1px solid rgba(255,255,255,.10)">
     <div style="max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:13px 24px">
       <a href="#top" style="display:flex;align-items:center;gap:11px;font-weight:700;font-size:1.06rem;color:#F4EFFF">
-        <span style="width:34px;height:34px;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(168,85,247,.45);flex-shrink:0"><img src="icon.png" alt="OurFamilyHub" style="width:100%;height:100%;object-fit:cover"></span>
-        OurFamilyHub
+        <span style="width:34px;height:34px;border-radius:10px;overflow:hidden;box-shadow:var(--ofh-shadow-glow);flex-shrink:0"><img src="icon.png" alt="" style="width:100%;height:100%;object-fit:cover"></span>
+        MyStellation
       </a>
-      <input type="checkbox" id="ofh-mnav" aria-hidden="true" style="display:none"><label for="ofh-mnav" id="ofh-burger" aria-label="Meny" role="button" tabindex="0">☰</label><nav id="ofh-nav" style="margin-left:auto;display:flex;gap:4px;align-items:center">
-        <a href="#funksjoner" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Features</a>
-        <a href="guide.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Guide</a>
-        <a href="#videoer" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Videos</a>
-                <a href="support.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Support</a>
-        <a href="updates.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">What's new</a>
-        <a href="privacy.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Privacy</a>
-        <a href="blog.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Blog</a>
-        <a href="https://apps.apple.com/app/id6775283053" style="display:inline-flex;align-items:center;gap:7px;background:linear-gradient(120deg,#FF7EA5,#FFC861);color:#21122e;font-size:.86rem;font-weight:700;padding:9px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(255,158,120,.35);margin-left:6px;white-space:nowrap">Download</a>
-        <span style="display:inline-flex;border:1px solid rgba(255,255,255,.18);border-radius:999px;overflow:hidden;margin-left:8px">
-          <a href="index.html" style="padding:7px 11px;font-size:.76rem;font-weight:800;letter-spacing:.4px;color:#F4EFFF;background:rgba(255,255,255,.10)">EN</a>
-          <a href="index.no.html" style="padding:7px 11px;font-size:.76rem;font-weight:800;letter-spacing:.4px;color:#B6AED4">NO</a>
+      <button type="button" id="ofh-burger" aria-controls="ofh-nav" aria-expanded="false" aria-label="Menu"><span aria-hidden="true">☰</span></button>
+      <nav id="ofh-nav" aria-label="Main menu">
+        <a href="#funksjoner">Features</a>
+        <a href="guide.html">Guide</a>
+        <a href="#videoer">Videos</a>
+        <a href="https://ourfamilyhub.no/support.html">Support</a>
+        <a href="https://ourfamilyhub.no/updates.html">What's new</a>
+        <a href="https://ourfamilyhub.no/privacy.html">Privacy</a>
+        <a href="https://ourfamilyhub.no/blog.html">Blog</a>
+        <a href="https://apps.apple.com/app/id6775283053" style="display:inline-flex;align-items:center;gap:7px;background:var(--ofh-grad-warm);color:#fff;font-size:.86rem;font-weight:700;padding:9px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(139,108,255,.4);margin-left:6px;white-space:nowrap">Download</a>
+        <span class="ofh-languages">
+          <a href="index.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+          <a href="index.no.html" lang="nb" hreflang="nb" aria-label="Norsk">NO</a>
         </span>
       </nav>
     </div>
   </header>
 
-  <!-- ============ HERO ============ -->
-  <div id="top" style="max-width:1120px;margin:0 auto;padding:0 24px">
-
-    <!-- VARIANT A: SHOWCASE -->
-    <sc-if value="{{ isShowcase }}" hint-placeholder-val="{{ true }}">
-    <section style="display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:72px 0 56px">
+  <main id="top" tabindex="-1">
+    <section class="ofh-hero ofh-showcase">
       <div>
-        <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:24px">⭐ Available on the App Store</span>
-        <h1 style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:clamp(2.5rem,5.2vw,4rem);line-height:1.04;letter-spacing:-1px;margin:0 0 18px">Your kid's first real allowance — <span style="background:linear-gradient(100deg,#FF8FB1 0%,#FFC861 100%);-webkit-background-clip:text;background-clip:text;color:transparent">safe, no card.</span></h1>
-        <p style="font-size:clamp(1.05rem,1.7vw,1.25rem);color:#C2BAD9;max-width:520px;margin:0 0 28px">Tweens earn for chores and responsibility on their own phone, save toward their own goals, and cash out to real money. <b style="color:#F1ECFF">Parents approve everything. Younger siblings join on the shared family board.</b></p>
-        <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px">
-          <a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" style="height:56px;width:auto"></a>
+        <span class="ofh-eyebrow">For families</span>
+        <h1 style="font-family:var(--ofh-font-display);font-weight:700;font-size:clamp(2.5rem,5.2vw,4rem);line-height:1.04;letter-spacing:-1px;margin:0 0 18px">I pick the goal. <span style="background:var(--ofh-grad-star);-webkit-background-clip:text;background-clip:text;color:transparent">We make a deal.</span></h1>
+        <div class="ofh-turns">
+          <p><strong class="ofh-child">The child</strong> suggests a job. You agree on what it’s worth.</p>
+          <p><strong class="ofh-grown">A grown-up</strong> approves when it’s done. Then the child gets the stars.</p>
         </div>
-        <div style="display:flex;gap:18px;flex-wrap:wrap;color:#8E86AE;font-size:.9rem;font-weight:500">
-          <span>Free to start</span><span style="color:#5b5478">·</span><span>No card</span><span style="color:#5b5478">·</span><span>Parents approve everything</span>
+        <div class="ofh-actions">
+          <a class="ofh-plan" href="my-plan.html" aria-label="See how it works – try a deal with example data">See how it works <span aria-hidden="true">→</span></a>
+          <a class="ofh-setup" href="guide.html#parent">For parents</a>
         </div>
+        <div class="ofh-demo-note">Try it right away. No sign-in, just example data.</div>
       </div>
-      <div style="position:relative;min-height:480px;display:flex;justify-content:center;align-items:center">
-        <div style="position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(168,85,247,.4),transparent 65%);filter:blur(22px);animation:ofhPulse 5s ease-in-out infinite"></div>
-        <div class="ofh-phone" style="position:relative;width:300px;animation:ofhBob 6s ease-in-out infinite"><img src="nettside-bilder/3.9/en-me.jpg" alt="My balance on the child’s own phone">
-        </div>
-        <div class="ofh-phone sm" style="position:absolute;right:-22px;bottom:-6px;width:142px;z-index:3;animation:ofhBobB 6.5s ease-in-out infinite"><img src="nettside-bilder/3.9/en-today.jpg" alt="Today for parents">
-        </div>
-        <span style="position:absolute;top:8%;left:6%;font-size:26px;animation:ofhBobC 4s ease-in-out infinite">✨</span>
-        <span style="position:absolute;bottom:14%;left:2%;font-size:20px;animation:ofhBobC 5s ease-in-out infinite;animation-delay:-1.5s">⭐</span>
-        <span style="position:absolute;top:2%;right:18%;font-size:18px;animation:ofhBobC 4.5s ease-in-out infinite;animation-delay:-2s">🌟</span>
-      </div>
-    </section>
-    </sc-if>
-
-    <!-- VARIANT B: CENTERED -->
-    <sc-if value="{{ isCentered }}" hint-placeholder-val="{{ false }}">
-    <section style="text-align:center;padding:74px 0 48px">
-      <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:24px">⭐ Available on the App Store</span>
-      <h1 style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.03;letter-spacing:-1.2px;margin:0 auto 18px;max-width:880px">Your kid's first real allowance — <span style="background:linear-gradient(100deg,#FF8FB1 0%,#FFC861 100%);-webkit-background-clip:text;background-clip:text;color:transparent">safe, no card.</span></h1>
-      <p style="font-size:clamp(1.05rem,1.8vw,1.28rem);color:#C2BAD9;max-width:600px;margin:0 auto 30px">Tweens earn for chores and responsibility on their own phone, save toward their own goals, and cash out to real money. <b style="color:#F1ECFF">Parents approve everything. Younger siblings join on the shared family board.</b></p>
-      <div style="display:flex;justify-content:center;margin-bottom:14px"><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" style="height:56px;width:auto"></a></div>
-      <div style="color:#8E86AE;font-size:.9rem;font-weight:500;margin-bottom:44px">Free to start · No card · Parents approve everything</div>
-      <div style="position:relative;display:flex;justify-content:center;align-items:center;min-height:480px">
-        <div style="position:absolute;width:440px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(236,72,153,.34),rgba(168,85,247,.22),transparent 68%);filter:blur(26px);animation:ofhPulse 5s ease-in-out infinite"></div>
-        <div style="position:relative;width:330px;border-radius:32px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 40px 90px rgba(0,0,0,.6);animation:ofhBobC 6s ease-in-out infinite"><img src="nettside-bilder/3.9/en-me.jpg" alt="My balance on the child’s own phone" style="width:100%;height:auto;display:block"></div>
-        <span style="position:absolute;top:6%;left:24%;font-size:28px;animation:ofhBobC 4s ease-in-out infinite">✨</span>
-        <span style="position:absolute;bottom:10%;right:22%;font-size:24px;animation:ofhBobC 5s ease-in-out infinite;animation-delay:-1.5s">⭐</span>
-        <span style="position:absolute;top:30%;right:18%;font-size:20px;animation:ofhBobC 4.5s ease-in-out infinite;animation-delay:-2.4s">🌟</span>
-        <span style="position:absolute;top:34%;left:18%;font-size:18px;animation:ofhBobC 4.2s ease-in-out infinite;animation-delay:-3s">💫</span>
+      <div class="ofh-preview">
+        <div class="ofh-phone" style="position:relative;width:min(322px,100%);text-align:center;min-width:0">
+          <div style="border-radius:42px;padding:27px 20px;background:linear-gradient(155deg,var(--ofh-bg-mid),var(--ofh-bg-purple) 40%,var(--ofh-bg-deep))">
+          <div style="font:600 1.2rem/1.2 var(--ofh-font-display)">Ada</div>
+          <div style="font-weight:800;color:var(--ofh-gold);letter-spacing:.1em;font-size:.84rem">MY PLAN</div>
+          <img src="blink/blink-vaaken.webp" alt="" width="150" height="150" style="width:150px;margin:10px auto 6px">
+          <div style="font-size:.9rem;color:var(--ofh-text-soft)">My goal</div>
+          <div style="font:600 1.65rem/1.2 var(--ofh-font-display);margin:4px 0">Movies with friends</div>
+          <div style="font:600 1.25rem/1.3 var(--ofh-font-display);color:var(--ofh-gold);margin-bottom:16px">6 of 8 stars</div>
+          <div style="background:var(--ofh-glass-fill);padding:16px 10px;border-radius:20px;border:1px solid var(--ofh-line)">
+          <div style="font-size:.9rem;color:var(--ofh-text-soft)">My idea</div>
+          <div style="font:600 1.25rem/1.4 var(--ofh-font-display);margin-top:5px">🚲 Wash both bikes</div>
+          <div style="font-size:.9rem;color:var(--ofh-text-soft)">Before Friday</div></div>
+          <div style="font-size:.85rem;color:#c2bad9;margin-top:16px">An example plan</div></div></div>
+        <span aria-hidden="true">✨</span><span aria-hidden="true">⭐</span><span aria-hidden="true">🌟</span>
       </div>
     </section>
-    </sc-if>
-
-    <!-- VARIANT C: LIVE BOARD -->
-    <sc-if value="{{ isBoard }}" hint-placeholder-val="{{ false }}">
-    <section style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:72px 0 56px">
-      <div>
-        <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:24px">⭐ Available on the App Store</span>
-        <h1 style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:clamp(2.5rem,5vw,3.9rem);line-height:1.04;letter-spacing:-1px;margin:0 0 18px">Your kid's first real allowance — <span style="background:linear-gradient(100deg,#FF8FB1 0%,#FFC861 100%);-webkit-background-clip:text;background-clip:text;color:transparent">safe, no card.</span></h1>
-        <p style="font-size:clamp(1.05rem,1.7vw,1.25rem);color:#C2BAD9;max-width:520px;margin:0 0 28px">Tweens earn for chores and responsibility on their own phone, save toward their own goals, and cash out to real money. <b style="color:#F1ECFF">Parents approve everything. Younger siblings join on the shared family board.</b></p>
-        <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px"><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" style="height:56px;width:auto"></a></div>
-        <div style="color:#8E86AE;font-size:.9rem;font-weight:500">Free to start · No card · Parents approve everything</div>
-      </div>
-      <div style="position:relative;animation:ofhBobC 7s ease-in-out infinite">
-        <div style="position:absolute;inset:-10% -6%;border-radius:50%;background:radial-gradient(circle,rgba(168,85,247,.32),transparent 65%);filter:blur(24px)"></div>
-        <div style="position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:26px;box-shadow:0 30px 70px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:18px">
-          <div style="text-align:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:16px 14px;margin-bottom:14px">
-            <div style="font-size:28px;margin-bottom:4px">🎉</div>
-            <div style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.05rem;background:linear-gradient(100deg,#FF8FB1,#FFC861);-webkit-background-clip:text;background-clip:text;color:transparent">Morning round complete!</div>
-            <div style="color:#9990b6;font-size:.82rem;margin-top:2px">Everyone earned +1 bonus star ⭐</div>
-          </div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
-            <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:16px 14px;text-align:center">
-              <div style="width:54px;height:54px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;font-size:24px;background:radial-gradient(circle,#FFD66B,#F2A93B)">🌸</div>
-              <div style="font-weight:700;font-size:.98rem;margin-bottom:4px">Nora</div>
-              <div style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.7rem;line-height:1;background:linear-gradient(100deg,#FF8FB1,#FFC861);-webkit-background-clip:text;background-clip:text;color:transparent">1<span style="font-size:.8rem;color:#9990b6"> / 8</span></div>
-              <div style="font-size:.95rem;letter-spacing:1px;margin:8px 0 10px">⭐<span style="opacity:.25">⭐⭐⭐⭐</span></div>
-              <div style="height:7px;border-radius:99px;background:rgba(255,255,255,.10);overflow:hidden"><div style="width:13%;height:100%;background:linear-gradient(90deg,#FF7EA5,#FFC861)"></div></div>
-              <div style="color:#9990b6;font-size:.76rem;margin-top:8px">Ice cream after dinner 🍦</div>
-            </div>
-            <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:16px 14px;text-align:center">
-              <div style="width:54px;height:54px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;font-size:24px;background:radial-gradient(circle,#FF9EC4,#E96FA8)">👧</div>
-              <div style="font-weight:700;font-size:.98rem;margin-bottom:4px">Emma</div>
-              <div style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.7rem;line-height:1;background:linear-gradient(100deg,#FF8FB1,#FFC861);-webkit-background-clip:text;background-clip:text;color:transparent">4<span style="font-size:.8rem;color:#9990b6"> / 10</span></div>
-              <div style="font-size:.95rem;letter-spacing:1px;margin:8px 0 10px">⭐⭐⭐⭐<span style="opacity:.25">⭐</span></div>
-              <div style="height:7px;border-radius:99px;background:rgba(255,255,255,.10);overflow:hidden"><div style="width:40%;height:100%;background:linear-gradient(90deg,#FF7EA5,#FFC861)"></div></div>
-              <div style="color:#9990b6;font-size:.76rem;margin-top:8px">Pick the Friday movie 🎬</div>
-            </div>
-          </div>
-        </div>
-        <span style="position:absolute;top:-18px;right:-6px;font-size:24px;animation:ofhBobC 4s ease-in-out infinite">✨</span>
-        <span style="position:absolute;bottom:-14px;left:-10px;font-size:20px;animation:ofhBobC 5s ease-in-out infinite;animation-delay:-1.5s">⭐</span>
-      </div>
-    </section>
-    </sc-if>
-
-  </div>
 
   <!-- ============ SLIK FUNGERER DET ============ -->
   <section style="max-width:1120px;margin:0 auto;padding:56px 24px">
-    <div data-reveal="1" style="max-width:680px;margin:0 auto 38px;text-align:center">
+    <div style="max-width:680px;margin:0 auto 38px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">How it works</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">A loop kids and parents both get</h2>
-      <p style="color:#B6AED4;font-size:1.06rem;margin:0">Simple enough that a five-year-old gets it. Powerful enough that you stay in control.</p>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">One job, one trip to the movies</h2>
+      <p style="color:#B6AED4;font-size:1.06rem;margin:0">“I want to go to the movies on Friday. Can I wash both bikes?” That’s all you need to get started.</p>
     </div>
-    <div data-reveal="1" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
-      <sc-for list="{{ steps }}" as="s" hint-placeholder-count="4">
-        <div style="position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px 20px;text-align:center">
-          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.1rem;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861);box-shadow:0 8px 20px rgba(255,158,120,.35)">{{ s.n }}</div>
-          <h4 style="margin:0 0 7px;font-size:1.05rem;font-weight:700">{{ s.t }}</h4>
-          <p style="margin:0;font-size:.9rem;color:#B6AED4">{{ s.d }}</p>
+    <div class="ofh-four" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+
+        <div style="position:relative;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">1</div>
+          <h3 class="ofh-child" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Child</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">You have six of the eight stars for the movies. Offer to wash both bikes before Friday.</p>
         </div>
-      </sc-for>
+
+        <div style="position:relative;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">2</div>
+          <h3 class="ofh-grown" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Grown-up</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">Agree on what the job is worth. Here, you settle on two stars.</p>
+        </div>
+
+        <div style="position:relative;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">3</div>
+          <h3 class="ofh-child" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Child</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">Wash the bikes and mark the job as done. You still have six stars while you wait.</p>
+        </div>
+
+        <div style="position:relative;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">4</div>
+          <h3 class="ofh-grown" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Grown-up</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">Check the job and approve it. Six becomes eight. You order the tickets yourself.</p>
+        </div>
+
+    </div>
+  </section>
+
+  <!-- ============ BLINK ============ -->
+  <section id="blink" class="ofh-blink">
+    <img src="blink/blink-lomma.webp" alt="" width="300" height="300" loading="lazy">
+    <div>
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#FFC861;margin-bottom:12px">Blink</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">The first pocket star</h2>
+      <p style="color:#C2BAD9;font-size:1.05rem;margin:0 0 12px">“Coming home with me?” Ada asked when the bell rang. Blink slipped into her jacket pocket. Four points fit. The fifth had to bend a little. It’s been that way ever since.</p>
+      <p style="color:#B6AED4;font-size:.95rem;margin:0">Blink is a friend, not a star you earn. In the trial, you can pick Blink without a face or hide the character.</p>
     </div>
   </section>
 
   <!-- ============ TRE SKJERMER ============ -->
   <section id="funksjoner" style="max-width:1120px;margin:0 auto;padding:56px 24px">
-    <div data-reveal="1" style="max-width:720px;margin:0 auto 34px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">One family, three screens</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Everyone has their screen — it all fits together</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">You run things from your iPhone, tweens have their own phone, and the whole family sees progress on the board. Everything links up with codes, no kids’ accounts.</p>
+    <div style="max-width:720px;margin:0 auto 34px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">In the app · Phone and family board</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">One phone is enough</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">In the app, the child makes a proposal and hands the phone to the grown-up. Only the grown-up signs in and approves the plan. A child with their own phone can link it using a code from the grown-up and send the proposal from there.</p>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start">
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px 22px">
+    <div class="ofh-three" style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start">
+      <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 22px">
         <div style="font-size:.74rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#FFC861;margin-bottom:6px">Parent’s iPhone</div>
-        <h3 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem;margin:0 0 8px">Today</h3>
-        <p style="margin:0;color:#B6AED4;font-size:.95rem">The first thing you see: what is waiting for you, the kids, the weather and today’s plan.</p>
-        <div class="ofh-phone" style="margin:18px auto 14px;max-width:240px"><img src="nettside-bilder/3.9/en-today.jpg" alt="Today on the parent’s iPhone" loading="lazy"></div>
-        <ul style="list-style:none;padding:0;margin:0"><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Approve everything with one tap</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>The kids’ stars and balance in one place</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Weather with what to wear</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Settings behind the gear</span></li></ul>
+        <h3 style="font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem;margin:0 0 8px">Today</h3>
+        <p style="margin:0;color:#B6AED4;font-size:.95rem">The grown-up agrees on the plan with the child, sets the stars and approves the finished job.</p>
+        <div class="ofh-phone" style="margin:18px auto 14px;max-width:240px"><div class="ofh-example" data-photo="nettside-bilder/3.9/en-today.jpg" data-alt="Today on the parent’s iPhone"><span>Example</span><span aria-hidden="true">🍽️</span><strong>Set the table</strong>Waiting for a grown-up</div></div>
+        <ul style="list-style:none;padding:0;margin:0"><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>Approve several chores together</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>The kids’ stars and balance in one place</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>Weather with what to wear</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>Settings behind the gear</span></li></ul>
       </div>
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px 22px">
+      <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 22px">
         <div style="font-size:.74rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#FFC861;margin-bottom:6px">Child’s phone</div>
-        <h3 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem;margin:0 0 8px">Me · My day</h3>
-        <p style="margin:0;color:#B6AED4;font-size:.95rem">Tweens see their balance and what is left today, and ask to cash in themselves.</p>
-        <div class="ofh-phone" style="margin:18px auto 14px;max-width:240px"><img src="nettside-bilder/3.9/en-myday.jpg" alt="My day on the child’s phone" loading="lazy"></div>
-        <ul style="list-style:none;padding:0;margin:0"><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Balance, allowance and savings goals</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Today’s tasks as a simple list</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Cash in for real money</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Linked with a code from you</span></li></ul>
+        <h3 style="font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem;margin:0 0 8px">Me · My day</h3>
+        <p style="margin:0;color:#B6AED4;font-size:.95rem">The child suggests a job, marks it as done and sees how many stars are left to earn.</p>
+        <div class="ofh-phone" style="margin:18px auto 14px;max-width:240px"><div class="ofh-example" data-photo="nettside-bilder/3.9/en-myday.jpg" data-alt="My day on the child’s phone"><span>Example</span><span aria-hidden="true">🍿</span><strong>Family movie night</strong>My goal is 3 stars</div></div>
+        <ul style="list-style:none;padding:0;margin:0"><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>Balance, allowance and savings goals</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>Today’s tasks as a simple list</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>Ask a parent for a payout</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>Linked with a code from the grown-up</span></li></ul>
       </div>
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px 22px">
+      <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 22px">
         <div style="font-size:.74rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#FFC861;margin-bottom:6px">Family board on iPad</div>
-        <h3 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem;margin:0 0 8px">Everyone on one screen</h3>
-        <p style="margin:0;color:#B6AED4;font-size:.95rem">An old iPad becomes the family board. Everything fits on the screen, and you switch pages with the menu at the top.</p>
-        <div class="ofh-tablet" style="margin:18px auto 14px"><img src="nettside-bilder/3.9/en-ipad-stars.jpg" alt="The family board on iPad" loading="lazy"></div>
-        <ul style="list-style:none;padding:0;margin:0"><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Stars and prizes for each child</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Routines, tasks and extra jobs</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>Morning round, weather and today’s plan</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>No Apple ID on the iPad</span></li></ul>
+        <h3 style="font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem;margin:0 0 8px">Everyone on one screen</h3>
+        <p style="margin:0;color:#B6AED4;font-size:.95rem">Use an iPad as a family board. Switch pages with the menu at the top.</p>
+        <div class="ofh-tablet" style="margin:18px auto 14px"><div class="ofh-example" data-photo="nettside-bilder/3.9/en-ipad-stars.jpg" data-alt="The family board on iPad"><span>Example</span><span aria-hidden="true">⭐</span><strong>My stars</strong>0 of 3 before approval</div></div>
+        <ul style="list-style:none;padding:0;margin:0"><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>Stars and prizes for each child</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>Routines, tasks and extra jobs</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>Morning round, weather and today’s plan</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>No Apple ID on the iPad</span></li></ul>
       </div>
     </div>
   </section>
 
   <!-- ============ FEIRING ============ -->
   <section id="feiring" style="max-width:1120px;margin:0 auto;padding:56px 24px">
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center">
-      <div data-reveal="1">
-        <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">New in 3.9</div>
-        <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">A celebration every time something is approved</h2>
-        <p style="color:#C2BAD9;font-size:1.05rem;margin:0 0 14px">When you approve, the child’s screen fills with confetti, a big star, the amount they earned and what it was for. If they fill the round, the board celebrates too.</p>
-        <ul style="list-style:none;padding:0;margin:0"><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>On the child’s phone and on the family board</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>The amount in money or stars</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span><span>A burst of stars as soon as the child checks something off</span></li></ul>
+    <div class="ofh-two" style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center">
+      <div>
+        <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">When the job is done</div>
+        <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">A celebration every time something is approved</h2>
+        <p style="color:#C2BAD9;font-size:1.05rem;margin:0 0 14px">When a grown-up approves the job, the child’s screen fills with confetti, a big star, the amount they earned and what it was for. If they fill the round, the board celebrates too.</p>
+        <ul style="list-style:none;padding:0;margin:0"><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>On the child’s phone and on the family board</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>The amount in money or stars</span></li><li style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.93rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span><span>A job marked as done waits for approval</span></li></ul>
       </div>
-      <div data-reveal="1" style="display:flex;justify-content:center">
-        <div class="ofh-phone" style="width:280px;animation:ofhBob 7s ease-in-out infinite"><img src="nettside-bilder/3.9/en-approved.jpg" alt="Celebration when a task is approved" loading="lazy"></div>
+      <div style="display:flex;justify-content:center">
+        <div class="ofh-phone" style="width:280px;animation:ofhBob 7s ease-in-out infinite"><div class="ofh-example" data-photo="nettside-bilder/3.9/en-approved.jpg" data-alt="Celebration when a task is approved"><span>Example</span><span aria-hidden="true">🌟</span><strong>You earned 3 stars!</strong>Approved · Set the table</div></div>
       </div>
     </div>
   </section>
 
   <!-- ============ REWARDS ============ -->
   <section id="belonninger" style="max-width:1120px;margin:0 auto;padding:56px 24px">
-    <div data-reveal="1" style="max-width:680px;margin:0 auto 38px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#86E5BE;margin-bottom:12px">Pocket money &amp; rewards</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Stars that turn into real money</h2>
-      <p style="color:#B6AED4;font-size:1.06rem;margin:0">For a tween, the reward is real money: each star gets a cash value, the child builds a balance and cashes it in. Prefer to keep it symbolic — or have younger kids — and the reward ladder sits right alongside.</p>
+    <div style="max-width:680px;margin:0 auto 38px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--ofh-mint);margin-bottom:12px">Pocket money &amp; rewards</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Time together or pocket money?</h2>
+      <p style="color:#B6AED4;font-size:1.06rem;margin:0">A reward can be picking the Friday movie. If you also want to use pocket money, a parent decides what each star is worth.</p>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:920px;margin:0 auto">
+    <div class="ofh-two" style="display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:920px;margin:0 auto">
 
-      <!-- Weekly allowance (the main reward) -->
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px 26px">
+      <!-- Optional weekly allowance -->
+      <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px 26px">
         <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px">
           <div style="width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:26px;background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.25);flex:none">💰</div>
-          <div><div style="font-size:.72rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#86E5BE">For tweens · real money</div><h3 style="margin:0;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.3rem">Allowance &amp; pocket money</h3></div>
+          <div><div style="font-size:.72rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--ofh-mint)">Optional</div><h3 style="margin:0;font-family:var(--ofh-font-display);font-weight:600;font-size:1.3rem">Allowance &amp; pocket money</h3></div>
         </div>
-        <p style="margin:0 0 16px;color:#B6AED4;font-size:.93rem">Turn stars into a cash value. Each star is worth an amount you set, and the child builds a balance they can take out. Kids learn to save, you keep full oversight.</p>
+        <p style="margin:0 0 16px;color:#B6AED4;font-size:.93rem">You set the value of each star. Your child can see how much they’ve earned and request a payout. You choose when and how to pay.</p>
         <div style="display:flex;gap:12px;margin-bottom:16px">
-          <div style="flex:1;text-align:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:14px 8px"><div style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.15rem">1 ⭐ = $1</div><div style="color:#8E86AE;font-size:.74rem;margin-top:2px">You set the value</div></div>
-          <div style="flex:1;text-align:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:14px 8px"><div style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.15rem;color:#86E5BE">$12</div><div style="color:#8E86AE;font-size:.74rem;margin-top:2px">Saved balance</div></div>
+          <div style="flex:1;text-align:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:14px 8px"><div style="font-family:var(--ofh-font-display);font-weight:700;font-size:1.15rem">1 ⭐ = $1</div><div style="color:#8E86AE;font-size:.74rem;margin-top:2px">You set the value</div></div>
+          <div style="flex:1;text-align:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:14px 8px"><div style="font-family:var(--ofh-font-display);font-weight:700;font-size:1.15rem;color:var(--ofh-mint)">$12</div><div style="color:#8E86AE;font-size:.74rem;margin-top:2px">Example balance</div></div>
         </div>
-        <p style="margin:0;color:#8E86AE;font-size:.82rem">The child cashes the balance out to real money ↓</p>
+        <p style="margin:0;color:#8E86AE;font-size:.82rem">A grown-up sets up the child as a recipient. The child taps “Payout”, chooses how many stars to use and taps “Send request”. The grown-up pays the child directly.</p>
       </div>
 
-      <!-- Reward ladder (non-money option for younger kids) -->
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px 26px">
+      <!-- Reward ladder -->
+      <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px 26px">
         <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px">
           <div style="width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:26px;background:rgba(255,197,61,.12);border:1px solid rgba(255,197,61,.25);flex:none">🎁</div>
-          <div><div style="font-size:.72rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#FFE0A6">Or no money · for younger kids</div><h3 style="margin:0;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.3rem">Reward ladder</h3></div>
+          <div><div style="font-size:.72rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#FFE0A6">Experiences and treats</div><h3 style="margin:0;font-family:var(--ofh-font-display);font-weight:600;font-size:1.3rem">Reward ladder</h3></div>
         </div>
-        <p style="margin:0 0 16px;color:#B6AED4;font-size:.93rem">Prefer not to use money, or have younger kids? Let stars unlock a ladder of rewards you choose yourself. Kids see "Saving toward your next reward" at their own pace.</p>
+        <p style="margin:0 0 16px;color:#B6AED4;font-size:.93rem">Agree on small rewards to look forward to along the way. Three per round and one open savings goal per child are free.</p>
         <ul style="list-style:none;padding:0;margin:0 0 16px">
           <li style="display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="flex:none">🍦</span><span style="flex:1">Ice cream</span><span style="color:#FFC861;font-weight:700;font-size:.84rem">10 ⭐</span><span style="font-size:.72rem;color:#34D399;font-weight:700">Unlocked</span></li>
           <li style="display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="flex:none">🎮</span><span style="flex:1">30 min screen time</span><span style="color:#FFC861;font-weight:700;font-size:.84rem">15 ⭐</span></li>
@@ -352,51 +239,51 @@ img{display:block}
           <li style="display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="flex:none">🎬</span><span style="flex:1">Cinema</span><span style="color:#FFC861;font-weight:700;font-size:.84rem">50 ⭐</span></li>
           <li style="display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="flex:none">🎁</span><span style="flex:1">Big surprise</span><span style="color:#FFC861;font-weight:700;font-size:.84rem">100 ⭐</span></li>
         </ul>
-        <p style="margin:0;color:#8E86AE;font-size:.82rem">Build it in seconds with suggestions, or start from a ready-made ladder.</p>
+        <p style="margin:0;color:#8E86AE;font-size:.82rem">Example of an extended reward ladder with Plus.</p>
       </div>
 
     </div>
 
     <!-- Cash out -->
-    <div data-reveal="1" style="position:relative;overflow:hidden;max-width:920px;margin:20px auto 0;border-radius:24px;border:1px solid rgba(52,211,153,.32);background:linear-gradient(135deg,rgba(52,211,153,.14),rgba(127,176,255,.10),rgba(255,255,255,.04));box-shadow:0 22px 56px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.08);padding:30px 28px">
-      <span style="position:absolute;top:16px;right:18px;background:linear-gradient(120deg,#34D399,#7FB0FF);color:#0a2a20;font-size:.7rem;font-weight:800;letter-spacing:.4px;padding:5px 12px;border-radius:999px">Cash out</span>
+    <div style="position:relative;overflow:hidden;max-width:920px;margin:20px auto 0;border-radius:24px;border:1px solid rgba(52,211,153,.32);background:linear-gradient(135deg,rgba(52,211,153,.14),rgba(127,176,255,.10),rgba(255,255,255,.04));box-shadow:0 22px 56px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.08);padding:30px 28px">
+      <span class="ofh-cashout" style="background:linear-gradient(120deg,#34D399,#7FB0FF);color:#0a2a20;font-size:.7rem;font-weight:800;letter-spacing:.4px;padding:5px 12px;border-radius:999px">Payout</span>
       <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px">
         <div style="width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:26px;background:rgba(52,211,153,.16);border:1px solid rgba(52,211,153,.3);flex:none">💸</div>
-        <h3 style="margin:0;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.45rem">Cash out — from stars to real pocket money</h3>
+        <h3 style="margin:0;font-family:var(--ofh-font-display);font-weight:600;font-size:1.45rem">How parents pay out pocket money</h3>
       </div>
-      <p style="margin:0 0 14px;color:#C2BAD9;font-size:1rem;max-width:680px">Kids cash in saved stars for real money via <b style="color:#F1ECFF">Vipps, Venmo or PayPal</b>. The child requests a cash-out from their own phone; you get a notification, open <b style="color:#F1ECFF">your own payment app</b>, complete the payment and confirm.</p>
+      <p style="margin:0 0 14px;color:#C2BAD9;font-size:1rem;max-width:680px">When your child requests a payout, pay in cash or use your own payment app. Once your child receives the money, confirm the payout in MyStellation.</p>
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 16px">
         <span style="font-size:.78rem;font-weight:700;color:#8E86AE">Pay with your own app:</span>
-        <span style="display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 13px;background:#fff;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.25)"><img src="nettside-bilder/vipps.png" alt="Vipps" style="height:30px;width:auto;display:block"></span>
-        <span style="display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 13px;background:#fff;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.25)"><img src="nettside-bilder/venmo.svg" alt="Venmo" style="height:17px;width:auto;display:block"></span>
-        <span style="display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 13px;background:#fff;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.25)"><img src="nettside-bilder/paypal.svg" alt="PayPal" style="height:18px;width:auto;display:block"></span>
+        <span style="display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 13px;background:#fff;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.25)"><span class="ofh-pay">Vipps</span></span>
+        <span style="display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 13px;background:#fff;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.25)"><span class="ofh-pay">Venmo</span></span>
+        <span style="display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 13px;background:#fff;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.25)"><span class="ofh-pay">PayPal</span></span>
       </div>
       <div style="display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px 18px">
         <span style="font-size:20px;flex:none">🔒</span>
-        <p style="margin:0;color:#B6AED4;font-size:.92rem"><b style="color:#F1ECFF">The app never moves money itself.</b> It only opens your own payment app — you always complete the payment and confirm manually. Stars are deducted only when you confirm "sent". No card details, no payment license, full parental control.</p>
+        <p style="margin:0;color:#B6AED4;font-size:.92rem">MyStellation never moves money. A grown-up makes and records the payment.</p>
       </div>
     </div>
   </section>
 
   <!-- ============ WIDGETS & STANDBY ============ -->
   <section id="ambient" style="max-width:1120px;margin:0 auto;padding:56px 24px">
-    <div data-reveal="1" style="max-width:720px;margin:0 auto 38px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">New · Works with the screens you have</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">The family board — on any screen</h2>
+    <div style="max-width:720px;margin:0 auto 38px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">More ways to use your iPhone</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">The family board on iPhone</h2>
       <p style="color:#B6AED4;font-size:1.06rem;margin:0">Not everyone has a spare iPad. With widgets and StandBy, a phone becomes a little family board — and the Morning Round shows live while it's running.</p>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:26px 24px">
+    <div class="ofh-three" style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">
+      <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:26px 24px">
         <div style="font-size:30px;margin-bottom:12px">🧩</div>
         <h3 style="margin:0 0 8px;font-size:1.12rem;font-weight:700">Widgets</h3>
         <p style="margin:0;color:#B6AED4;font-size:.93rem">Child status (stars, streak, next reward), the day plan and pending approvals on the Home or Lock Screen. Pin to one child — a tap opens the right screen.</p>
       </div>
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:26px 24px">
+      <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:26px 24px">
         <div style="font-size:30px;margin-bottom:12px">🌙</div>
         <h3 style="margin:0 0 8px;font-size:1.12rem;font-weight:700">StandBy</h3>
         <p style="margin:0;color:#B6AED4;font-size:.93rem">Set the phone on its charger in landscape and it becomes a calm, ambient family board — no iPad required.</p>
       </div>
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:26px 24px">
+      <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:26px 24px">
         <div style="font-size:30px;margin-bottom:12px">⏱️</div>
         <h3 style="margin:0 0 8px;font-size:1.12rem;font-weight:700">Live Activity</h3>
         <p style="margin:0;color:#B6AED4;font-size:.93rem">The Morning Round's progress shows on the Lock Screen and in the Dynamic Island while it's running.</p>
@@ -404,185 +291,89 @@ img{display:block}
     </div>
   </section>
 
-
   <!-- ============ HOW-TO VIDEOER ============ -->
   <section id="videoer" style="max-width:1080px;margin:0 auto;padding:56px 24px">
-    <div data-reveal="1" style="max-width:680px;margin:0 auto 34px;text-align:center">
+    <div style="max-width:680px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">How-to videos</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">See exactly how it works</h2>
-      <p style="color:#B6AED4;font-size:1.06rem;margin:0">Short animated walkthroughs of every part of OurFamilyHub — pick a topic and watch, in English or Norwegian.</p>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">See how the app works</h2>
+      <p style="color:#B6AED4;font-size:1.06rem;margin:0">Videos show an earlier version. See the <a class="ofh-help" href="guide.html#parent">setup guide</a> for the new plan.</p>
     </div>
-    <div data-reveal="1" style="position:relative;width:100%;max-width:860px;margin:0 auto 26px;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 70px rgba(0,0,0,.5);background:#0a0a0a">
-      <video id="ofh-hero-video" src="videos/howto-loop-en.mp4" poster="videos/howto-loop-en.jpg" width="1920" height="1080" autoplay muted playsinline preload="metadata" controls style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#0B0A1F"></video>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;max-width:860px;margin:0 auto"><a href="howto.html?tema=setup&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📲</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Getting started</span><span style="font-size:.8rem;color:#8E86AE">34s · Watch →</span></span></a><a href="howto.html?tema=loop&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">⭐</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">The core loop</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a><a href="howto.html?tema=blocks&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🧩</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Routines · Tasks · Cycles</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a><a href="howto.html?tema=ladder&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🎁</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Reward ladder</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a><a href="howto.html?tema=cashout&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💸</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Cash out</span><span style="font-size:.8rem;color:#8E86AE">25s · Watch →</span></span></a><a href="howto.html?tema=allowance&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💰</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Weekly allowance</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a><a href="howto.html?tema=widgets&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🖥️</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Widgets & StandBy</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a><a href="howto.html?tema=ownphone&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📱</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Their own phone</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a></div>
-    <div style="text-align:center;margin-top:24px"><a href="howto.html?sprak=en" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.95rem;padding:12px 22px;border-radius:13px">Open the full player →</a></div>
+    <template id="ofh-video">
+      <video controls playsinline preload="none" aria-label="How to use the app (earlier version)" src="videos/howto-loop-en.mp4" poster="videos/howto-loop-en.jpg"></video>
+    </template>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:12px;max-width:860px;margin:0 auto">
+      <a href="https://ourfamilyhub.no/howto.html?tema=setup&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📲</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Getting started</span><span style="font-size:.8rem;color:#8E86AE">34s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=loop&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">⭐</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">The core loop</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=blocks&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🧩</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Routines · Tasks · Cycles</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=ladder&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🎁</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Reward ladder</span><span style="font-size:.8rem;color:#8E86AE">24s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=cashout&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💸</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Cash out</span><span style="font-size:.8rem;color:#8E86AE">25s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=allowance&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💰</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Weekly allowance</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=widgets&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🖥️</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Widgets &amp; StandBy</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=ownphone&amp;sprak=en" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📱</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Their own phone</span><span style="font-size:.8rem;color:#8E86AE">20s · Watch →</span></span></a></div>
+    <div style="text-align:center;margin-top:24px">
+      <a href="https://ourfamilyhub.no/howto.html?sprak=en" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.95rem;padding:12px 22px;border-radius:13px">Open the full player →</a></div>
   </section>
-<script>(function(){var v=document.getElementById('ofh-hero-video');if(!v)return;try{if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}}catch(e){}})();</script>
 
   <!-- ============ PRISER ============ -->
   <section id="priser" style="max-width:1120px;margin:0 auto;padding:56px 24px">
-    <div data-reveal="1" style="max-width:680px;margin:0 auto 38px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Free & Full Family</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Start free. Upgrade when you're ready.</h2>
-      <p style="color:#B6AED4;font-size:1.06rem;margin:0">The whole core loop is free. Full Family is the family bank: your child's own phone, cash out and a weekly allowance, up to 6 children. When you start, everything is open for 14 days — no card needed.</p>
+    <div style="max-width:680px;margin:0 auto 38px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">For parents</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Free for up to two children</h2>
+      <p style="color:#B6AED4;font-size:1.06rem;margin:0">Keep the free plan as long as you like. A parent can choose Plus in the app.</p>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin:0 auto">
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem">Free</h3>
-        <div style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.9rem;margin:6px 0 18px">$0</div>
+    <div class="ofh-two" style="display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin:0 auto">
+      <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem">Free</h3>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Up to 2 child profiles</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Morning and evening routine</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Stars, approvals and trophies</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Family board on iPad, with weather and today’s plan</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Up to 2 children and 2 parents</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Child’s phone and shared iPad board</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Morning and evening routines and chores</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Three rewards per round and one open savings goal per child</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Weekly allowance and manual payouts by a parent</li>
         </ul>
       </div>
-      <div data-reveal="1" style="position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(255,197,61,.42);border-radius:24px;box-shadow:0 0 0 1px rgba(255,197,61,.18),0 22px 56px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
-        <span style="position:absolute;top:-13px;right:22px;background:linear-gradient(120deg,#FFC861,#FF9A3D);color:#3a2a00;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:999px">Free for 14 days</span>
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem">Full Family</h3>
-        <div style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.5rem;margin:6px 0 4px">Monthly or yearly <span style="font-size:.82rem;color:#8E86AE;font-weight:500;font-family:'Plus Jakarta Sans',sans-serif">· yearly saves</span></div>
-        <a href="https://apps.apple.com/app/id6775283053" style="display:inline-block;font-size:.84rem;font-weight:700;color:#FFD08A;margin-bottom:16px">See pricing in the App Store →</a>
+      <div style="position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(255,197,61,.42);border-radius:24px;box-shadow:0 0 0 1px rgba(255,197,61,.18),0 22px 56px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem">MyStellation Plus</h3>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Your child's own phone with My balance</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Cash out and weekly allowance (real pocket money)</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Up to 6 children</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Unlimited routines and reward ladder</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Everything in Free</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Everything in the free plan</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Room for up to 6 children</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Custom routines, extra rewards and goals</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Shared savings goals for siblings</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Automatic approval of small tasks</li>
         </ul>
       </div>
     </div>
-    <p style="color:#8E86AE;font-size:.84rem;margin:16px auto 0;max-width:780px;text-align:center">Pricing is set per region in the App Store and shown in your local currency — use "Restore purchases" if a feature doesn't unlock right away. Allowance and cash out use your family's own money: the app never moves money itself — you open your own payment app and complete the payment yourself.</p>
+    <p style="color:#8E86AE;font-size:.84rem;margin:16px auto 0;max-width:780px;text-align:center">The app shows the local subscription price before purchase. Apple handles subscriptions. You pay your child’s allowance yourself.</p>
   </section>
 
-  <!-- ============ BUNN-CTA ============ -->
-  <section data-reveal="1" style="max-width:920px;margin:40px auto 0;padding:0 24px">
+  <!-- App Store -->
+  <section style="max-width:920px;margin:40px auto 0;padding:0 24px">
     <div style="position:relative;overflow:hidden;text-align:center;border-radius:30px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,rgba(168,85,247,.18),rgba(236,72,153,.12),rgba(255,197,61,.10));box-shadow:0 30px 70px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.10);padding:56px 28px">
       <div style="font-size:34px;margin-bottom:10px">🌅</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:-.5px;margin:0 0 12px">Ready for your kid's first allowance?</h2>
-      <p style="color:#D5CEEA;font-size:1.06rem;margin:0 auto 26px;max-width:480px">Download free and have your family set up in under ten minutes. The setup guide walks through every step.</p>
-      <div style="display:flex;justify-content:center"><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" style="height:58px;width:auto"></a></div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:-.5px;margin:0 0 12px">What will you agree on first?</h2>
+      <p style="color:var(--ofh-text-soft);font-size:1.06rem;margin:0 auto 26px;max-width:480px">Start with one job your child suggests. You can add routines later.</p>
+      <div style="display:flex;justify-content:center"><a class="ofh-plan" href="https://apps.apple.com/app/id6775283053">Download on the App Store</a></div>
+      <p style="color:var(--ofh-text-soft);font-size:.94rem;margin:14px 0 0">MyStellation was previously called OurFamilyHub.</p>
     </div>
   </section>
 
   <!-- ============ FOOTER ============ -->
+  </main>
   <footer style="text-align:center;padding:54px 24px 64px;color:#7C749E;border-top:1px solid rgba(255,255,255,.08);margin-top:56px">
     <div style="display:flex;align-items:center;gap:11px;justify-content:center;margin-bottom:16px">
       <span style="width:30px;height:30px;border-radius:9px;overflow:hidden;display:inline-block;box-shadow:0 4px 14px rgba(168,85,247,.4)"><img src="icon.png" alt="" style="width:100%;height:100%;object-fit:cover"></span>
-      <span style="font-weight:700;font-size:1.06rem;color:#F4EFFF">OurFamilyHub</span>
+      <span style="font-weight:700;font-size:1.06rem;color:#F4EFFF">MyStellation</span>
     </div>
     <div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-bottom:20px">
       <a href="guide.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Setup Guide</a>
-      <a href="support.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Support</a>
-      <a href="updates.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">What's new</a>
-      <a href="privacy.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Privacy</a>
+      <a href="https://ourfamilyhub.no/support.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Support</a>
+      <a href="https://ourfamilyhub.no/updates.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">What's new</a>
+      <a href="https://ourfamilyhub.no/privacy.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Privacy</a>
       <a href="mailto:post@ourfamilyhub.no" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Contact</a>
     </div>
     <p style="font-size:.82rem;margin:0">App Store ID 6775283053 · © 2026 Noema Holdings AS</p>
   </footer>
 
 </div>
-
-</x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1180,&quot;height&quot;:820},&quot;heroVariant&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;showcase&quot;,&quot;centered&quot;,&quot;board&quot;],&quot;default&quot;:&quot;showcase&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;showSparkles&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;glow&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
-class Component extends DCLogic {
-  constructor(props){
-    super(props);
-    this.state = { hv: props.heroVariant || 'showcase' };
-  }
-  componentDidMount(){
-    this.io = new IntersectionObserver((es)=>{
-      es.forEach(e=>{
-        if(e.isIntersecting){
-          e.target.style.opacity = '1';
-          e.target.style.transform = 'none';
-          e.target.setAttribute('data-revealed','1');
-          this.io.unobserve(e.target);
-        }
-      });
-    }, { threshold: .12, rootMargin: '0px 0px -7% 0px' });
-    this._reveal();
-    this._prog = () => {
-      const h = document.documentElement;
-      const b = document.getElementById('ofh-prog');
-      if(b) b.style.width = (h.scrollTop / ((h.scrollHeight - h.clientHeight) || 1) * 100) + '%';
-    };
-    window.addEventListener('scroll', this._prog, { passive: true });
-    this._prog();
-  }
-  componentDidUpdate(prev){
-    if(prev && prev.heroVariant !== this.props.heroVariant && this.props.heroVariant){
-      this.setState({ hv: this.props.heroVariant });
-    }
-    this._reveal();
-  }
-  componentWillUnmount(){
-    window.removeEventListener('scroll', this._prog);
-    if(this.io) this.io.disconnect();
-  }
-  _reveal(){
-    if(!this.io) return;
-    const els = document.querySelectorAll('[data-reveal]:not([data-rinit])');
-    els.forEach(el=>{
-      el.setAttribute('data-rinit','1');
-      el.style.opacity = '0';
-      el.style.transform = 'translateY(26px)';
-      el.style.transition = 'opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1)';
-      this.io.observe(el);
-    });
-  }
-  setHV(v){ this.setState({ hv: v }); }
-  renderVals(){
-    const hv = this.state.hv;
-    if(!this._floaties){
-      const g = ['⭐','✨','🌟','💫','⭐','✨','🌙'];
-      this._floaties = Array.from({length:14},(_,i)=>({
-        g: g[i % g.length],
-        l: Math.floor(Math.random()*94)+2,
-        t: Math.floor(Math.random()*90)+2,
-        s: 15 + Math.floor(Math.random()*22),
-        d: 11 + Math.floor(Math.random()*12),
-        dl: -Math.floor(Math.random()*12)
-      }));
-    }
-    const pillBase = 'padding:7px 13px;border-radius:999px;border:none;cursor:pointer;font-family:\'Plus Jakarta Sans\',sans-serif;font-weight:600;font-size:12px;transition:.2s';
-    const active = pillBase + ';color:#21122e;background:linear-gradient(120deg,#FF7EA5,#FFC861)';
-    const idle = pillBase + ';color:#B6AED4;background:rgba(255,255,255,.06)';
-    return {
-      hv,
-      isShowcase: hv === 'showcase',
-      isCentered: hv === 'centered',
-      isBoard: hv === 'board',
-      glow: this.props.glow !== false,
-      showSparkles: this.props.showSparkles !== false,
-      floaties: this._floaties,
-      setShowcase: () => this.setHV('showcase'),
-      setCentered: () => this.setHV('centered'),
-      setBoard: () => this.setHV('board'),
-      swA: hv === 'showcase' ? active : idle,
-      swB: hv === 'centered' ? active : idle,
-      swC: hv === 'board' ? active : idle,
-      steps: [
-        { n: '1', t: 'Your child checks it off', d: 'On their own phone or on the family board, your child checks off what is done.' },
-        { n: '2', t: 'You approve', d: 'It lands under “Waiting for you” on your iPhone. One tap, or “Approve all”.' },
-        { n: '3', t: 'Celebration!', d: 'Your child gets confetti, a star and the amount on screen. Stars fill the board toward a goal.' },
-        { n: '4', t: 'Pocket money or a prize', d: 'Stars become real pocket money your child cashes in, or prizes from the ladder you set up.' }
-      ],
-      parentFeatures: [
-        'Pending approvals with one tap',
-        'Edit routine steps any time',
-        'Add and edit kids, goals and rewards',
-        'Configure tasks, categories and cycles'
-      ],
-      kidFeatures: [
-        "Today's tasks: every child side by side",
-        'Star board and trophies for each child',
-        "Today's plan and weather",
-        'Dims when no one is using it — wakes on a tap'
-      ]
-    };
-  }
-}
-</script>
 </body>
 </html>

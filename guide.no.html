@@ -1,114 +1,51 @@
 <!DOCTYPE html>
-<html>
+<html lang="nb">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="./support.js"></script>
-<!-- TikTok Pixel Code Start -->
-<script>
-!function (w, d, t) {
-  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
-var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
-;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+<link rel="stylesheet" href="design/styles.css">
+<title>Lommestjerner — Slik avtaler dere det første målet</title>
+<meta name="description" content="Start med et ønske og en frivillig jobb. Se hvordan dere kan bruke én telefon eller koble barnets mobil til familien.">
+<link rel="canonical" href="https://ourfamilyhub.no/guide.no.html">
+<link rel="alternate" hreflang="en" href="https://ourfamilyhub.no/guide.html">
+<link rel="alternate" hreflang="nb" href="https://ourfamilyhub.no/guide.no.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lommestjerner">
+<meta property="og:title" content="Lommestjerner — Slik avtaler dere det første målet">
+<meta property="og:description" content="Start med et ønske og en frivillig jobb. Se hvordan dere kan bruke én telefon eller koble barnets mobil til familien.">
+<meta property="og:url" content="https://ourfamilyhub.no/guide.no.html">
+<meta property="og:image" content="https://ourfamilyhub.no/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Lommestjerner — Slik avtaler dere det første målet">
+<meta name="twitter:description" content="Start med et ønske og en frivillig jobb. Se hvordan dere kan bruke én telefon eller koble barnets mobil til familien.">
+<meta name="twitter:image" content="https://ourfamilyhub.no/icon.png">
+<link rel="icon" href="icon.png">
 
-
-  ttq.holdConsent();
-  ttq.load('D91CHVRC77U49J863US0');
-  ttq.page();
-}(window, document, 'ttq');
-</script>
-<!-- TikTok Pixel Code End -->
-<!-- OFH event tracking -->
-<script>
-document.addEventListener('click',function(e){
-  var t=e.target;var a=t&&t.closest?t.closest('a[href*="apps.apple.com"]'):null;
-  if(a&&window.ttq){
-    var name=((a.textContent||'App Store').trim().replace(/\s+/g,' ')).slice(0,60);
-    ttq.track('ClickButton',{content_name:name||'App Store',content_type:'product'});
-  }
-},true);
-</script>
-<!-- OFH cookie consent -->
-<script>
-(function(){
-  var KEY='ofh-consent';
-  var no=/\.no\.html?($|[?#])/.test(location.pathname)||/(^|\/)[a-z]*\.no\b/.test(location.pathname);
-  var T=no?{title:'Vi bruker informasjonskapsler',body:'Vi bruker TikTok-pixel for å måle besøk og forbedre markedsføringen vår. Du bestemmer — og kan ombestemme deg når som helst.',accept:'Godta',decline:'Avvis',more:'Personvern',privacy:'privacy.no.html',reopen:'Informasjonskapsler'}:{title:'We use cookies',body:'We use the TikTok pixel to measure visits and improve our marketing. You decide — and can change your mind anytime.',accept:'Accept',decline:'Decline',more:'Privacy',privacy:'privacy.html',reopen:'Cookies'};
-  function get(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
-  function set(v){try{localStorage.setItem(KEY,v);}catch(e){}}
-  function apply(v){try{if(window.ttq){if(v==='granted'){ttq.grantConsent();}else{ttq.revokeConsent();}}}catch(e){}}
-  function el(tag,css,html){var n=document.createElement(tag);if(css)n.style.cssText=css;if(html!=null)n.innerHTML=html;return n;}
-  function showReopen(){
-    if(document.getElementById('ofh-cookie-reopen'))return;
-    var b=el('button','position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:7px;background:rgba(11,10,31,.82);color:#C2BAD9;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:8px 14px;font:600 12px/1 -apple-system,BlinkMacSystemFont,sans-serif;cursor:pointer;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 22px rgba(0,0,0,.4)','🍪 '+T.reopen);
-    b.id='ofh-cookie-reopen';b.onclick=function(){b.remove();banner();};
-    document.body.appendChild(b);
-  }
-  function banner(){
-    if(document.getElementById('ofh-cookie-banner'))return;
-    var wrap=el('div','position:fixed;left:0;right:0;bottom:0;z-index:2147483001;display:flex;justify-content:center;padding:16px;pointer-events:none');
-    wrap.id='ofh-cookie-banner';
-    var card=el('div','pointer-events:auto;max-width:560px;width:100%;background:rgba(17,15,38,.96);border:1px solid rgba(255,255,255,.14);border-radius:20px;box-shadow:0 26px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:20px 22px;color:#F1ECFF;font-family:-apple-system,BlinkMacSystemFont,\'Segoe UI\',sans-serif');
-    var h=el('div','font-weight:700;font-size:1rem;margin-bottom:6px',T.title);
-    var p=el('div','color:#C2BAD9;font-size:.9rem;line-height:1.5;margin-bottom:14px',T.body+' <a href="'+T.privacy+'" style="color:#FFC861;text-decoration:underline">'+T.more+'</a>');
-    var row=el('div','display:flex;gap:10px;flex-wrap:wrap');
-    var dec=el('button','flex:1;min-width:120px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.9rem;padding:11px 16px;border-radius:12px;cursor:pointer',T.decline);
-    var acc=el('button','flex:1;min-width:120px;background:linear-gradient(120deg,#FF7EA5,#FFC861);border:none;color:#21122e;font-weight:800;font-size:.9rem;padding:11px 16px;border-radius:12px;cursor:pointer',T.accept);
-    dec.onclick=function(){set('denied');apply('denied');wrap.remove();showReopen();};
-    acc.onclick=function(){set('granted');apply('granted');wrap.remove();showReopen();};
-    row.appendChild(dec);row.appendChild(acc);
-    card.appendChild(h);card.appendChild(p);card.appendChild(row);wrap.appendChild(card);
-    document.body.appendChild(wrap);
-  }
-  function init(){
-    var v=get();
-    if(v==='granted'){apply('granted');showReopen();}
-    else if(v==='denied'){apply('denied');showReopen();}
-    else{banner();}
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
-})();
-</script>
+<link rel="stylesheet" href="landing.css">
+<link rel="stylesheet" href="design/drakt.css">
+<script defer src="landing.js"></script>
 </head>
 <body>
-<x-dc>
-<helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;color:#F1ECFF;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:#0B0A1F}
-a{text-decoration:none;color:inherit}
-img{display:block}
-@keyframes ofhDrift{0%{transform:translateY(8px) rotate(0deg)}50%{transform:translateY(-26px) rotate(12deg)}100%{transform:translateY(8px) rotate(0deg)}}
+<a href="#top" class="ofh-skip">Gå til innholdet</a>
 
-/* ===== Responsiv / mobil ===== */
-#ofh-burger{display:none}
-@media(max-width:820px){
-  #ofh-burger{display:inline-flex !important;align-items:center;justify-content:center;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#F4EFFF;font-size:21px;line-height:1;cursor:pointer;flex:none}
-  #ofh-nav{display:none !important;position:absolute;top:100%;left:0;right:0;margin:0 !important;flex-direction:column;align-items:stretch !important;gap:6px !important;padding:14px 16px 18px;background:rgba(11,10,31,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 26px 54px rgba(0,0,0,.55)}
-  #ofh-mnav:checked ~ #ofh-nav{display:flex !important}
-  #ofh-nav a{padding:12px 14px !important}
-  #ofh-nav a[href*="apps.apple.com"]{justify-content:center;margin-left:0 !important;margin-top:4px}
-  #ofh-nav > span{margin-left:0 !important;align-self:flex-start;margin-top:4px}
-}
-@media(max-width:620px){
-  [style*="grid-template-columns"]{grid-template-columns:1fr !important}
-  [style*="min-height:480px"]{min-height:auto !important}
-  [style*="width:330px"],[style*="width:300px"]{width:86vw !important;max-width:330px}
-}
-</style>
-</helmet>
+<div id="ofh-prog" aria-hidden="true" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:var(--ofh-grad-progress);box-shadow:0 0 14px rgba(255,158,120,.6)"></div>
 
-<div id="ofh-prog" style="position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:linear-gradient(90deg,#FF7EA5,#FFC861);box-shadow:0 0 14px rgba(255,158,120,.6)"></div>
-
-<div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(1100px 720px at 10% -10%,rgba(168,85,247,.20),transparent 60%),radial-gradient(1000px 620px at 102% 2%,rgba(255,197,61,.09),transparent 55%),radial-gradient(960px 820px at 50% 120%,rgba(236,72,153,.14),transparent 60%)"></div>
-<div style="position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden">
-  <sc-for list="{{ floaties }}" as="fl" hint-placeholder-count="14">
-    <span style="position:absolute;left:{{ fl.l }}%;top:{{ fl.t }}%;font-size:{{ fl.s }}px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:{{ fl.d }}s;animation-delay:{{ fl.dl }}s">{{ fl.g }}</span>
-  </sc-for>
+<div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:var(--ofh-glow)"></div>
+<div class="ofh-sky" aria-hidden="true">
+    <span style="position:absolute;left:4%;top:19%;font-size:15px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:10s;animation-delay:0s">⭐</span>
+    <span style="position:absolute;left:9%;top:70%;font-size:16px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:11s;animation-delay:-1s">✨</span>
+    <span style="position:absolute;left:20%;top:94%;font-size:17px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:12s;animation-delay:-2s">🌟</span>
+    <span style="position:absolute;left:24%;top:9%;font-size:18px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:13s;animation-delay:-3s">💫</span>
+    <span style="position:absolute;left:33%;top:54%;font-size:19px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:14s;animation-delay:-4s">⭐</span>
+    <span style="position:absolute;left:42%;top:81%;font-size:20px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:15s;animation-delay:-5s">✨</span>
+    <span style="position:absolute;left:54%;top:18%;font-size:21px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:16s;animation-delay:-6s">🌙</span>
+    <span style="position:absolute;left:61%;top:61%;font-size:22px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:17s;animation-delay:-7s">⭐</span>
+    <span style="position:absolute;left:71%;top:93%;font-size:23px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:18s;animation-delay:-8s">✨</span>
+    <span style="position:absolute;left:76%;top:44%;font-size:24px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:19s;animation-delay:-9s">🌟</span>
+    <span style="position:absolute;left:86%;top:73%;font-size:25px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:20s;animation-delay:-10s">💫</span>
+    <span style="position:absolute;left:92%;top:18%;font-size:26px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:21s;animation-delay:-11s">⭐</span>
+    <span style="position:absolute;left:96%;top:55%;font-size:27px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:22s;animation-delay:-12s">✨</span>
+    <span style="position:absolute;left:97%;top:90%;font-size:28px;opacity:.12;animation:ofhDrift linear infinite;animation-duration:23s;animation-delay:-13s">🌙</span>
 </div>
 
 <div style="position:relative;z-index:1">
@@ -116,390 +53,507 @@ img{display:block}
   <header style="position:sticky;top:0;z-index:60;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:rgba(11,10,31,.66);border-bottom:1px solid rgba(255,255,255,.10)">
     <div style="max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:13px 24px">
       <a href="index.no.html" style="display:flex;align-items:center;gap:11px;font-weight:700;font-size:1.06rem;color:#F4EFFF">
-        <span style="width:34px;height:34px;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(168,85,247,.45);flex-shrink:0"><img src="icon.png" alt="OurFamilyHub" style="width:100%;height:100%;object-fit:cover"></span>
-        OurFamilyHub
+        <span style="width:34px;height:34px;border-radius:10px;overflow:hidden;box-shadow:var(--ofh-shadow-glow);flex-shrink:0"><img src="icon.png" alt="" style="width:100%;height:100%;object-fit:cover"></span>
+        Lommestjerner
       </a>
-      <input type="checkbox" id="ofh-mnav" aria-hidden="true" style="display:none"><label for="ofh-mnav" id="ofh-burger" aria-label="Meny" role="button" tabindex="0">☰</label><nav id="ofh-nav" style="margin-left:auto;display:flex;gap:4px;align-items:center">
-        <a href="index.no.html#funksjoner" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Funksjoner</a>
+      <button type="button" id="ofh-burger" aria-controls="ofh-nav" aria-expanded="false" aria-label="Meny"><span aria-hidden="true">☰</span></button>
+      <nav id="ofh-nav" aria-label="Hovedmeny">
+        <a href="index.no.html#funksjoner">Funksjoner</a>
         <a href="guide.no.html" style="color:#F4EFFF;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.10)">Guide</a>
-        <a href="#videoer" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Videoer</a>
-                <a href="support.no.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Hjelp</a>
-        <a href="updates.no.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Nyheter</a>
-        <a href="privacy.no.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Personvern</a>
-        <a href="blog.no.html" style="color:#B6AED4;font-size:.88rem;font-weight:600;padding:8px 13px;border-radius:999px">Artikler</a>
-        <a href="https://apps.apple.com/app/id6775283053" style="display:inline-flex;align-items:center;gap:7px;background:linear-gradient(120deg,#FF7EA5,#FFC861);color:#21122e;font-size:.86rem;font-weight:700;padding:9px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(255,158,120,.35);margin-left:6px;white-space:nowrap">Last ned</a>
-        <span style="display:inline-flex;border:1px solid rgba(255,255,255,.18);border-radius:999px;overflow:hidden;margin-left:8px">
-          <a href="guide.html" style="padding:7px 11px;font-size:.76rem;font-weight:800;letter-spacing:.4px;color:#B6AED4">EN</a>
-          <a href="guide.no.html" style="padding:7px 11px;font-size:.76rem;font-weight:800;letter-spacing:.4px;color:#F4EFFF;background:rgba(255,255,255,.10)">NO</a>
+        <a href="#videoer">Videoer</a>
+        <a href="https://ourfamilyhub.no/support.no.html">Hjelp</a>
+        <a href="https://ourfamilyhub.no/updates.no.html">Nyheter</a>
+        <a href="https://ourfamilyhub.no/privacy.no.html">Personvern</a>
+        <a href="https://ourfamilyhub.no/blog.no.html">Artikler</a>
+        <a href="https://apps.apple.com/app/id6775283053" style="display:inline-flex;align-items:center;gap:7px;background:var(--ofh-grad-warm);color:#fff;font-size:.86rem;font-weight:700;padding:9px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(139,108,255,.4);margin-left:6px;white-space:nowrap">Last ned</a>
+        <span class="ofh-languages">
+          <a href="guide.html" lang="en" hreflang="en" aria-label="English">EN</a>
+          <a href="guide.no.html" lang="nb" hreflang="nb" aria-label="Norsk" aria-current="page">NO</a>
         </span>
       </nav>
     </div>
   </header>
 
-  <!-- HERO -->
-  <div style="max-width:1080px;margin:0 auto;padding:0 24px">
-    <section style="text-align:center;padding:66px 0 40px">
-      <span style="display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FFE0A6;background:rgba(255,197,61,.10);border:1px solid rgba(255,197,61,.28);padding:8px 15px;border-radius:999px;margin-bottom:22px">⭐ Oppsettsguide for familien</span>
-      <h1 style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.04;letter-spacing:-1px;margin:0 auto 18px;max-width:800px">Fra nedlasting til en fungerende familie på <span style="background:linear-gradient(100deg,#FF8FB1,#FFC861);-webkit-background-clip:text;background-clip:text;color:transparent">under 10 minutter</span></h1>
-      <p style="font-size:clamp(1.02rem,1.7vw,1.22rem);color:#C2BAD9;max-width:620px;margin:0 auto 28px">OurFamilyHub belønner barna med stjerner for å fullføre rutiner og oppgaver — og lar deg styre alt fra din egen iPhone. Denne guiden tar deg gjennom hele oppsettet.</p>
-      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:14px">
-        <a href="#parent" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(120deg,#FF7EA5,#FFC861);color:#21122e;font-weight:700;font-size:.96rem;padding:13px 22px;border-radius:14px;box-shadow:0 10px 28px rgba(255,158,120,.35)">Start oppsettet →</a>
-        <a href="#concept" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.96rem;padding:13px 22px;border-radius:14px">Først: hvordan fungerer det?</a>
-        <a href="#videoer" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.96rem;padding:13px 22px;border-radius:14px">▶ Se videoene</a>
+  <main id="top" tabindex="-1">
+    <section class="ofh-hero ofh-guide">
+      <div>
+        <span class="ofh-eyebrow">Prøve med eksempeldata</span>
+        <h1 style="font-family:var(--ofh-font-display);font-weight:700;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.04;letter-spacing:-1px;margin:0 auto 18px;max-width:800px">Fra ønske <span style="background:var(--ofh-grad-star);-webkit-background-clip:text;background-clip:text;color:transparent">til avtale</span></h1>
+        <div class="ofh-turns">
+          <p><strong class="ofh-child">Barnet</strong> foreslår en jobb. Dere avtaler hva den er verdt.</p>
+          <p><strong class="ofh-grown">En voksen</strong> godkjenner når jobben er gjort. Da får barnet stjernene.</p>
+        </div>
+        <div class="ofh-actions">
+          <a class="ofh-plan" href="min-plan.html" aria-label="Se hvordan – prøv en avtale med eksempeldata">Se hvordan <span aria-hidden="true">→</span></a>
+          <a class="ofh-setup" href="#parent">For foreldre</a>
+        </div>
+        <div class="ofh-demo-note">Prøv med en gang. Ingen innlogging, bare eksempeldata.</div>
       </div>
-      <div style="color:#8E86AE;font-size:.88rem">Ingen regneark. Ingen kontoer for barn. Bare én forelder-innlogging.</div>
     </section>
-  </div>
+  <section id="parent" style="max-width:1080px;margin:0 auto;padding:48px 24px">
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">I appen · Én eller to telefoner</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Slik lager dere en avtale i appen</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Bare den voksne logger inn. Start i steg 1 på den voksnes iPhone hvis dere deler telefon. Bruk barnets egen telefon hvis dere har to.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;max-width:860px;margin:0 auto">
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">🎯</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">1</span>Barnet starter i appen</h3>
+            <div style="color:#B6AED4;font-size:.95rem">Barnet trykker på «Lag min plan», velger et ønske og foreslår en frivillig jobb. Prøven på nettsiden følger ikke med inn i appen.</div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px">Utkastet finnes bare på skjermen. Vent med å lukke appen.</div>
+
+          </div>
+        </div>
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">🤝</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">2</span>Én telefon · Gi den videre</h3>
+            <div style="color:#B6AED4;font-size:.95rem">Barnet velger «Gi telefonen til en forelder» og gir telefonen tilbake. På sin egen iPhone trykker forelderen på «Ja, jeg vil logge inn som forelder», logger inn med Apple og velger eller oppretter barnets profil. Fortsett til steg 4.</div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px">Bruker barnet sin egen telefon? Velg kode i stedet, som i steg 3.</div>
+
+          </div>
+        </div>
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">📱</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">3</span>To telefoner · Koble med kode</h3>
+            <div style="color:#B6AED4;font-size:.95rem">Den voksne velger «Forelder» på sin iPhone, logger inn og oppretter familien ved behov. Lag en kode for barnets profil under Innstillinger → Koble barnets telefon. På sin mobil velger barnet «Jeg har fått en kode», skriver inn koden, ser gjennom planen og trykker på «Send til de voksne».</div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px"><strong>Er telefonen koblet?</strong> Barnet velger «Lag min plan» og «Gå gjennom før sending». Hvis barnet har et mål eller en plan som venter på svar, ligger «Lag min plan» i menyen med snakkeboblen og plusstegnet.</div>
+              <div style="color:#B6AED4;font-size:.95rem;margin-top:12px"><strong>Mangler sendeknappen?</strong> Be en forelder åpne den oppdaterte appen og sjekke «La barn foreslå oppgaver og ønsker». Har barnet til sammen fem ønsker og planer som venter på svar, må en voksen behandle ett av dem først.</div>
+
+          </div>
+        </div>
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">⭐</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">4</span>Den voksne setter antall stjerner</h3>
+            <div style="color:#B6AED4;font-size:.95rem">Med to telefoner finner den voksne forslaget under I dag → Venter på deg → Forslag fra barna. Den voksne velger hvor mange stjerner målet krever og hvor mange jobben gir. Når dere er enige, trykker den voksne på «Bekreft avtalen».</div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px">Avtalen gir ingen stjerner i seg selv. Ekstrajobben er frivillig og kan gjøres én gang. Barnet kan velge ett av sine egne sparemål. Da teller nye stjerner mot det målet. Ellers teller de mot alle barnets åpne sparemål. Stjernene teller også mot felles mål som barnet er med på.</div>
+
+          </div>
+        </div>
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">✅</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">5</span>Barnet krysser av, den voksne godkjenner</h3>
+            <div style="color:#B6AED4;font-size:.95rem"><p style="margin:0"><strong class="ofh-child">Én telefon.</strong> Tavla åpnes automatisk etter avtalen. Når jobben er gjort, sveiper barnet mot venstre fra stjernene. Er det flere barn, velger barnet sin egen profil. Barnet krysser av jobben og gir telefonen tilbake. Den voksne trykker på tannhjulet øverst til høyre og låser opp med PIN-kode ved behov.</p>
+              <p style="margin:12px 0"><strong class="ofh-child">To telefoner.</strong> På sin egen telefon finner barnet jobben under «Vil du tjene mer?» i Min dag. Yngre barn kan se store fliser i stedet. Barnet krysser av når jobben er gjort.</p>
+              <p style="margin:0"><strong class="ofh-grown">Den voksne</strong> sjekker jobben og åpner I dag → Venter på deg → Godkjenninger på sin iPhone. Barnet får stjernene når jobben godkjennes. Når barnet når målet, gjør dere det dere avtalte.</p></div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px">Tilbake på de vanlige fanene? Velg Familietavla og trykk på fullskjermikonet øverst til venstre («Vis som tavle i fullskjerm») for å åpne tavla igjen.</div>
+
+          </div>
+        </div>
+
+        <div class="ofh-setup-step" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">🖥️</div>
+          <div>
+            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">6</span>Legg til en tavle hvis dere vil</h3>
+            <div style="color:#B6AED4;font-size:.95rem">En forelder lager en kode på sin iPhone under Innstillinger → Familietavle → Koble en familietavle. Velg «Familietavle» på iPaden og skriv inn koden. Dere trenger ingen Apple-ID på tavla.</div>
+
+              <div style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px">Barnet velger «Min dag» i menyen øverst på iPaden. Den voksne godkjenner på sin egen telefon.</div>
+
+          </div>
+        </div>
+
+    </div>
+  </section>
 
   <!-- ============ HOW-TO VIDEOER ============ -->
   <section id="videoer" style="max-width:1080px;margin:0 auto;padding:56px 24px">
-    <div data-reveal="1" style="max-width:680px;margin:0 auto 34px;text-align:center">
+    <div style="max-width:680px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">How-to-videoer</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Se nøyaktig hvordan det funker</h2>
-      <p style="color:#B6AED4;font-size:1.06rem;margin:0">Korte animerte gjennomganger av hver del av OurFamilyHub — velg et tema og se, på norsk eller engelsk.</p>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Se hvordan dere bruker appen</h2>
+      <p style="color:#B6AED4;font-size:1.06rem;margin:0">Videoene viser en tidligere versjon. Bruk stegene over for den nye planen.</p>
     </div>
-    <div data-reveal="1" style="position:relative;width:100%;max-width:860px;margin:0 auto 26px;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 70px rgba(0,0,0,.5);background:#0a0a0a">
-      <x-import component-from-global-scope="HowToEmbed" from="./animations.jsx ./howto-scenes.jsx" tema="loop" sprak="no" hint-size="1280,720" style="position:absolute;inset:0"></x-import>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;max-width:860px;margin:0 auto"><a href="howto.html?tema=setup&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📲</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Kom i gang</span><span style="font-size:.8rem;color:#8E86AE">34s · Se →</span></span></a><a href="howto.html?tema=loop&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">⭐</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Kjernesløyfa</span><span style="font-size:.8rem;color:#8E86AE">24s · Se →</span></span></a><a href="howto.html?tema=blocks&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🧩</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Rutiner · Oppgaver · Sykluser</span><span style="font-size:.8rem;color:#8E86AE">24s · Se →</span></span></a><a href="howto.html?tema=ladder&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🎁</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Premie-stige</span><span style="font-size:.8rem;color:#8E86AE">24s · Se →</span></span></a><a href="howto.html?tema=cashout&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💸</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Cash out</span><span style="font-size:.8rem;color:#8E86AE">25s · Se →</span></span></a><a href="howto.html?tema=allowance&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💰</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Ukelønn</span><span style="font-size:.8rem;color:#8E86AE">20s · Se →</span></span></a><a href="howto.html?tema=morning&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🌅</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Morgenrunden</span><span style="font-size:.8rem;color:#8E86AE">18s · Se →</span></span></a><a href="howto.html?tema=widgets&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🖥️</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Widgets & StandBy</span><span style="font-size:.8rem;color:#8E86AE">20s · Se →</span></span></a><a href="howto.html?tema=ownphone&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📱</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Egen telefon</span><span style="font-size:.8rem;color:#8E86AE">20s · Se →</span></span></a></div>
-    <div style="text-align:center;margin-top:24px"><a href="howto.html?sprak=no" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.95rem;padding:12px 22px;border-radius:13px">Åpne hele spilleren →</a></div>
+    <template id="ofh-video">
+      <video controls playsinline preload="none" aria-label="Slik bruker dere appen (tidligere versjon)" src="videos/howto-loop-no.mp4" poster="videos/howto-loop-no.jpg"></video>
+    </template>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:12px;max-width:860px;margin:0 auto">
+      <a href="https://ourfamilyhub.no/howto.html?tema=setup&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📲</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Kom i gang</span><span style="font-size:.8rem;color:#8E86AE">34s · Se →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=loop&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">⭐</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Kjernesløyfa</span><span style="font-size:.8rem;color:#8E86AE">24s · Se →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=blocks&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🧩</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Rutiner · Oppgaver · Sykluser</span><span style="font-size:.8rem;color:#8E86AE">24s · Se →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=ladder&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🎁</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Premie-stige</span><span style="font-size:.8rem;color:#8E86AE">24s · Se →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=cashout&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💸</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Cash out</span><span style="font-size:.8rem;color:#8E86AE">25s · Se →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=allowance&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">💰</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Ukelønn</span><span style="font-size:.8rem;color:#8E86AE">20s · Se →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=morning&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🌅</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Morgenrunden</span><span style="font-size:.8rem;color:#8E86AE">18s · Se →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=widgets&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">🖥️</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Widgets &amp; StandBy</span><span style="font-size:.8rem;color:#8E86AE">20s · Se →</span></span></a>
+      <a href="https://ourfamilyhub.no/howto.html?tema=ownphone&amp;sprak=no" style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px 15px"><span style="width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:rgba(255,255,255,.06);flex:none">📱</span><span style="flex:1;min-width:0"><span style="display:block;font-weight:700;font-size:.98rem;color:#F1ECFF;line-height:1.2">Egen telefon</span><span style="font-size:.8rem;color:#8E86AE">20s · Se →</span></span></a></div>
+    <div style="text-align:center;margin-top:24px">
+      <a href="https://ourfamilyhub.no/howto.html?sprak=no" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#F1ECFF;font-weight:700;font-size:.95rem;padding:12px 22px;border-radius:13px">Åpne hele spilleren →</a></div>
   </section>
 
   <!-- KONSEPT -->
   <section id="concept" style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Den store idéen</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">En stjerneøkonomi hele familien forstår</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Barna tjener stjerner for ting de gjør. Stjernene bygger mot et mål. Nå målet, og et trofé låses opp — pluss en belønning i den virkelige verden som du velger.</p>
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Første forslag</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Én jobb, én kinotur</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">«Jeg vil på kino på fredag. Kan jeg vaske begge syklene?» En slik avtale kan være hele starten.</p>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
-      <sc-for list="{{ flow }}" as="s" hint-placeholder-count="4">
-        <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px 20px;text-align:center">
-          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.1rem;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861);box-shadow:0 8px 20px rgba(255,158,120,.35)">{{ s.n }}</div>
-          <h4 style="margin:0 0 7px;font-size:1.05rem;font-weight:700">{{ s.t }}</h4>
-          <p style="margin:0;font-size:.9rem;color:#B6AED4">{{ s.d }}</p>
+    <div class="ofh-four" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">1</div>
+          <h3 class="ofh-child" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Barnet</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">Du har seks av åtte stjerner til kino. Foreslå å vaske begge syklene før fredag.</p>
         </div>
-      </sc-for>
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">2</div>
+          <h3 class="ofh-grown" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Den voksne</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">Avtal to stjerner for jobben. I appen må målet koste mer enn den siste rundepremien.</p>
+        </div>
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">3</div>
+          <h3 class="ofh-child" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Barnet</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">Vask syklene og meld ferdig. Du har fortsatt seks stjerner mens du venter.</p>
+        </div>
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px 20px;text-align:center">
+          <div style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-family:var(--ofh-font-display);font-weight:700;font-size:1.1rem;color:#fff;background:var(--ofh-grad-warm);box-shadow:0 8px 20px rgba(139,108,255,.4)">4</div>
+          <h3 class="ofh-grown" style="margin:0 0 7px;font-size:1.05rem;font-weight:700">Den voksne</h3>
+          <p style="margin:0;font-size:.9rem;color:#B6AED4">Sjekk jobben og godkjenn. Da blir seks til åtte. Billettene bestiller du selv.</p>
+        </div>
+
     </div>
-    <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;margin-top:22px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
+    <div style="display:flex;gap:16px;align-items:flex-start;margin-top:22px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
       <span style="font-size:26px;flex:none">💡</span>
-      <div><h4 style="margin:0 0 4px;font-size:1.05rem">Hvorfor godkjenningssteget?</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Det holder deg i kontroll og gjør at barna ikke kan «jukse» seg til stjerner. Avviste oppgaver vises røde med et vennlig «Prøv igjen» og kan gjøres på nytt samme dag.</p></div>
+      <div><h4 style="margin:0 0 4px;font-size:1.05rem">Hva om dere er uenige?</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Snakk om hva som er mulig. En voksen kan avslå et forslag, og barnet kan prøve med en ny idé.</p></div>
     </div>
   </section>
 
   <!-- TRE BYGGEKLOSSER -->
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Tre byggeklosser</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Rutiner, oppgaver og sykluser</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Rutiner, oppgaver og sykluser</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">De ser like ut, men fungerer ulikt. Når du kjenner forskjellen blir oppsettet opplagt — og du trenger bare noen få av hver.</p>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
-      <sc-for list="{{ blocks }}" as="b" hint-placeholder-count="3">
-        <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
-          <div style="width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">{{ b.ic }}</div>
-          <h3 style="margin:0 0 4px;font-size:1.18rem;font-weight:700">{{ b.h }}</h3>
-          <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8E86AE;margin-bottom:10px">{{ b.who }}</div>
-          <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">{{ b.p }}</p>
+    <div class="ofh-three" style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">📋</div>
+          <h3 style="margin:0 0 4px;font-size:1.18rem;font-weight:700">Rutine</h3>
+          <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8E86AE;margin-bottom:10px">Flere steg</div>
+          <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">En liste med små steg som hører sammen, for eksempel en morgenrutine.</p>
           <ul style="margin:0 0 12px;padding-left:18px;color:#B6AED4;font-size:.88rem">
-            <sc-for list="{{ b.items }}" as="it" hint-placeholder-count="3">
-              <li style="margin-bottom:5px">{{ it }}</li>
-            </sc-for>
+            <li style="margin-bottom:5px">Barnet krysser av hvert steg</li>
+              <li style="margin-bottom:5px">Hele rutinen gir én stjerne</li>
           </ul>
-          <span data-html="{{ b.chip }}"></span>
+          <span>Godkjennes av en voksen</span>
         </div>
-      </sc-for>
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">✅</div>
+          <h3 style="margin:0 0 4px;font-size:1.18rem;font-weight:700">Oppgave</h3>
+          <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8E86AE;margin-bottom:10px">Én handling</div>
+          <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">Velg en fast plikt eller et frivillig oppdrag.</p>
+          <ul style="margin:0 0 12px;padding-left:18px;color:#B6AED4;font-size:.88rem">
+            <li style="margin-bottom:5px">Barnet krysser av når jobben er gjort</li>
+              <li style="margin-bottom:5px">Velg mellom engangsjobb og gjentakelse</li>
+          </ul>
+          <span>En voksen godkjenner ekstrajobben</span>
+        </div>
+
+        <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:24px">
+          <div style="width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)">🔄</div>
+          <h3 style="margin:0 0 4px;font-size:1.18rem;font-weight:700">Syklus</h3>
+          <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8E86AE;margin-bottom:10px">Hele familien</div>
+          <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">Barnet kan sjekke inn og bli med på en felles morgenrunde.</p>
+          <ul style="margin:0 0 12px;padding-left:18px;color:#B6AED4;font-size:.88rem">
+            <li style="margin-bottom:5px">Hvert barn sjekker inn</li>
+              <li style="margin-bottom:5px">Familien kan følge fremdriften sammen</li>
+          </ul>
+          <span>Innsjekk med en gang</span>
+        </div>
+
     </div>
-    <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
+    <div style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
       <span style="font-size:26px;flex:none">🧭</span>
-      <div data-html="{{ ruleOfThumb }}"></div>
+      <div><h4 style="margin:0 0 4px;font-size:1.05rem">Tommelfingerregel</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Flere ordnede steg som gir én stjerne → <b style="color:#F1ECFF;font-weight:700">Rutine</b>. En enkelthandling barnet rapporterer → <b style="color:#F1ECFF;font-weight:700">Oppgave</b>. Noe hele familien gjør sammen, i takt → <b style="color:#F1ECFF;font-weight:700">Syklus</b>.</p></div>
     </div>
   </section>
 
   <div style="max-width:1080px;margin:0 auto;padding:0 24px"><div style="height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent)"></div></div>
 
   <!-- FORELDREOPPSETT -->
-  <section id="parent" style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Del 1 · På din iPhone</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Foreldreoppsett, steg for steg</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Alt dette gjør du én gang, fra din iPhone. De fleste familier er ferdige på godt under ti minutter. Etterpå finner du alt i fanene nederst — I dag, Barna, Oppgaver og Familietavla — og innstillingene bak tannhjulet øverst til høyre.</p>
-    </div>
-    <div style="display:flex;flex-direction:column;gap:16px;max-width:860px;margin:0 auto">
-      <sc-for list="{{ setupSteps }}" as="st" hint-placeholder-count="5">
-        <div data-reveal="1" style="display:grid;grid-template-columns:84px 1fr;gap:22px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
-          <div style="width:84px;height:84px;border-radius:20px;display:grid;place-items:center;font-size:38px;background:rgba(168,85,247,.12);border:1px solid rgba(168,85,247,.25)">{{ st.ic }}</div>
-          <div>
-            <h3 style="margin:0 0 8px;font-size:1.22rem;display:flex;align-items:center;gap:10px"><span style="flex:none;width:30px;height:30px;border-radius:9px;display:inline-grid;place-items:center;font-size:.95rem;font-weight:800;color:#21122e;background:linear-gradient(135deg,#FF7EA5,#FFC861)">{{ st.n }}</span>{{ st.h }}</h3>
-            <div data-html="{{ st.body }}" style="color:#B6AED4;font-size:.95rem"></div>
-            <sc-if value="{{ st.hasTip }}" hint-placeholder-val="{{ false }}">
-              <div data-html="{{ st.tip }}" style="font-size:.86rem;color:#FFE0A6;background:rgba(255,197,61,.08);border-left:3px solid #FFC861;padding:9px 13px;border-radius:0 8px 8px 0;margin-top:12px"></div>
-            </sc-if>
-          </div>
-        </div>
-      </sc-for>
-    </div>
-  </section>
 
-  <div data-reveal="1" style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
-    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><img src="nettside-bilder/3.9/nb-settings.jpg" alt="Innstillinger for foreldre" loading="lazy" style="width:100%"></div>
-    <div style="color:#8E86AE;font-size:.85rem;margin-top:10px">Innstillingene — barna, aktiviteter, belønninger og enheter. På iPaden ligger de bak en PIN.</div>
+  <div style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
+    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><div class="ofh-example" data-photo="nettside-bilder/3.9/nb-settings.jpg" data-alt="Innstillinger for foreldre"><span>Eksempel</span><span aria-hidden="true">⚙️</span><strong>Oppgaver og rutiner</strong>Velg rutiner for familien</div></div>
+    <div style="color:#8E86AE;font-size:.85rem;margin-top:10px">På forelderens iPhone åpner tannhjulet innstillingene. En iPad koblet med kode har ingen foreldreinnstillinger.</div>
   </div>
 
   <!-- RUTINER & OPPGAVER -->
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Del 1 · fortsettelse</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Legg til rutiner og oppgaver</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Det er her dagen får form. Vårt råd: start fra standardoppsettet og juster — ikke bygg fra bunnen.</p>
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Flere muligheter</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Legg til rutiner og oppgaver</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Velg en rutine når dere vil bruke den. Begynn gjerne med ett fast gjøremål.</p>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:26px">
+    <div class="ofh-two" style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:26px">
         <div style="font-size:38px;margin-bottom:10px">📋</div>
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.2rem">Kategorier og rutiner</h3>
-        <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Innstillinger → Aktiviteter</div>
-        <div data-html="{{ catBody }}" style="color:#B6AED4;font-size:.93rem;margin-bottom:12px"></div>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.2rem">Kategorier og rutiner</h3>
+        <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Innstillinger → Oppgaver og rutiner</div>
+        <div style="color:#B6AED4;font-size:.93rem;margin-bottom:12px"><p style="margin:0">Når dere starter en ny familie med «Lag min plan» på samme telefon, er rutinene av. Velger dere «Forelder» først, starter dere med standardrutiner. En voksen kan slå rutinene av eller på og tilpasse stegene.</p></div>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span> Kategorier er bare merkelapper for hvor en stjerne kom fra</li>
-          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span> Rediger steg når som helst; ingenting går tapt</li>
-          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span> Barna fullfører dem på familietavla eller egen telefon; du godkjenner stjernen</li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> Kategorier er bare merkelapper for hvor en stjerne kom fra</li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> En voksen kan redigere stegene</li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> Barnet bruker familietavla eller egen telefon. En voksen godkjenner rutinen.</li>
         </ul>
       </div>
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:26px">
+      <div style="background:var(--ofh-glass-fill);border:var(--ofh-glass-border);border-radius:var(--ofh-radius-xl);box-shadow:var(--ofh-shadow-glass);backdrop-filter:var(--ofh-glass-blur);-webkit-backdrop-filter:var(--ofh-glass-blur);padding:26px">
         <div style="font-size:38px;margin-bottom:10px">✅</div>
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.2rem">Oppgaver</h3>
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.2rem">Oppgaver</h3>
         <div style="font-size:.74rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#7FB0FF;margin-bottom:12px">Fanen Oppgaver</div>
         <p style="color:#B6AED4;font-size:.93rem;margin:0 0 12px">Enkelthandlinger under en kategori. Velg en type og, om du vil, begrens den til bestemte ukedager.</p>
         <ul style="list-style:none;padding:0;margin:0">
-          <li data-html="{{ taskLi1 }}" style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"></li>
-          <li data-html="{{ taskLi2 }}" style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"></li>
-          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span style="color:#FFC861;flex:none">★</span> Ukedagsbegrensninger, f.eks. «Pakke skolesekk» kun på hverdager</li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> <span><b style="color:#F1ECFF;font-weight:700">Gjentakende</b> — én gang per dag per barn, nullstilles over natten</span></li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> <span><b style="color:#F1ECFF;font-weight:700">Engangs</b> kan gjøres én gang</span></li>
+          <li style="display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.10);font-size:.9rem;color:#C2BAD9"><span aria-hidden="true" style="color:var(--ofh-gold);flex:none">★</span> Ukedagsbegrensninger, f.eks. «Pakke skolesekk» kun på hverdager</li>
         </ul>
       </div>
     </div>
-    <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
+    <div style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
       <span style="font-size:26px;flex:none">🌙</span>
-      <div><h4 style="margin:0 0 4px;font-size:1.05rem">Hva «nullstilles over natten» betyr</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Ved midnatt tømmes daglige oppgaver og rutinefremdrift, så det er blanke ark hver morgen. Stjerner som allerede er opptjent blir liggende på brettet — bare gjøremåls-statusen nullstilles.</p></div>
+      <div><h4 style="margin:0 0 4px;font-size:1.05rem">Hva «nullstilles over natten» betyr</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Hver morgen kan barna gjøre de daglige oppgavene og rutinene på nytt. De beholder stjernene de allerede har tjent.</p></div>
     </div>
   </section>
 
-  <div data-reveal="1" style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
-    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><img src="nettside-bilder/3.9/nb-steps.jpg" alt="Rediger rutinesteg" loading="lazy" style="width:100%"></div>
-    <div style="color:#8E86AE;font-size:.85rem;margin-top:10px">Rediger stegene i en rutine under Innstillinger → Aktiviteter — barnet trykker seg gjennom dem på familietavla.</div>
+  <div style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
+    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><div class="ofh-example" data-photo="nettside-bilder/3.9/nb-steps.jpg" data-alt="Rediger rutinesteg"><span>Eksempel</span><span aria-hidden="true">🪥</span><strong>Morgenrutine</strong>Kle på deg og puss tennene</div></div>
+    <div style="color:#8E86AE;font-size:.85rem;margin-top:10px">Velg en rutine under Innstillinger → Oppgaver og rutiner. Rediger stegene barnet skal krysse av.</div>
   </div>
 
   <!-- BARNEMODUS -->
   <section id="child" style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#FFE0A6;margin-bottom:12px">Del 2 · På iPaden</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Familietavla på iPaden</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">iPaden er en rolig, alltid-på skjerm barna faktisk vil se på. Ingen innlogging og ingenting som kan ødelegges — de bare trykker.</p>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Familietavla på iPaden</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">På en delt iPad kan barna se målene sine og krysse av det de har gjort.</p>
     </div>
-    <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:center">
-      <div data-reveal="1" style="border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5)"><img src="nettside-bilder/3.9/nb-ipad-stars.jpg" alt="Stjernebrettet på iPad" loading="lazy" style="width:100%"></div>
-      <div data-reveal="1">
+    <div class="ofh-two" style="display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:center">
+      <div style="border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5)"><div class="ofh-example" data-photo="nettside-bilder/3.9/nb-ipad-stars.jpg" data-alt="Stjernebrettet på iPad"><span>Eksempel</span><span aria-hidden="true">⭐</span><strong>Mine stjerner</strong>0 av 3 før godkjenning</div></div>
+      <div>
         <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px;margin-bottom:14px">
           <h3 style="margin:0 0 8px;font-size:1.12rem">Menyen øverst</h3>
-          <div data-html="{{ threePages }}" style="color:#B6AED4;font-size:.93rem"></div>
+          <div style="color:#B6AED4;font-size:.93rem"><p style="margin:0">Velg <b>Stjerner</b> for brett og trofeer, <b>Min dag</b> for ett barns oppgaver eller <b>Familien</b> for bilder, vær og kalender. Med minst to barn viser <b>Alle oppgaver</b> barna side om side.</p></div>
         </div>
         <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
-          <h3 style="margin:0 0 8px;font-size:1.12rem">Trykk når ferdig</h3>
-          <div data-html="{{ tapDone }}" style="color:#B6AED4;font-size:.93rem"></div>
+          <h3 style="margin:0 0 8px;font-size:1.12rem">Når barnet er ferdig</h3>
+          <div style="color:#B6AED4;font-size:.93rem"><p style="margin:0">Barnet velger profilen sin og krysser av ekstrajobben. Jobben venter på en voksen. Når den voksne godkjenner, får barnet stjerner. Ved «Prøv igjen» kan barnet gjøre ferdig jobben og melde fra på nytt.</p></div>
         </div>
       </div>
     </div>
-    <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
+    <div style="display:flex;gap:16px;align-items:flex-start;margin-top:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:22px 24px">
       <span style="font-size:26px;flex:none">🔄</span>
-      <div data-html="{{ morningRound }}"></div>
+      <div><h4 style="margin:0 0 4px;font-size:1.05rem">Valgfritt: Morgenrunden (en syklus)</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Sett opp en rolig, felles morgeninnsjekk under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Innstillinger → Morgenrunde</span>. Barna sjekker inn etter hvert som de våkner, og går gjennom stegene du velger, ett om gangen. </p></div>
     </div>
   </section>
 
-  <div data-reveal="1" style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
-    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><img src="nettside-bilder/3.9/nb-today.jpg" alt="I dag: Venter på deg" loading="lazy" style="width:100%"></div>
-    <div style="color:#8E86AE;font-size:.85rem;margin-top:10px">Godkjenninger ligger under «Venter på deg» i I dag-fanen på iPhone — godkjenn eller avvis hver, eller «Godkjenn alle».</div>
+  <div style="max-width:1080px;margin:0 auto;padding:8px 24px;text-align:center">
+    <div style="display:inline-block;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 22px 50px rgba(0,0,0,.5);max-width:300px"><div class="ofh-example" data-photo="nettside-bilder/3.9/nb-today.jpg" data-alt="I dag · Venter på deg"><span>Eksempel</span><span aria-hidden="true">🍽️</span><strong>Dekke bordet</strong>Venter på en voksen</div></div>
+    <div id="review-jobs" class="ofh-turns" style="max-width:62ch;margin:var(--ofh-space-5) auto 0;text-align:left">
+      <p><strong class="ofh-child">Barnet</strong> krysser av for jobben på tavla. Stjernene kommer først når en voksen godkjenner jobben.</p>
+      <p><strong class="ofh-grown">Den voksne</strong> åpner I dag → Venter på deg → Godkjenninger på sin iPhone. Sjekk én jobb om gangen der. For å godkjenne flere går du tilbake til I dag og velger «Godkjenn alle» nederst.</p>
+      <p>«Godkjenn alle» hopper over innsendinger som kommer inn eller endres etter at du åpner bekreftelsen. Eldre jobber uten dato må du sjekke enkeltvis.</p>
+    </div>
   </div>
 
   <!-- KALENDER & VÆR -->
   <section style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
+    <div style="max-width:700px;margin:0 auto 34px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Fine ekstrafunksjoner</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Kalender og vær — null oppsett</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Familien-siden på tavla viser den delte kalenderen og lokalt vær automatisk. Ingenting å konfigurere inne i appen.</p>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Kalender og vær</h2>
+      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Med tilgang til kalender og posisjon kan tavla vise avtaler og lokalt vær.</p>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
-      <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
+    <div class="ofh-two" style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <div style="display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
         <span style="font-size:26px;flex:none">📅</span>
-        <div><h4 style="margin:0 0 4px;font-size:1.05rem">Delt familiekalender</h4><div data-html="{{ calBody }}" style="margin:0;color:#B6AED4;font-size:.93rem"></div></div>
+        <div><h4 style="margin:0 0 4px;font-size:1.05rem">Delt familiekalender</h4><div style="margin:0;color:#B6AED4;font-size:.93rem"><p style="margin:0">Kommende hendelser leses rett fra iPadens iOS-kalender. Bare pass på at det finnes en kalender med navnet «Family» (eller «Familie») og at appen har kalendertilgang i <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">iOS Innstillinger → Personvern og sikkerhet → Kalendere</span>. Fungerer med iCloud-, Google- eller Outlook-kontoer lagt til i iOS.</p></div></div>
       </div>
-      <div data-reveal="1" style="display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
+      <div style="display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px">
         <span style="font-size:26px;flex:none">☀️</span>
-        <div><h4 style="margin:0 0 4px;font-size:1.05rem">Lokalt vær</h4><p style="margin:0;color:#B6AED4;font-size:.93rem">Hentet fra Apple Vær med din omtrentlige posisjon — vi ser eller lagrer aldri hvor du er. Det oppdateres av seg selv; ingenting å slå på.</p></div>
+        <div><h4 style="margin:0 0 4px;font-size:1.05rem">Lokalt vær</h4><p style="margin:0;color:#B6AED4;font-size:.93rem">Været hentes fra Apple Vær med omtrentlig posisjon.</p></div>
       </div>
     </div>
   </section>
 
   <!-- PRISER -->
   <section id="plans" style="max-width:1080px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="max-width:700px;margin:0 auto 34px;text-align:center">
-      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Gratis og Premium</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Hva som er inkludert</h2>
-      <p style="color:#B6AED4;font-size:1.05rem;margin:0">Start gratis med to barn. Oppgrader når familien — eller ambisjonene dine — vokser.</p>
+    <div style="max-width:680px;margin:0 auto 38px;text-align:center">
+      <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">For foreldre</div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.5px;margin:0 0 12px">Gratis for opptil to barn</h2>
+      <p style="color:#B6AED4;font-size:1.06rem;margin:0">Familien kan bruke gratisversjonen så lenge dere vil. En voksen kan velge Plus i appen.</p>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin:0 auto">
-      <div data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem">Gratis</h3>
-        <div style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.9rem;margin:6px 0 18px">0 kr</div>
+    <div class="ofh-two" style="display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin:0 auto">
+      <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem">Gratis</h3>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Opptil 2 barneprofiler</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Kategorier merket «Gratis» (Morgenrutinen er inkludert)</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Stjerner, godkjenninger, trofeer — hele kjernesløyfen</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Kalender og vær på familietavla</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Opptil 2 barn og 2 foreldre</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Barnets mobil og familietavla på iPad</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Morgenrutine, kveldsrutine og oppgaver</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Tre rundepremier og ett åpent sparemål per barn</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Ukelønn som en voksen betaler ut manuelt</li>
         </ul>
       </div>
-      <div data-reveal="1" style="position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(255,197,61,.42);border-radius:24px;box-shadow:0 0 0 1px rgba(255,197,61,.18),0 22px 56px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
-        <span style="position:absolute;top:-13px;right:22px;background:linear-gradient(120deg,#FFC861,#FF9A3D);color:#3a2a00;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:999px">De fleste familier</span>
-        <h3 style="margin:0 0 4px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.35rem">Premium</h3>
-        <div style="font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.9rem;margin:6px 0 18px">$4.99 <span style="font-size:.82rem;color:#8E86AE;font-weight:500;font-family:'Plus Jakarta Sans',sans-serif">/mnd · eller $49.99 /år</span></div>
+      <div style="position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(255,197,61,.42);border-radius:24px;box-shadow:0 0 0 1px rgba(255,197,61,.18),0 22px 56px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:28px">
+        <h3 style="margin:0 0 4px;font-family:var(--ofh-font-display);font-weight:600;font-size:1.35rem">Lommestjerner Plus</h3>
         <ul style="list-style:none;padding:0;margin:0">
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Alle kategorier låst opp</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Opptil 4 profiler (ekstra plasser +$1.99/mnd)</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Fulle rutiner, oppgaver og sykluser</li>
-          <li style="padding:8px 0;font-size:.92rem;color:#C2BAD9;display:flex;gap:10px"><span style="color:#FFC861">★</span> Alt i Gratis</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Alt som følger med gratis</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Plass til opptil 6 barn</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Egne rutiner og flere premier og mål</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Felles sparemål for søsken</li>
+          <li style="padding:8px 0;font-size:.94rem;color:var(--ofh-text-soft);display:flex;gap:10px"><span aria-hidden="true" style="color:#FFC861">★</span> Automatisk godkjenning av småoppgaver</li>
         </ul>
       </div>
     </div>
-    <p style="color:#8E86AE;font-size:.84rem;margin:16px auto 0;max-width:780px;text-align:center">Nådd en grense (som å legge til en 3. profil på Gratis)? Et opplåsingsvindu vises automatisk — det er forventet, ikke en feil. All betaling håndteres av Apple og vises i din lokale valuta; bruk «Gjenopprett kjøp» hvis noe ser feil ut.</p>
+    <p style="color:#8E86AE;font-size:.84rem;margin:16px auto 0;max-width:780px;text-align:center">Du ser den lokale abonnementsprisen i appen før kjøp. Apple håndterer abonnementet. Du betaler selv ut eventuelle lommepenger til barnet.</p>
   </section>
 
   <div style="max-width:1080px;margin:0 auto;padding:0 24px"><div style="height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent)"></div></div>
 
   <!-- FAQ -->
   <section id="faq" style="max-width:860px;margin:0 auto;padding:48px 24px">
-    <div data-reveal="1" style="margin:0 auto 24px;text-align:center">
+    <div style="margin:0 auto 24px;text-align:center">
       <div style="font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#C79BFF;margin-bottom:12px">Hjelp og feilsøking</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Vanlige spørsmål</h2>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.5px;margin:0 0 12px">Vanlige spørsmål</h2>
       <p style="color:#B6AED4;font-size:1.05rem;margin:0">Raske svar på det familier spør om mest. Trykk på et spørsmål for å utvide det.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:12px">
-      <sc-for list="{{ faqs }}" as="qa" hint-placeholder-count="8">
-        <div data-qa="1" data-reveal="1" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;box-shadow:0 14px 36px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:hidden">
-          <button onClick="{{ toggle }}" style="width:100%;text-align:left;background:none;border:none;color:#F1ECFF;font-size:1rem;font-weight:600;font-family:'Plus Jakarta Sans',sans-serif;padding:18px 22px;cursor:pointer;display:flex;align-items:center;gap:14px">
-            <span style="flex:none;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-size:15px;background:rgba(168,85,247,.18);border:1px solid rgba(168,85,247,.32)">{{ qa.ic }}</span>
-            <span style="flex:1">{{ qa.q }}</span>
-            <span data-plus="1" style="margin-left:auto;font-size:1.5rem;color:#FF9FBC;transition:transform .3s;flex:none;line-height:1">+</span>
-          </button>
-          <div data-ans="1" style="max-height:0;overflow:hidden;transition:max-height .35s ease">
-            <div data-html="{{ qa.a }}" style="padding:0 22px 20px 64px;color:#B6AED4;font-size:.95rem"></div>
-          </div>
-        </div>
-      </sc-for>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🍿</span>Blir prøven fra nettsiden med inn i appen?</summary>
+          <div>Nei. Prøven bruker eksempeldata om Ada og lagrer ingenting. I appen velger barnet «Lag min plan» og legger inn sitt eget ønske og sin egen jobb. <a href="#parent">Se hvordan dere kommer i gang</a>.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">📱</span>Trenger vi flere enheter?</summary>
+          <div>Én iPhone holder. Dere kan også koble til barnets telefon eller en felles iPad med en kode fra en voksen.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🌍</span>Hvilke språk støttes?</summary>
+          <div>Norsk og engelsk. Appen tilpasser seg automatisk enhetens region — språk, tidsformat, valuta og betalingsapp.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🆓</span>Hva er gratis?</summary>
+          <div>Familier med opptil to barn kan bruke barnas telefoner, familietavla, faste rutiner, oppgaver og ukelønn uten tidsgrense. Hvert barn har tre rundepremier og ett åpent sparemål.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">💸</span>Flytter appen penger?</summary>
+          <div>Nei. En voksen betaler selv og registrerer utbetalingen i appen når barnet har fått pengene.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">👨‍👩‍👧</span>Kan begge foreldre være med?</summary>
+          <div>Ja. Velg <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Innstillinger → Personer og enheter → Inviter en forelder</span> og del koden med den andre forelderen. Begge kan godkjenne jobber fra sin egen telefon.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">💰</span>Kan jeg gi barna ekte lommepenger?</summary>
+          <div>Ja. Slå på ukelønn under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Innstillinger → Ukelønn</span> og velg verdien av en stjerne. Legg inn barnet som mottaker i innstillingene for valgt betalingsapp. På barnets telefon kan barnet trykke på «Utbetaling», velge antall stjerner og trykke på «Send forespørsel». Du betaler selv og bekrefter i appen etterpå.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🔒</span>Kan jeg låse iPaden til appen?</summary>
+          <div>Ja. Bruk Begrenset tilgang på iPaden. På forelderens telefon finner du en veiledning under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Innstillinger → Familietavle → Lås iPaden til appen</span>.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🎁</span>Hva er premie-stigen?</summary>
+          <div>Det er premier barnet låser opp ved å tjene stjerner. Den voksne velger premier under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Barna → velg barnet → Premier og sparemål → Premie-stige</span>.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">👶</span>Barnet mitt får ikke logget inn</summary>
+          <div>Bare foreldre logger inn. Barnet bruker en profil i familien. På sin egen telefon lager forelderen en kode under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Innstillinger → Koble barnets telefon</span>. Barnet velger «Jeg har fått en kode» på sin telefon og skriver inn koden.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">📶</span>Må jeg være på nett?</summary>
+          <div>Ja. Telefonen eller familietavla må være på nett når du melder en jobb eller rutine ferdig i appen. Hvis du får en feilmelding, sjekk forbindelsen og se om jobben allerede venter på en voksen før du prøver igjen.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">⭐</span>Hvorfor har jeg ikke fått stjernene mine?</summary>
+          <div>Når du melder en ekstrajobb ferdig, venter den vanligvis på en voksen. Du får stjernene når jobben godkjennes. Får du «Prøv igjen», spør hva som mangler og meld fra på nytt når du er ferdig. Med Plus kan en voksen velge en grense for automatisk godkjenning av småoppgaver fra barnets egen telefon. Rutiner og jobber fra tavla må fortsatt godkjennes av en voksen.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🏆</span>Jeg nådde målet, men fikk ikke trofé</summary>
+          <div>Et trofé viser at du har fullført en runde på stjernebrettet. Sparemålet teller stjerner på tvers av runder. Når du når sparemålet, er det tid for det du og den voksne avtalte.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">✏️</span>Hvordan endrer jeg et mål eller en belønning?</summary>
+          <div>Åpne <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Barna → velg barnet → Premier og sparemål</span>. Velg «Premie-stige» for å endre premiene.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">📱</span>Jeg ser ikke barna på iPaden</summary>
+          <div>Sjekk at barna vises på forelderens telefon. Lag en ny kode på den telefonen under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Innstillinger → Familietavle → Koble en familietavle</span>. Velg «Familietavle» på iPaden og skriv inn koden. Tavla trenger ingen Apple-ID.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">🔢</span>Hvordan fjerner jeg PIN-koden?</summary>
+          <div>På forelderens telefon velger du <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">Innstillinger → Familietavle → PIN-kode for innstillingene → Fjern PIN-kode</span> og bekrefter.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">📅</span>Kalenderkortet er tomt</summary>
+          <div>Pass på at (a) det finnes en kalender med navnet «Family» eller «Familie» på iPaden, og (b) at appen har kalendertilgang under <span style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF">iOS Innstillinger → Personvern og sikkerhet → Kalendere</span>. Google-kalendere vises bare hvis kontoen er lagt til i iOS Innstillinger → Kalender.</div>
+        </details>
+
+        <details class="ofh-faq">
+          <summary><span aria-hidden="true">👥</span>Kan to barn dele én profil?</summary>
+          <div>Nei — hver profil er individuell og sporer sine egne stjerner og oppgaver. Gi hvert barn sin egen profil så fremdriften holdes adskilt.</div>
+        </details>
+
     </div>
   </section>
 
-  <!-- BUNN-CTA -->
-  <section data-reveal="1" style="max-width:920px;margin:24px auto 0;padding:0 24px">
+  <!-- App Store -->
+  <section style="max-width:920px;margin:24px auto 0;padding:0 24px">
     <div style="text-align:center;border-radius:30px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,rgba(168,85,247,.18),rgba(236,72,153,.12),rgba(255,197,61,.10));box-shadow:0 30px 70px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.10);padding:52px 28px">
       <div style="font-size:32px;margin-bottom:10px">🚀</div>
-      <h2 style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:-.5px;margin:0 0 12px">Det var alt — gå og sett det opp</h2>
-      <p style="color:#D5CEEA;font-size:1.05rem;margin:0 auto 24px;max-width:480px">Last ned gratis og få familien i gang på under ti minutter. Trenger du hjelp? <a href="support.no.html" style="color:#FFD08A;font-weight:600">Hjelpen er her</a>.</p>
-      <div style="display:flex;justify-content:center"><a href="https://apps.apple.com/app/id6775283053" style="filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/no-no?size=250x83" alt="Last ned i App Store" style="height:56px;width:auto"></a></div>
+      <h2 style="font-family:var(--ofh-font-display);font-weight:600;font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:-.5px;margin:0 0 12px">Prøv med ett ønske</h2>
+      <p style="color:var(--ofh-text-soft);font-size:1.05rem;margin:0 auto 24px;max-width:480px">Dere kan tilpasse resten senere. Trenger du hjelp? <a href="https://ourfamilyhub.no/support.no.html" style="color:#FFD08A;font-weight:600">Hjelpen er her</a></p>
+      <div style="display:flex;justify-content:center"><a class="ofh-plan" href="https://apps.apple.com/app/id6775283053">Last ned i App Store</a></div>
+      <p style="color:var(--ofh-text-soft);font-size:.94rem;margin:14px 0 0">Lommestjerner het tidligere OurFamilyHub.</p>
     </div>
   </section>
 
+  </main>
   <footer style="text-align:center;padding:48px 24px 60px;color:#7C749E;border-top:1px solid rgba(255,255,255,.08);margin-top:56px">
     <div style="display:flex;align-items:center;gap:11px;justify-content:center;margin-bottom:16px">
       <span style="width:30px;height:30px;border-radius:9px;overflow:hidden;display:inline-block;box-shadow:0 4px 14px rgba(168,85,247,.4)"><img src="icon.png" alt="" style="width:100%;height:100%;object-fit:cover"></span>
-      <span style="font-weight:700;font-size:1.06rem;color:#F4EFFF">OurFamilyHub</span>
+      <span style="font-weight:700;font-size:1.06rem;color:#F4EFFF">Lommestjerner</span>
     </div>
     <div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-bottom:18px">
       <a href="index.no.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Hjem</a>
-      <a href="support.no.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Hjelp</a>
-      <a href="updates.no.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Nyheter</a>
-      <a href="privacy.no.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Personvern</a>
+      <a href="https://ourfamilyhub.no/support.no.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Hjelp</a>
+      <a href="https://ourfamilyhub.no/updates.no.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Nyheter</a>
+      <a href="https://ourfamilyhub.no/privacy.no.html" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Personvern</a>
       <a href="mailto:post@ourfamilyhub.no" style="font-size:.88rem;font-weight:600;color:#B6AED4;padding:6px 13px;border-radius:999px">Kontakt</a>
     </div>
     <p style="font-size:.82rem;margin:0">App Store-ID 6775283053 · © 2026 Noema Holdings AS</p>
   </footer>
 
 </div>
-</x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1080,&quot;height&quot;:820}}">
-class Component extends DCLogic {
-  componentDidMount(){
-    this.io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='none';this.io.unobserve(e.target);}});},{threshold:.08});
-    document.querySelectorAll('[data-reveal]').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(22px)';el.style.transition='opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1)';this.io.observe(el);});
-    this._prog=()=>{const h=document.documentElement;const b=document.getElementById('ofh-prog');if(b)b.style.width=(h.scrollTop/((h.scrollHeight-h.clientHeight)||1)*100)+'%';};
-    window.addEventListener('scroll',this._prog,{passive:true});this._prog();
-    document.querySelectorAll('[data-html]').forEach(el=>{ el.innerHTML = el.getAttribute('data-html'); });
-  }
-  componentWillUnmount(){window.removeEventListener('scroll',this._prog);if(this.io)this.io.disconnect();}
-  toggle(e){
-    const card=e.currentTarget.closest('[data-qa]'); if(!card)return;
-    const ans=card.querySelector('[data-ans]'); const plus=card.querySelector('[data-plus]');
-    const isOpen=card.getAttribute('data-open')==='1';
-    document.querySelectorAll('[data-qa]').forEach(c=>{c.setAttribute('data-open','0');const a=c.querySelector('[data-ans]');if(a)a.style.maxHeight='0';const p=c.querySelector('[data-plus]');if(p)p.style.transform='none';});
-    if(!isOpen){card.setAttribute('data-open','1');ans.style.maxHeight=ans.scrollHeight+'px';if(plus)plus.style.transform='rotate(45deg)';}
-  }
-  renderVals(){
-    if(!this._floaties){const g=['⭐','✨','🌟','💫','🦊','🐻','🌙','🏆','🪥','🛏️','🥗','💛'];this._floaties=Array.from({length:14},(_,i)=>({g:g[i%g.length],l:Math.floor(Math.random()*94)+2,t:Math.floor(Math.random()*94)+2,s:15+Math.floor(Math.random()*20),d:11+Math.floor(Math.random()*12),dl:-Math.floor(Math.random()*12)}));}
-    const st='style="color:#F1ECFF;font-weight:700"';
-    const b='style="color:#F1ECFF;font-weight:700"';
-    const em='style="font-style:italic"';
-    const k='style="font-size:.84rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:2px 7px;color:#F1ECFF"';
-    const chipApp='display:inline-block;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(255,197,61,.12);color:#FFE0A6;border:1px solid rgba(255,197,61,.25)';
-    const chipV='display:inline-block;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(52,211,153,.12);color:#34D399;border:1px solid rgba(52,211,153,.3)';
-    const star='<span style="color:#FFC861;flex:none">★</span> ';
-    return {
-      floaties:this._floaties,
-      toggle:(e)=>this.toggle(e),
-      flow:[
-        {n:'1',t:'Barnet trykker',d:'På familietavla eller sin egen telefon trykker barnet på en oppgave de har fullført.'},
-        {n:'2',t:'Du godkjenner',d:'Den havner under «Venter på deg» i I dag-fanen på din iPhone. Ett trykk for å godkjenne — eller avvise.'},
-        {n:'3',t:'Stjernen telles',d:'Godkjente stjerner fyller et brett, gruppert i femmere, mot målet.'},
-        {n:'4',t:'Trofé låses opp',d:'Nå målet → et trofé opptjenes, brettet nullstilles, og runden begynner på nytt.'}
-      ],
-      blocks:[
-        {ic:'📋',h:'Rutine',who:'Barn-rapportert · ordnede steg',p:'En ordnet rekke små steg som hører sammen — «Kle på seg → Pusse tenner → Spise frokost».',items:['Ligger øverst i barnets oppgaveliste','Barnet trykker seg gjennom hvert steg og claimer så én stjerne','Du godkjenner den — alle steg sammen = én stjerne'],chip:'<span style="'+chipApp+'">Godkjenning kreves</span>'},
-        {ic:'✅',h:'Oppgave',who:'Barn-rapportert · selvstendig',p:'En enkeltstående handling — «Ryddet rommet». Barnet bestemmer selv når den er ferdig.',items:['Barnet trykker den selv på tavla eller egen telefon','Krever din godkjenning før den teller','Gjentakende (daglig) eller engangs'],chip:'<span style="'+chipApp+'">Godkjenning kreves</span>'},
-        {ic:'🔄',h:'Syklus',who:'Familie-synkronisert · sammen',p:'Et felles innsjekk-ritual på tvers av kategorier — som «Morgenrunden» hele familien gjør i takt.',items:['Hvert barn sjekker inn; fremdriften er felles','Innsjekken registreres med en gang, ingen godkjenning','Gir ingen stjerner eller premier — den hjelper bare morgenen i gang'],chip:'<span style="'+chipV+'">Umiddelbar innsjekk</span>'}
-      ],
-      ruleOfThumb:'<h4 style="margin:0 0 4px;font-size:1.05rem">Tommelfingerregel</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Flere ordnede steg som gir én stjerne → <b '+b+'>Rutine</b>. En enkelthandling barnet rapporterer → <b '+b+'>Oppgave</b>. Noe hele familien gjør sammen, i takt → <b '+b+'>Syklus</b>.</p>',
-      setupSteps:[
-        {n:'1',ic:'🍎',h:'Logg inn med Apple',hasTip:true,body:'<p style="margin:0">Den eneste måten å logge inn på — ingen passord å huske, ingen e-post nødvendig. Apple gir appen en privat identifikator og ingenting annet, med mindre du selv velger å dele det.</p>',tip:'⭐ Barn logger aldri inn. De er profiler inne i familien din, valgt fra en liste på iPaden.'},
-        {n:'2',ic:'🏡',h:'Gi familien et navn',hasTip:false,body:'<p style="margin:0">Dette vises øverst på familietavla — «Familien Hansen», «Familien Berg», hva du vil. Du kan endre det senere i Innstillinger.</p>'},
-        {n:'3',ic:'🦊',h:'Legg til barna',hasTip:true,body:'<p style="margin:0">For hvert barn: et navn, en emoji-avatar (eller et bilde), og to ting som gjør magien — et <b '+b+'>mål</b> (antall stjerner før et trofé, standard 15) og en <b '+b+'>belønning</b> med dine egne ord, som «Kinokveld med pizza».</p>',tip:'⭐ Hver profil sporer sine egne stjerner og oppgaver uavhengig — barn kan ikke dele én profil. Flere barn legger du til senere under <span '+k+'>Innstillinger → Legg til barn</span>.'},
-        {n:'4',ic:'🔒',h:'Sett en PIN-kode',hasTip:true,body:'<p style="margin:0">En 4-sifret kode låser foreldremodus så barna ikke roter seg inn i innstillinger fra iPaden. Face ID / Touch ID tilbys automatisk som raskere opplåsing. Et banner minner deg på det til det er gjort.</p>',tip:'⚠️ Velg en kode du husker og oppbevar den trygt — du endrer eller fjerner den fra <span '+k+'>Innstillinger → PIN-kode for foreldremodus</span> mens du er innlogget.'},
-        {n:'5',ic:'📲',h:'Koble til iPaden',hasTip:true,body:'<p style="margin:0">Velg «Familietavle» på iPaden og skriv inn koden du får under <span '+k+'>Innstillinger → Enhet & app → Koble en familietavle</span>. Du kan også logge iPaden inn med samme Apple-ID. Da blir iPaden familietavla — den alltid-på skjermen for barna.</p>',tip:'⭐ Ser du ikke barna på iPaden? Lag en ny kode og prøv igjen, eller sjekk at begge enhetene bruker samme Apple-ID og at appen er installert på begge.'},
-        {n:'6',ic:'📱',h:'Koble barnets telefon (valgfritt)',hasTip:true,body:'<p style="margin:0">Har barnet egen iPhone? Gå til <span '+k+'>Innstillinger → Enhet & app → Koble barnets telefon</span>, velg barnet, og la barnet skrive inn koden. Barnet får fanene <b '+b+'>Meg</b> (saldo, uttak, ukelønn og mål), <b '+b+'>Min dag</b> (dagens oppgaver som en liste) og <b '+b+'>Familie</b>.</p>',tip:'🎉 Når du godkjenner noe, får barnet en feiring over hele skjermen — både på egen telefon og på familietavla.'}
-      ],
-      catBody:'<p style="margin:0">Morgen- og kveldsrutiner er forhåndsutfylt. Åpne <b '+b+'>Morgenrutine</b> eller <b '+b+'>Kveldsrutine</b> for å redigere <b '+b+'>stegene</b> — sjekklisten barnet trykker seg gjennom. Under <b '+b+'>Tilgjengelig innhold (på/av)</b> velger du hva barna ser.</p>',
-      taskLi1:star+'<span><b '+b+'>Gjentakende</b> — én gang per dag per barn, nullstilles over natten</span>',
-      taskLi2:star+'<span><b '+b+'>Engangs</b> — blir liggende til du sletter den</span>',
-      threePages:'<p style="margin:0">Bytt side med menyen øverst: <b '+b+'>Stjerner</b> (brett + trofeer), <b '+b+'>Min dag</b> (ett barns oppgaver), <b '+b+'>Alle oppgaver</b> (alle barna side om side) og <b '+b+'>Familien</b> (bilder, vær, delt kalender). Ingenting å konfigurere — det bare vises.</p>',
-      tapDone:'<p style="margin:0">Et barn velger profilen sin, trykker en fullført oppgave, og den går til <b '+b+'>venter</b> (grønn) for din godkjenning. Når du godkjenner, feirer tavla med konfetti over hele skjermen. Avviste oppgaver blir røde med «Prøv igjen» og kan prøves på nytt samme dag.</p>',
-      morningRound:'<h4 style="margin:0 0 4px;font-size:1.05rem">Valgfritt: Morgenrunden (en syklus)</h4><p style="margin:0;color:#B6AED4;font-size:.94rem">Sett opp en rolig, felles morgeninnsjekk under <span '+k+'>Innstillinger → Morgenrunde</span>. Barna sjekker inn etter hvert som de våkner, og går gjennom stegene du velger, ett om gangen. Runden gir ingen stjerner eller premier — den hjelper bare morgenen i gang. Perfekt for skolemorgener.</p>',
-      calBody:'<p style="margin:0">Kommende hendelser leses rett fra iPadens iOS-kalender. Bare pass på at det finnes en kalender med navnet «Family» (eller «Familie») og at appen har kalendertilgang i <span '+k+'>iOS Innstillinger → Personvern → Kalendere</span>. Fungerer med iCloud-, Google- eller Outlook-kontoer lagt til i iOS.</p>',
-      faqs:[
-        {ic:'📱',q:'Trenger jeg både iPhone og iPad?',a:'iPaden er familietavla (barnas visning), og på iPhonen styrer du alt fra fanene I dag, Barna, Oppgaver og Familietavla. Tavla fungerer best på en iPad som står fremme, men du kan bruke begge enhetene.'},
-        {ic:'🌍',q:'Hvilke språk støttes?',a:'Norsk og engelsk. Appen tilpasser seg automatisk enhetens region — språk, tidsformat, valuta og betalingsapp.'},
-        {ic:'🆓',q:'Hva er gratis?',a:'Morgenrutinen og opptil 2 barn er gratis. Premium låser opp alle rutinekategorier og opptil 6 barn.'},
-        {ic:'💸',q:'Hvordan fungerer cash out — flytter appen penger?',a:'Nei. Appen åpner din egen betalingsapp (Vipps, Venmo eller PayPal) forhåndsutfylt med beløpet. Du betaler og bekrefter selv, og stjernene trekkes først når du bekrefter «sendt». Ingen kortdata, ingen betalingslisens — full foreldrekontroll. Betalingsinfo legger du inn under <span '+k+'>Innstillinger → Ukelønn</span>.'},
-        {ic:'👨‍👩‍👧',q:'Kan begge foreldre være med?',a:'Ja. Gå til <span '+k+'>Innstillinger → Personer & enheter → Inviter en forelder</span> og del koden. Da ser dere de samme barna og kan godkjenne og styre fra hver deres telefon.'},
-        {ic:'💰',q:'Kan jeg gi barna ekte lommepenger?',a:'Ja — skru på den valgfrie ukelønn-modusen under <span '+k+'>Innstillinger → Ukelønn</span>. Hver stjerne får en kroneverdi du bestemmer, barnet sparer opp en saldo, og du betaler ut manuelt. Det er familiens egne penger; appen håndterer ingen betaling mellom dere.'},
-        {ic:'🔒',q:'Kan jeg låse iPaden til appen?',a:'Ja. OurFamilyHub fungerer med iOS sin innebygde Veiledet tilgang, så barna kan bruke appen uten å sveipe seg ut til andre apper, hjemskjerm eller innstillinger. En innebygd guide under <span '+k+'>Innstillinger → Lås iPaden til appen</span> tar deg gjennom oppsettet.'},
-        {ic:'🎁',q:'Hva er premie-stigen?',a:'En stige av navngitte premier dere bestemmer, som låses opp etter hvor mange stjerner barnet har tjent — fra en is til en stor overraskelse. Barnet ser alltid «Spar mot neste premie» med en framdriftslinje. Du finner den under <span '+k+'>Barna → velg barnet → Premie-stige</span>.'},
-        {ic:'👶',q:'Barnet mitt får ikke logget inn',a:'Det er med vilje — barn logger ikke inn i det hele tatt. De er profiler inne i familien din, valgt fra en liste på familietavla. Har barnet egen telefon, kobles den med en kode fra <span '+k+'>Innstillinger → Enhet & app → Koble barnets telefon</span>. Bare foreldre logger inn (med Apple).'},
-        {ic:'⭐',q:'En stjerne forsvant',a:'Oppgaven ble sannsynligvis avvist — se etter en rød markering og «Prøv igjen». Avviste og ventende oppgaver teller ikke mot totalen før du godkjenner dem.'},
-        {ic:'🏆',q:'Jeg nådde målet, men fikk ikke trofé',a:'Trofeer tildeles automatisk i det øyeblikket et barn passerer målet sitt, og stjernebrettet nullstilles til neste runde. Dukker ikke et trofé opp med en gang, dra for å oppdatere eller åpne appen på nytt for å laste inn siste status.'},
-        {ic:'✏️',q:'Hvordan endrer jeg et mål eller en belønning?',a:'Gå til <span '+k+'>Barna → velg barnet</span> og trykk Rediger. Oppdater målet eller belønningsteksten når som helst.'},
-        {ic:'📱',q:'Jeg ser ikke barna på iPaden',a:'Koble iPaden med en ny kode fra <span '+k+'>Innstillinger → Enhet & app → Koble en familietavle</span>. Bruker du Apple-ID på iPaden, sjekk at iPaden og iPhonen er logget inn på samme Apple-ID (eller deler via Familiedeling), og at appen er installert på begge enhetene.'},
-        {ic:'🔢',q:'Hvordan fjerner jeg PIN-koden?',a:'Gå til <span '+k+'>Innstillinger → PIN-kode for foreldremodus → Fjern PIN-kode</span> og bekreft. Du må være innlogget som forelder for å gjøre dette, så oppbevar koden trygt.'},
-        {ic:'📅',q:'Kalenderkortet er tomt',a:'Pass på at (a) det finnes en kalender med navnet «Family» eller «Familie» på iPaden, og (b) at appen har kalendertilgang under <span '+k+'>iOS Innstillinger → Personvern → Kalendere</span>. Google-kalendere vises bare hvis kontoen er lagt til i iOS Innstillinger → Kalender.'},
-        {ic:'👥',q:'Kan to barn dele én profil?',a:'Nei — hver profil er individuell og sporer sine egne stjerner og oppgaver. Gi hvert barn sin egen profil så fremdriften holdes adskilt.'}
-      ]
-    };
-  }
-}
-</script>
 </body>
 </html>

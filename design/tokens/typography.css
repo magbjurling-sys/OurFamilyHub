@@ -1,0 +1,46 @@
+/* ===========================================================================
+   Typography — OurFamilyHub
+   Two faces. Fredoka (rounded, friendly) for display, headings and every
+   number in the star economy. Plus Jakarta Sans for body copy and UI.
+   Fredoka is ALWAYS the playful/celebratory voice; never set body text in it.
+   =========================================================================== */
+:root {
+  /* ---- Families ---- */
+  --ofh-font-display: 'Fredoka', ui-rounded, 'SF Pro Rounded', system-ui, sans-serif;
+  --ofh-font-body:    'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-display: var(--ofh-font-display);
+  --font-body:    var(--ofh-font-body);
+
+  /* ---- Weights ---- */
+  --ofh-w-regular:  400; /* @kind font */
+  --ofh-w-medium:   500; /* @kind font */
+  --ofh-w-semibold: 600; /* @kind font */
+  --ofh-w-bold:     700; /* @kind font */
+  --ofh-w-extra:    800; /* @kind font */ /* eyebrows / badges (Plus Jakarta only) */
+
+  /* ---- Type scale (clamped where it scales with viewport) ---- */
+  --ofh-text-hero:   clamp(2.5rem, 5.2vw, 4rem);   /* H1 landing hero */
+  --ofh-text-h2:     clamp(1.8rem, 3.6vw, 2.6rem); /* section heading */
+  --ofh-text-h3:     1.3rem;    /* card heading */
+  --ofh-text-h4:     1.05rem;   /* sub-heading */
+  --ofh-text-lead:   1.06rem;   /* lead paragraph */
+  --ofh-text-body:   0.93rem;   /* default body */
+  --ofh-text-sm:     0.88rem;   /* secondary */
+  --ofh-text-xs:     0.78rem;   /* eyebrow / caption */
+  --ofh-text-2xs:    0.72rem;   /* badge / overline */
+
+  /* big star-economy numbers */
+  --ofh-text-count:  1.7rem;    /* star count on a child card */
+  --ofh-text-count-lg: 1.9rem;  /* hero star number */
+
+  /* ---- Line heights ---- */
+  --ofh-leading-tight: 1.04;  /* @kind other */
+  --ofh-leading-snug:  1.3;   /* @kind other */
+  --ofh-leading-body:  1.62;  /* @kind other */
+
+  /* ---- Letter spacing ---- */
+  --ofh-tracking-tight: -1px;     /* @kind other */
+  --ofh-tracking-h2:    -0.5px;   /* @kind other */
+  --ofh-tracking-eyebrow: 1.6px;  /* @kind other */
+  --ofh-tracking-badge:   0.8px;  /* @kind other */
+}
